@@ -134,7 +134,8 @@ The Baron needs two things, and the Tourney decides both:
 Halla loses the final to Thuban, so the champion goes on to the room.
 
 The spine from `d-3` to `d2` is the package as written: Santo's crime opens the door,
-Gardwen recognises her brother, Nus and Randall take the locket on `d1/night`, the
+Gardwen recognises her brother, Nus and Randall take the locket on `d1/night` (or earlier: by day it is an ordinary
+lift for anyone who gets close, and the Baron's hunt then comes the next morning), the
 Baron burns the Lullwater, and Blau kills Nus and returns the locket unless the party
 stops him.
 
@@ -154,8 +155,10 @@ deaths before day 1 come out of the scenario.
 
 ## Santo and the borrowed face
 
-The twins are identical to each other and to Santo. **There is no tell.** Every risk
-is behaviour.
+The twins are identical to each other and strongly resemble Santo. **The tell is
+small:** Santo is human, the twins half-elven and a year or two older. A hat, hood or
+long hair hides the elven signs; Blau or the Baron might notice the years; Deceit is
+one grade harder if the signs show. Most of the risk is behaviour.
 
 **What the face buys:** the DragonBarge by day, with no invitation problem; Santo's
 forward cabins and his tracings from the locked case, and with them sight of the
@@ -320,7 +323,7 @@ Glades is a scenario of its own.
 | Carries it out (Nimras's run) | **Severin Rusk**, he/him | his own binding venture | buys elven grave goods and the dead as anchors |
 | Carries it out (new) | **Master Edric Thale**, he/him | to be the historian of the restored age; a believer, ignorant of the Baron's aim | writes the addresses Bree prints; at the Readings names the elves as the people who broke the age; Thorne knew him in the seventies |
 | Carries it out (new) | **Dame Hesra Kell**, she/her | order on the border and the Baron's thanks | the Baron's Warden of the March; keeps the bounty rolls; was at the raid on Gardwen's steading; Act I of the Bones |
-| Resists | **Temerach Nebulo**, she/her | the Baron brought down | the Swords' spymaster in Purewater |
+| Resists | **Temerach Nebulo**, she/her | the Baron brought down | a Sword sent from Caldreth as a Crown spymaster; answers to Aldous Wren; Old Johz's former partner |
 | Resists | **Gleinanion Othal**, they/them until set | the Wild Line kept alive by teaching it | keeper of the Remade Grove; taught Gardwen; a walker; knows the way into the wood |
 | Resists (Nimras's run) | **Talarin Reedwake**, they/them until set | the stolen dead returned; families kept out of reach | knows what binding does to the dead; fights Rusk's buying |
 | Resists (Hrill's run) | **Serevan Ashleaf**, he/him | his pupils safe; stolen heritage back | the Wind Stair teaching house Vaust wants cleared |
@@ -580,6 +583,38 @@ In `/Users/gullyburns/purewater-campaign-v2`:
   must make a strong King believe that the son he is proud of is a dead man on a leash.
   With the partial win (Prince seated, no leash), Thuban answers only to his bones and
   may for a while simply serve Ostmar well.
+
+## Settled in the guide revisions (2026-11-27 and 28)
+
+- **The Pearl knows Randall.** It takes Santo's night for Randall in a borrowed coat,
+  and the city goes looking for Randall. Constantine, who has known Randall since he
+  was a boy, could see the difference with a proper look.
+- **The locket can go early.** An ordinary Sleight against the Baron's Perception;
+  getting close is the hard part. If it goes before the night after the Single Combat,
+  the Baron misses it within the hour, and his hunt and *The Lullwater Burns* come the
+  next morning.
+- **The watch is corrupt,** most of it in Crowbill's pay, and under the standing order
+  on top of that. Abel Weir is the exception.
+- **The boatmen hire guards.** Marda keeps four men off the Forges wharves; the
+  boat-masters put two or three on every landing the Knights use. They stand their
+  ground on the bottom step, and the first fight will kill some of them.
+- **The merfolk and the Mermaid's Court** are on the list of who runs Purewater: the
+  merfolk in the deep water of the lake, their paths near the ship closing; the Court
+  under Lost Isle, led by the Deep Council and the Nacre, waiting the Baron out.
+- **Temerach** is a Sword of the Lake, but not of the Purewater chapter. She came from
+  Caldreth as an officer of the Crown's intelligence service and is the Baron's main
+  threat from the King's side. She knows the Movement and how far it reaches, which is
+  why she took Conall; she does not know the plan.
+- **Aldous Wren** (he/him, new): Second Clerk of the King's Closet at Caldreth, the
+  royal spymaster she answers to. A place at court and no established power; Lady
+  Marr's salon has noticed him. Their position is tenuous.
+- **The Quiet Hand placed Conall.** Restored from the original campaign, where
+  Lythande and the Blue Star took him in. When the twins' mother died, Hesper split
+  the boys so the faces would never be seen together, carried Conall to Ashwick and has
+  watched Randall on the Pearl since. **Old Johz** was the Hand's man inside the Assay
+  and Temerach's fellow investigator in Caldreth. Through him Temerach knows the Hand
+  exists; some of what she sends Wren is the Hand's work, unknown to him. Hesper seeks
+  out Temerach and Conall this week on Johz's word.
 
 ## Left open
 
