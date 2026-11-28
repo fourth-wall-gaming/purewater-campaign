@@ -462,7 +462,7 @@ Wildwood elves, who hold the counter-knowledge. Drakesfall is a day's ride from 
 - **Hrill:** passing through; keeps standing up to the Dragon Knights and finding
   himself on the wrong side of them and the law. An escalating agenda with no fixed end.
 - **Nimras:** his Mage for Hire business is already running, with clients such as
-  Hester and members of the nobility. Players can hire him.
+  Hesper and members of the nobility. Players can hire him.
 - **Kag:** unchanged. Crowbill's errands and muscle.
 - **Every character generated in any run is kept:** about 262 from the s1 save and 19
   more from the archived runs. Each is kept as the person they were *before* the
@@ -499,7 +499,7 @@ archived):
 |---|---|---|---|
 | **Halla** | A dwarf who owes everything to Crowbill wants to owe nothing to anyone | the Tourney, losing the final to Thuban; then *The Drowned Trade* after it | Stane (one of the Four), Kade and the relic of Aun, Lady Marr's ember mark on the receipts, the Ember House; Crowbill |
 | **Hrill** | A traveller who cannot walk past a wrong finds that this one goes up to the Crown | scrapes with the Dragon Knights in Purewater; then the road: Wind Stair, *The Unbroken Crown* | Caldus Vane and the oath companies; Sir Aldren Vaust and Serevan Ashleaf at Wind Stair; Sergeant Lysa Bell at Ashwick, Act I of the Bones; Captain Ward |
-| **Nimras** | A mage for hire learns which clients cost more than they pay | Mage for Hire jobs (Hester, the nobility); then *The Midnight Exchange* | Severin Rusk's binding venture and the elven dead as anchors; Talarin Reedwake; the binding buyers of the Exchange |
+| **Nimras** | A mage for hire learns which clients cost more than they pay | Mage for Hire jobs (Hesper, the nobility); then *The Midnight Exchange* | Severin Rusk's binding venture and the elven dead as anchors; Talarin Reedwake; the binding buyers of the Exchange |
 
 - **New players** start with their own saga line and adventures as the engine
   already requires. When a player's adventure crosses one of these threads, the
