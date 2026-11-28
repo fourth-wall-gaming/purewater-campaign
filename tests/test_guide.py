@@ -132,6 +132,7 @@ def test_every_sheet_has_a_roll20_link(data, expanded):
 
 
 def test_roll20_sheets_match_the_import_format(data):
+    """The Mythras Encounter Generator's JSON, which Roll20 imports."""
     import roll20
     keys = ["name", "cult_rank", "stats", "skills", "folk_spells", "theism_spells", "sorcery_spells",
             "mysticism_spells", "hit_locations", "combat_styles", "attributes", "notes", "features",
@@ -142,6 +143,11 @@ def test_roll20_sheets_match_the_import_format(data):
         assert [list(x)[0] for x in r["stats"]] == list(roll20.STATS), slug
         assert all(re.fullmatch(r"\d\d(-\d\d)?", h["range"]) for h in r["hit_locations"]), slug
         assert set(r["attributes"]) == {"action_points", "damage_modifier", "magic_points", "strike_rank", "movement"}
+        for style in r["combat_styles"]:
+            for w in style["weapons"]:
+                assert list(w) == ["name", "damage", "ap", "hp", "size", "add_damage_modifier", "reach",
+                                   "effects", "range", "type"], slug
+                assert w["type"] in ("1h-melee", "2h-melee", "shield", "ranged"), slug
 
 
 def test_players_roll20_sheets_keep_the_secrets(data):
