@@ -1,0 +1,167 @@
+{
+  "id": "myth-char-edric-thale",
+  "name": "Master Edric Thale",
+  "type": "npc",
+  "status": "active",
+  "description": "Historian of the Ember Society in Purewater, a believer who writes the addresses Cassian Bree prints; at the Readings he names the elves as the people who broke the age.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 9,
+    "CON": 10,
+    "SIZ": 12,
+    "DEX": 9,
+    "INT": 16,
+    "POW": 12,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 0,
+    "magic_points": 12,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 18,
+    "Boating": 19,
+    "Brawn": 21,
+    "Conceal": 21,
+    "Customs": 52,
+    "Dance": 22,
+    "Deceit": 29,
+    "Drive": 21,
+    "Endurance": 20,
+    "Evade": 18,
+    "First Aid": 25,
+    "Influence": 41,
+    "Insight": 28,
+    "Locale": 32,
+    "Native Tongue": 29,
+    "Perception": 28,
+    "Ride": 21,
+    "Sing": 25,
+    "Stealth": 25,
+    "Swim": 19,
+    "Unarmed": 18,
+    "Willpower": 24,
+    "Lore (History)": 77,
+    "Literacy": 72,
+    "Oratory": 55,
+    "Courtesy": 49
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Walking stick",
+      "damage": "1d6",
+      "size": "M",
+      "reach": "M",
+      "ap": 4,
+      "hp": 6,
+      "ap_hp": "4/6",
+      "effects": "Bash, Stun Location"
+    }
+  ],
+  "passions": {
+    "Devotion (The Restored Age)": 70,
+    "Pride (His histories)": 60,
+    "Hate (Elves)": 50
+  },
+  "combat_styles": {
+    "Scholar (walking stick)": 20
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "male",
+    "pronouns": "he/him",
+    "character_type": "Minor Character",
+    "role": "The Movement's historian",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Master Edric Thale\nLOOKS: Sixties, ink on the cuffs, a voice trained for a hall.\nCORE: Wants to be the historian of the restored age, and has no idea what the Baron is really for.\nNATURE: Warm, learned, sincere and wrong; delighted by a good question.\nWANTS: His histories read aloud in the new court.\nPRESSURE: Quotes his sources. Thorne knew him years ago, and that is the only door into him.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": "myth-loc-477fc558c083",
+  "factions": [
+    "myth-faction-c0a9a96aa980"
+  ],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

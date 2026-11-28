@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-d5c63a73ca61",
+  "name": "Mother Hask",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult dwarf woman, old, iron-grey braids tied back with wire, forearms speckled with old burn scars; burns-healer to the Forge Quarter yards.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 9,
+    "CON": 7,
+    "SIZ": 9,
+    "DEX": 14,
+    "INT": 12,
+    "POW": 11,
+    "CHA": 7
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 2,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 16,
+    "Brawn": 18,
+    "Conceal": 25,
+    "Dance": 21,
+    "Deceit": 19,
+    "Drive": 25,
+    "Endurance": 14,
+    "Evade": 28,
+    "First Aid": 80,
+    "Influence": 14,
+    "Insight": 55,
+    "Locale": 70,
+    "Perception": 60,
+    "Ride": 25,
+    "Sing": 18,
+    "Stealth": 26,
+    "Swim": 16,
+    "Unarmed": 23,
+    "Willpower": 65,
+    "Customs": 64,
+    "Native Tongue": 59,
+    "Healing": 75
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: old dwarf, iron-grey braids wired back, burn-speckled forearms, leather apron, smells of goose grease and lye. CORE: has kept the yards' burned alive for forty years and hates waste of a life. Knows Dagna as a neighbour; knows Halla by sight as Dagna's brother and the Tourney champion. NATURE: blunt, unhurried, unshockable, swears in smith's terms. WANTS: to know what did this so she can stop seeing it. KNOWS: five weeks ago a Shoals mother brought her to the Rag Shrine to look at her drowned girl, Brin Tally, sixteen, whose mouth was black inside; the Watch carted the body before Hask could look properly. PRESSURE: will not lie for the Watch; frightened of no one but careful of Crowbill like everyone in the Forges. VOICE: short, dry, forge words ('quenched', 'slag', 'drew the heat').",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": "myth-loc-c4e172eac5dc",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T00:36:48"
+}

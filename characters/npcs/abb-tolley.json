@@ -1,0 +1,142 @@
+{
+  "id": "myth-char-1ae9e4831224",
+  "name": "Abb Tolley",
+  "type": "npc",
+  "status": "active",
+  "description": "One of Crowbill's six porters; squat, bald, quiet; Usually works paired with Ludo Grane.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 10,
+    "SIZ": 16,
+    "DEX": 13,
+    "INT": 8,
+    "POW": 12,
+    "CHA": 7
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 10,
+    "luck_points": 2,
+    "magic_points": 12,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 40,
+    "Boating": 45,
+    "Brawn": 28,
+    "Conceal": 25,
+    "Dance": 20,
+    "Deceit": 15,
+    "Drive": 25,
+    "Endurance": 20,
+    "Evade": 40,
+    "First Aid": 21,
+    "Influence": 14,
+    "Insight": 20,
+    "Locale": 16,
+    "Perception": 40,
+    "Ride": 25,
+    "Sing": 19,
+    "Stealth": 40,
+    "Swim": 40,
+    "Unarmed": 45,
+    "Willpower": 40,
+    "Customs": 56,
+    "Native Tongue": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {
+    "Porter (boat hook, cudgel, knife)": 45
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Crowbill porter, squat and bald, does what he is told and no more; wants the night's pay; runs from any shout. Few words.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": "myth-loc-f23f1e97b500",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T16:09:16"
+}

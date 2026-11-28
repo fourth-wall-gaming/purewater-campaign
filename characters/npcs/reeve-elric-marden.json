@@ -1,0 +1,154 @@
+{
+  "id": "myth-char-c15f519326d9",
+  "name": "Reeve Elric Marden",
+  "type": "npc",
+  "status": "active",
+  "description": "Hythe harbour reeve; a broad, grey-haired man in a salt-marked blue coat with a Crown badge.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 11,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 11,
+    "INT": 14,
+    "POW": 12,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 22,
+    "Boating": 23,
+    "Brawn": 23,
+    "Conceal": 23,
+    "Dance": 24,
+    "Deceit": 27,
+    "Drive": 23,
+    "Endurance": 24,
+    "Evade": 22,
+    "First Aid": 25,
+    "Influence": 55,
+    "Insight": 55,
+    "Locale": 28,
+    "Perception": 26,
+    "Ride": 23,
+    "Sing": 25,
+    "Stealth": 25,
+    "Swim": 23,
+    "Unarmed": 22,
+    "Willpower": 24,
+    "Customs": 68,
+    "Native Tongue": 67,
+    "Lore (Crown Law)": 65
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "score": {
+      "want": "Relieve Greywatch and obtain usable firsthand testimony",
+      "ought": "Preserve Crown justice and hold prisoners for hearing",
+      "driver": "Practical public safety",
+      "stated_reason": "Crown duty",
+      "tactics": [
+        "Hear report",
+        "Ask specific firsthand question",
+        "Require actual evidence for further accusations"
+      ],
+      "lie_detection": "No automatic lie detection; checks when warranted"
+    },
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: Broad grey-haired human in salt-marked blue coat, Crown badge. CORE: Public authority exists to make ordinary work possible; prisoners must reach a hearing alive. NATURE: Plainspoken, patient with witnesses, impatient with theatrical accusations. WOUND: A former subordinate mistook rumour for evidence; Marden now keeps accusations specific. WANTS: Relieve Greywatch and establish what the captive commander actually admitted. PRESSURE: Becomes direct and asks for firsthand testimony. KEY: Tell me what she said herself. VOICE: Short everyday sentences, harbour vocabulary, no enumeration or speeches.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-e57029a62b7b",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-28T04:22:07"
+}

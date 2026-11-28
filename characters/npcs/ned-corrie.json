@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-ab6d3c25fd68",
+  "name": "Ned Corrie",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human youth, eighteen, ferry-boy at Shilling Stairs in the Lullwater; Teo's drinking friend; skinny, quick, a broken front tooth.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 7,
+    "CON": 8,
+    "SIZ": 12,
+    "DEX": 10,
+    "INT": 12,
+    "POW": 11,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 17,
+    "Boating": 55,
+    "Brawn": 19,
+    "Conceal": 21,
+    "Dance": 22,
+    "Deceit": 24,
+    "Drive": 21,
+    "Endurance": 16,
+    "Evade": 20,
+    "First Aid": 22,
+    "Influence": 24,
+    "Insight": 23,
+    "Locale": 24,
+    "Perception": 50,
+    "Ride": 21,
+    "Sing": 23,
+    "Stealth": 40,
+    "Swim": 15,
+    "Unarmed": 17,
+    "Willpower": 22,
+    "Customs": 64,
+    "Native Tongue": 64
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: eighteen, skinny, broken front tooth, ferryman's calluses. CORE: rows fares across to the Lullwater from Shilling Stairs and drinks at the Lamprey and the Moist Oyster. Teo Marl is his drinking friend. WANTS: a fare, a drink, and no trouble. PRESSURE: will not talk to a uniform; talks to someone Dagna vouches for. VOICE: fast, mumbling, Lullwater slang.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": "myth-loc-b51f94aafb47",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T00:39:54"
+}

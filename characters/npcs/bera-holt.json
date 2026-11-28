@@ -1,0 +1,177 @@
+{
+  "id": "myth-char-ef768a2f2989",
+  "name": "Bera Holt",
+  "type": "npc",
+  "status": "active",
+  "description": "Bera Holt, she,51. Ashwick carpenter, square hands and a grey work braid. Plain practical speech. Wants fair pay and sound work; refuses unsupported stonework and needless risk. Knows only Dane has a cracked landing support in an old quarry store. Does not know Avel, Dragon politics, Hrill identity or military ownership claims. Will inspect with lantern and actual tools, devise shoring using real materials via Craft(Carpentry)75, uncertain damaged masonry Engineering55; never automatic repair. Fee2GP for day41 plus meals,1GP deposit received40day255,1GP balance after work. Departs Ashwick41dawn0 with own hand tools, reaches quarry41dawn180 after actual3hwalk. No guards, combat mission, magical repair or teleport.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 13,
+    "INT": 14,
+    "POW": 10,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 40,
+    "Boating": 24,
+    "Brawn": 55,
+    "Conceal": 23,
+    "Dance": 24,
+    "Deceit": 25,
+    "Drive": 23,
+    "Endurance": 45,
+    "Evade": 30,
+    "First Aid": 27,
+    "Influence": 35,
+    "Insight": 24,
+    "Locale": 28,
+    "Perception": 55,
+    "Ride": 23,
+    "Sing": 21,
+    "Stealth": 27,
+    "Unarmed": 25,
+    "Willpower": 20,
+    "Flight": 25,
+    "Customs": 68,
+    "Native Tongue": 65,
+    "Craft (Carpentry)": 75,
+    "Engineering": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        2
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        3,
+        4
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        5,
+        7
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        8,
+        10
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Wing",
+      "range": [
+        11,
+        12
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Wing",
+      "range": [
+        13,
+        14
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        15,
+        16
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        17,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Carpenter hand-tool roll",
+      "contents": "saw, mallet, chisels, auger, square, measuring cord",
+      "owned": true
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Work tools and staff": 30
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she",
+    "score": {
+      "want": "Paid craft work, sound support, safe return",
+      "ought": "Warn of uncertain loads; do not risk bystanders for profit",
+      "tactics": "Inspect from safe position, measure, shore before shifting; refuse if materials insufficient, ask for more rather than improvise guaranteed safety",
+      "catches_lies": "No automatic lie detection"
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Bera Holt, she,51. Ashwick carpenter, square hands and a grey work braid. Plain practical speech. Wants fair pay and sound work; refuses unsupported stonework and needless risk. Knows only Dane has a cracked landing support in an old quarry store. Does not know Avel, Dragon politics, Hrill identity or military ownership claims. Will inspect with lantern and actual tools, devise shoring using real materials via Craft(Carpentry)75, uncertain damaged masonry Engineering55; never automatic repair. Fee2GP for day41 plus meals,1GP deposit received40day255,1GP balance after work. Departs Ashwick41dawn0 with own hand tools, reaches quarry41dawn180 after actual3hwalk. No guards, combat mission, magical repair or teleport.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-c34fe1fcfef4",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-28T20:49:46"
+}

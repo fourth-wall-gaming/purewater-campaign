@@ -13,7 +13,7 @@ campaign files through a directive on a line of its own:
 
     <!-- statblock: blau -->        a Non-Player Character, TDM layout, with heading and description
     <!-- sheet: randall -->         the stat tables alone (for the Players' Guide)
-    <!-- statblocks: major|minor|pcs|creatures|templates -->
+    <!-- statblocks: major|minor|pcs|creatures|templates|kept -->
     <!-- map: districts/pearl -->   the sheet, downsized, with its key
     <!-- timeline -->, <!-- agendas -->, <!-- roster -->, <!-- areas -->
     <!-- lore: lore/...md -->       a lore entry, boxed
@@ -157,12 +157,21 @@ def d_statblock(data, arg):
     return prose + raw(statblock.to_html(s, lay) + "\n" + roll20_link(arg), statblock.to_typst(s, lay))
 
 
+def kept(sheet):
+    """Kept from an earlier run: shown in The Wider Cast, not in Statistics."""
+    return str((sheet.get("extras") or {}).get("origin") or "").startswith("kept from")
+
+
 def d_statblocks(data, arg):
     want = arg.strip()
     picked = []
     for slug, s in sorted(data["sheets"].items(), key=lambda kv: kv[1]["name"]):
         lay = layout_of(s)
-        if want == "pcs" and s["_kind"] == "pcs":
+        if (want == "kept") != kept(s):
+            continue
+        if want == "kept":
+            picked.append(slug)
+        elif want == "pcs" and s["_kind"] == "pcs":
             picked.append(slug)
         elif want == "creatures" and s["_kind"] == "creatures":
             picked.append(slug)
@@ -358,7 +367,7 @@ def build_book(book, data, images, pdf):
         next_l = (f"<a href='{chs[i + 1]['page']}'>{html.escape(chs[i + 1]['title'])} &rarr;</a>"
                   if i + 1 < len(chs) else "")
         out = pandoc(["-f", "markdown", "-t", "html5", "--template", str(GUIDE / "templates" / "page.html"),
-                      "--toc", f"--toc-depth={4 if c['slug'] == 'statistics' else 3}", "-M", f"pagetitle={c['title']}", "-V", f"book={TITLE}",
+                      "--toc", f"--toc-depth={4 if c['slug'] in ('statistics', 'the-wider-cast') else 3}", "-M", f"pagetitle={c['title']}", "-V", f"book={TITLE}",
                       "-V", f"booktitle={book['title']}", "-V", f"bookkey={key}",
                       "-V", f"other={other['title']}", "-V", f"otherkey={other['key']}",
                       "-V", f"part={c['part']}", "-V", f"nav={nav}", "-V", f"prev={prev_l}",

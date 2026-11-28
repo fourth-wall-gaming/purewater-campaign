@@ -1,0 +1,429 @@
+{
+  "id": "myth-char-4fc52ae14026",
+  "name": "Nimras",
+  "type": "npc",
+  "status": "active",
+  "description": "Nimras: human Rank 2 Magic-User, a freelance mage hunter trained by an independent fellowship, who left on good terms and now runs a Mage for Hire business in Purewater.",
+  "narrative": "Nimras is a freelance mage hunter trained by an independent fellowship. He left on good terms to choose his own work and establish his independence. The fellowship has commissioned him to find his former teacher Rennic Vaur in Purewater and recover an entrusted manuscript. His introduction to Oren Vey is his first proposed lead. He holds no Crown warrant. Alignment and passions remain the player\u2019s choice. No arrival, target sighting or scene has been played.",
+  "characteristics": {
+    "STR": 11,
+    "CON": 15,
+    "SIZ": 10,
+    "DEX": 12,
+    "INT": 14,
+    "POW": 15,
+    "CHA": 15
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 1,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 5,
+    "magic_points": 15,
+    "movement": "6.096m (20 feet)"
+  },
+  "skills": {
+    "Athletics": 35,
+    "Boating": 26,
+    "Brawn": 21,
+    "Conceal": 32,
+    "Customs (Home culture)": 68,
+    "Dance": 27,
+    "Deceit": 60,
+    "Drive": 32,
+    "Endurance": 40,
+    "Evade": 69,
+    "First Aid": 26,
+    "Influence": 70,
+    "Insight": 70,
+    "Locale (Home region)": 40,
+    "Perception": 70,
+    "Ride": 27,
+    "Sing": 30,
+    "Stealth": 57,
+    "Swim": 26,
+    "Unarmed": 23,
+    "Willpower": 70,
+    "Language (Common)": 69,
+    "Commerce": 34,
+    "Courtesy": 39,
+    "Streetwise": 70,
+    "Arcane Casting": 71,
+    "Arcane Knowledge": 70,
+    "Language (Elven)": 29,
+    "Lore (Magical traditions)": 28,
+    "Lore (Dangerous creatures)": 28,
+    "Survival": 60
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Quarterstaff",
+      "damage": "1d8",
+      "size": "M",
+      "hands": 2,
+      "traits": [
+        "Stun Location"
+      ]
+    },
+    {
+      "name": "Dart",
+      "damage": "1d4",
+      "size": "S",
+      "quantity": 3,
+      "range": "15/30/60 ft",
+      "traits": [
+        "Impale"
+      ]
+    },
+    {
+      "name": "Common travelling clothes"
+    },
+    {
+      "name": "Spellbook"
+    },
+    {
+      "name": "Spell component pouch"
+    },
+    {
+      "name": "Backpack"
+    },
+    {
+      "name": "Waterskin"
+    },
+    {
+      "name": "Trail rations (7 days)"
+    },
+    {
+      "name": "Bedroll"
+    },
+    {
+      "name": "Small empty sack"
+    },
+    {
+      "name": "Flint and tinder"
+    },
+    {
+      "name": "Two-hour candles (10)"
+    },
+    {
+      "name": "Parchment pages (10)"
+    },
+    {
+      "name": "Quill"
+    },
+    {
+      "name": "Bottle of ink"
+    },
+    {
+      "name": "Belt pouch"
+    },
+    {
+      "name": "Hemp rope (30 ft; purchased for 1 GP)"
+    }
+  ],
+  "passions": {
+    "True Neutral (Pragmatic; freedom of action)": 59,
+    "Uphold (My independence)": 70,
+    "Loyalty (The fellowship)": 59,
+    "Respect (Rennic Vaur)": 50
+  },
+  "combat_styles": {
+    "Combat Skill (Mage)": 43
+  },
+  "spells": {
+    "sorcery": [
+      "Read Magic",
+      "Appraise",
+      "Avert",
+      "Befuddle",
+      "Chill",
+      "Cleanse",
+      "Coordination",
+      "Deflect",
+      "Dry",
+      "Ignite",
+      "Magic Tricks",
+      "Might",
+      "Protection",
+      "Repair",
+      "Preserve",
+      "Magic Missile",
+      "Shield",
+      "Invisibility",
+      "Detect Magic",
+      "Sleep",
+      "Change Appearance",
+      "Web",
+      "Dispel Magic",
+      "Lightning Bolt",
+      "Locate Object"
+    ]
+  },
+  "powers": [
+    {
+      "name": "Mental Strength",
+      "type": "CFI mage Rank 1 ability",
+      "prerequisite": "Arcane Casting 60%",
+      "cost": "Free character-creation ability",
+      "effect": "Once per day, mental-magic resistance Willpower tests are two difficulty grades easier. Disbelieving illusions and phantasms is one grade easier.",
+      "uses_per_day": 1,
+      "uses_remaining": 1
+    }
+  ],
+  "extras": {
+    "class": "Magic-User",
+    "rank": 2,
+    "rank_title": "Mage",
+    "race": "Human",
+    "species": "humanoid",
+    "culture": "Civilized",
+    "pronouns": "he/him",
+    "background": {
+      "profession": "Freelance mage hunter and battle mage",
+      "training": "An independent magical fellowship, name not yet chosen.",
+      "departure": "Left amicably to spread his wings and choose his own work; no bad blood.",
+      "current_client": "His former fellowship.",
+      "commission": "Find his former teacher Rennic Vaur in Purewater, bring him home alive, and recover the entrusted manuscript he took.",
+      "lead": "An introduction to Oren Vey, proposed as Vaur\u2019s last known correspondent.",
+      "authority": "No Crown warrant; fellowship training does not make him an Assayer.",
+      "style": "Direct battle magic, protection and pursuit; precise skills, spells and abilities unchosen."
+    },
+    "skill_allocation": {
+      "base": {
+        "Athletics": 23,
+        "Boating": 26,
+        "Brawn": 21,
+        "Conceal": 27,
+        "Customs (Home culture)": 68,
+        "Dance": 27,
+        "Deceit": 29,
+        "Drive": 27,
+        "Endurance": 30,
+        "Evade": 24,
+        "First Aid": 26,
+        "Influence": 30,
+        "Insight": 29,
+        "Locale (Home region)": 28,
+        "Perception": 29,
+        "Ride": 27,
+        "Sing": 30,
+        "Stealth": 26,
+        "Swim": 26,
+        "Unarmed": 23,
+        "Willpower": 30,
+        "Language (Common)": 69,
+        "Commerce": 29,
+        "Courtesy": 29,
+        "Streetwise": 30,
+        "Arcane Casting": 29,
+        "Arcane Knowledge": 28,
+        "Language (Elven)": 29,
+        "Lore (Magical traditions)": 28,
+        "Lore (Dangerous creatures)": 28,
+        "Survival": 30,
+        "Combat Skill (Mage)": 23
+      },
+      "culture": {
+        "Conceal": 5,
+        "Deceit": 10,
+        "Drive": 5,
+        "Influence": 10,
+        "Insight": 15,
+        "Locale (Home region)": 10,
+        "Willpower": 15,
+        "Streetwise": 15,
+        "Courtesy": 10,
+        "Commerce": 5
+      },
+      "class": {
+        "Arcane Casting": 15,
+        "Arcane Knowledge": 15,
+        "Willpower": 15,
+        "Insight": 15,
+        "Influence": 10,
+        "Perception": 15,
+        "Evade": 15
+      },
+      "bonus": {
+        "Arcane Casting": 26,
+        "Arcane Knowledge": 27,
+        "Willpower": 10,
+        "Insight": 11,
+        "Influence": 20,
+        "Perception": 26,
+        "Evade": 30,
+        "Survival": 30,
+        "Streetwise": 25,
+        "Courtesy": 0,
+        "Locale (Home region)": 2,
+        "Endurance": 10,
+        "Athletics": 12,
+        "Combat Skill (Mage)": 20,
+        "Stealth": 30,
+        "Deceit": 21
+      },
+      "culture_professional": [
+        "Streetwise",
+        "Courtesy",
+        "Commerce"
+      ],
+      "class_professional": [
+        "Arcane Casting",
+        "Arcane Knowledge",
+        "Language (Elven)",
+        "Lore (Magical traditions)",
+        "Lore (Dangerous creatures)"
+      ],
+      "hobby_professional": "Survival",
+      "rank_qualifying_skills": {
+        "Influence": 70,
+        "Insight": 70,
+        "Perception": 70,
+        "Willpower": 70,
+        "Arcane Casting": 70,
+        "Arcane Knowledge": 70
+      },
+      "limits": "100 culture (5-15 each), 100 class (max 15), 300 Rank 2 bonus (max 30 each)."
+    },
+    "spell_ranks": {
+      "0": [
+        "Read Magic",
+        "Appraise",
+        "Avert",
+        "Befuddle",
+        "Chill",
+        "Cleanse",
+        "Coordination",
+        "Deflect",
+        "Dry",
+        "Ignite",
+        "Magic Tricks",
+        "Might",
+        "Protection",
+        "Repair",
+        "Preserve"
+      ],
+      "1": [
+        "Magic Missile",
+        "Shield",
+        "Invisibility",
+        "Detect Magic",
+        "Sleep",
+        "Change Appearance",
+        "Web"
+      ],
+      "2": [
+        "Dispel Magic",
+        "Lightning Bolt",
+        "Locate Object"
+      ]
+    },
+    "prepared_spells": {
+      "0": [
+        "Read Magic",
+        "Avert",
+        "Protection",
+        "Coordination",
+        "Repair"
+      ],
+      "1": [
+        "Magic Missile",
+        "Shield",
+        "Detect Magic",
+        "Invisibility",
+        "Change Appearance"
+      ],
+      "2": [
+        "Dispel Magic",
+        "Lightning Bolt",
+        "Locate Object"
+      ]
+    },
+    "appearance": "Compact, healthy human man around thirty, dark tousled hair, light stubble, amiable self-possessed expression; worn practical travelling coat over ordinary unarmoured clothes, boots, spellbook satchel and component pouch. Plain wooden quarterstaff and a small suggestion of lightning.",
+    "score": {},
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Nimras -- Non-Player Character in this game (he was a player character in the s1 runs).\nLOOKS: A youngish human mage in travelling clothes, quarterstaff in hand, a spellbook and a component pouch at his belt.\nCORE: Free to choose his own work, and determined to keep it that way.\nNATURE: Pragmatic, businesslike, curious; prices a job before he takes it and states his terms plainly.\nWOUND: None he shows. He left his fellowship on good terms, and his old teacher Rennic Vaur matters to him.\nWANTS: Paying work that does not cost him his independence. His clients include Hesper and members of the nobility.\nPRESSURE: Refuses work that is plainly criminal, or violence against people who cannot defend themselves, and walks away from a client who lies to him.\nPLAY HIM: as a professional the characters can hire. His thread is the agenda 'Which clients cost more than they pay'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 15,
+  "experience_rolls": 0,
+  "location": "myth-loc-477fc558c083",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-23T16:54:43"
+}

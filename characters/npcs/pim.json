@@ -1,0 +1,162 @@
+{
+  "id": "myth-char-40fdd5fbb07c",
+  "name": "Pim",
+  "type": "npc",
+  "status": "active",
+  "description": "Kade's younger apprentice. Sixteen or so, thin, soot-faced, bellows-boy, frightened of his master.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 11,
+    "SIZ": 15,
+    "DEX": 10,
+    "INT": 13,
+    "POW": 14,
+    "CHA": 9
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 3,
+    "magic_points": 14,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 20,
+    "Boating": 21,
+    "Brawn": 25,
+    "Conceal": 24,
+    "Dance": 19,
+    "Deceit": 22,
+    "Drive": 24,
+    "Endurance": 22,
+    "Evade": 40,
+    "First Aid": 23,
+    "Influence": 18,
+    "Insight": 27,
+    "Locale": 26,
+    "Perception": 45,
+    "Ride": 24,
+    "Sing": 23,
+    "Stealth": 23,
+    "Swim": 21,
+    "Unarmed": 20,
+    "Willpower": 45,
+    "Customs": 66,
+    "Native Tongue": 62,
+    "Combat Style (Apprentice: poker, knife)": 40,
+    "Lore (Fire-binding)": 40
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Iron poker",
+      "damage": "1d6",
+      "size": "M",
+      "ap": 4,
+      "hp": 8
+    },
+    {
+      "name": "Knife",
+      "damage": "1d4",
+      "size": "S",
+      "ap": 4,
+      "hp": 5
+    },
+    {
+      "name": "Leather apron",
+      "ap": 1,
+      "worn": true
+    }
+  ],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "CORE: bellows-boy bought from a Forges foundry, sixteen; does what he's told. WANTS: out. EDGE: was at the Warm Pool for most of the fourteen; has nightmares of them. FEARS: Kade, and fire on skin. VOICE: whispers, stammer, 'please'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 14,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T07:10:12"
+}

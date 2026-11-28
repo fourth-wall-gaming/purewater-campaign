@@ -1,0 +1,199 @@
+{
+  "id": "myth-char-e1868d3d940c",
+  "name": "Merrit Dane",
+  "type": "npc",
+  "status": "active",
+  "description": "he. Neat beard and inkstained fingertips. Affable preciseprices,curtwhenthwarted. Wantscacheforrestorationbuyersandprofit;paidhisown60GPforAvelgoods,nocommandofher. Knowssurveyandsale,nothingofHrillorGreywatchcapture. Warning/bargainthenfiniteforce; abandonsifguardlostandnoexit,surrendersseriouswound.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 14,
+    "POW": 10,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 50,
+    "Boating": 24,
+    "Brawn": 50,
+    "Conceal": 22,
+    "Dance": 25,
+    "Deceit": 55,
+    "Drive": 22,
+    "Endurance": 50,
+    "Evade": 40,
+    "First Aid": 26,
+    "Influence": 60,
+    "Insight": 50,
+    "Locale": 28,
+    "Perception": 55,
+    "Ride": 22,
+    "Sing": 23,
+    "Stealth": 45,
+    "Unarmed": 24,
+    "Willpower": 50,
+    "Flight": 24,
+    "Customs": 68,
+    "Native Tongue": 67,
+    "Arms": 60,
+    "Combat Skill": 60,
+    "Survival": 40,
+    "Strategy": 55,
+    "Engineering": 45,
+    "Lore (Crown Law)": 20
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        2
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        3,
+        4
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        5,
+        7
+      ],
+      "ap": 3,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        8,
+        10
+      ],
+      "ap": 3,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Wing",
+      "range": [
+        11,
+        12
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Wing",
+      "range": [
+        13,
+        14
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        15,
+        16
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        17,
+        18
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Longsword",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 6,
+      "hp": 12,
+      "traits": [
+        "Bleed",
+        "Impale"
+      ]
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 60
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he",
+    "score": {
+      "want": "Recoverlegitimatesalvageandprofit;hopesforimperialrestoration,protectscustomersandself",
+      "ought": "Honorworkpay,surrenderandlegitimateproperty;politicaljustificationdoesnotexcuseactualcoercion",
+      "tactics": "Answerowndealings,guardcustomersfromvagueallegations,respondtospecificswornallegiance/coercionquestions,maygiveVanecontact/invitationthroughcredibleinquiry. Nooffscreenviolentretcon.",
+      "catches_lies": "No automatic lie detection",
+      "knowledge_limits": "Knows Vane introduced Avel for the honest relic sale and hosts veteran meetings. Did not know Greywatch plan, full oath, Mara operation or courier plan."
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Neatbeard,inkstainedfingers;affableexactprices,curtunderpressure.Honest60GPpurchasefromAvel,noGreywatchcommission.Actuallysympathiseswithimperialrestoration;orderlanguageisrationalisation,notGMdefinitionofharmlessmovement.KnowscustomerCaldusVaneandpublicinvitation/Reedgateplace,notfullinternaloath/coercion/Mara.KnowsHrillidentity/Greywatchaccountfrom40dusk80.Notautomaticallyguiltyofunwitnessedviolence.Canprovidecontactthroughboundedseriousinquiry;crediblecoercionevidencecanchangechoices,notguaranteedredemption.NoCrownsalvagetitleclaim/seizure/compensationbranch. Noautomaticattackforquestionsorbeliefs;noomniscience.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-1123ef0edce9",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-28T16:32:16"
+}

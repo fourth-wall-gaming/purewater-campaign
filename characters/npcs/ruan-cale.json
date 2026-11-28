@@ -1,0 +1,172 @@
+{
+  "id": "myth-char-0b67710f6dec",
+  "name": "Ruan Cale",
+  "type": "npc",
+  "status": "active",
+  "description": "Former caravan guard, careful and short of money. Wants regular pay but asks what authority stands behind orders. Invited to hear Vane\u2019s offer; no oath or allegiance yet.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 11,
+    "CON": 13,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 13,
+    "POW": 12,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 45,
+    "Boating": 24,
+    "Brawn": 23,
+    "Conceal": 24,
+    "Dance": 24,
+    "Deceit": 25,
+    "Drive": 24,
+    "Endurance": 55,
+    "Evade": 40,
+    "First Aid": 25,
+    "Influence": 24,
+    "Insight": 50,
+    "Locale": 26,
+    "Perception": 50,
+    "Ride": 24,
+    "Sing": 24,
+    "Stealth": 25,
+    "Swim": 24,
+    "Unarmed": 23,
+    "Willpower": 50,
+    "Customs": 66,
+    "Native Tongue": 65,
+    "Arms": 45
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 2,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 2,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Broadsword",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 6,
+      "hp": 12,
+      "traits": [
+        "Bleed"
+      ]
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 45
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he",
+    "score": {
+      "want": "Former caravan guard, careful and short of money. Wants regular pay but asks what authority stands behind orders. Invited to hear Vane\u2019s offer; no oath or allegiance yet.",
+      "ought": "Choose from actual information; no automatic allegiance.",
+      "tactics": "Former caravan guard, careful and short of money. Wants regular pay but asks what authority stands behind orders. Invited to hear Vane\u2019s offer; no oath or allegiance yet.",
+      "catches_lies": "No automatic detection."
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Former caravan guard, careful and short of money. Wants regular pay but asks what authority stands behind orders. Invited to hear Vane\u2019s offer; no oath or allegiance yet.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-b31a0ced1c1e",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-29T08:06:44"
+}

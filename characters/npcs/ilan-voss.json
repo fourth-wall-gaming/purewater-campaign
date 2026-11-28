@@ -1,0 +1,152 @@
+{
+  "id": "myth-char-a0ef8893ba6e",
+  "name": "Ilan Voss",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, about eighteen, thin, ink-stained fingers, singed sleeves; Severin Kade's apprentice and recorder.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 7,
+    "CON": 12,
+    "SIZ": 10,
+    "DEX": 15,
+    "INT": 9,
+    "POW": 7,
+    "CHA": 15
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 2,
+    "magic_points": 7,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 40,
+    "Boating": 19,
+    "Brawn": 17,
+    "Conceal": 22,
+    "Dance": 30,
+    "Deceit": 24,
+    "Drive": 22,
+    "Endurance": 24,
+    "Evade": 35,
+    "First Aid": 24,
+    "Influence": 30,
+    "Insight": 16,
+    "Locale": 18,
+    "Perception": 45,
+    "Ride": 22,
+    "Sing": 22,
+    "Stealth": 24,
+    "Swim": 19,
+    "Unarmed": 22,
+    "Willpower": 50,
+    "Customs": 58,
+    "Native Tongue": 64,
+    "Combat Style (Scribe)": 25,
+    "Lore (Fire-binding)": 45
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Penknife",
+      "damage": "1d3",
+      "size": "S",
+      "ap": 2,
+      "hp": 3,
+      "hands": 1
+    }
+  ],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: thin, eighteen, ink to the wrist, singed sleeves. CORE: Kade's apprentice; records every working (time, subject, pool heat, result) in the ledger. Believes in the Movement; has watched fourteen die and written each down. No combat magic yet. WANTS: Kade's approval; the ledger kept. PRESSURE: under threat he runs for the stair to raise the alarm, clutching the ledger; cornered, he begs and offers the ledger. VOICE: quick, educated, capital-trained, 'Master Kade'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 7,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T09:29:16"
+}

@@ -1,0 +1,192 @@
+{
+  "id": "myth-char-e447a96f103c",
+  "name": "Hesk Marrow",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, forties, big and bald with a boatman's shoulders and a burst nose; oilskin coat. Runs Crowbill's night crew and its two black boats.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 15,
+    "CON": 14,
+    "SIZ": 15,
+    "DEX": 13,
+    "INT": 11,
+    "POW": 10,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 2,
+    "magic_points": 10,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 28,
+    "Boating": 75,
+    "Brawn": 70,
+    "Conceal": 23,
+    "Dance": 23,
+    "Deceit": 21,
+    "Drive": 23,
+    "Endurance": 60,
+    "Evade": 45,
+    "First Aid": 24,
+    "Influence": 20,
+    "Insight": 21,
+    "Locale": 22,
+    "Perception": 55,
+    "Ride": 23,
+    "Sing": 20,
+    "Stealth": 50,
+    "Swim": 60,
+    "Unarmed": 28,
+    "Willpower": 50,
+    "Customs": 62,
+    "Native Tongue": 61
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 2,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 2,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Gaff hook",
+      "damage": "1d6+1",
+      "size": "M",
+      "reach": "L",
+      "ap": 4,
+      "hp": 6,
+      "effects": [
+        "bleed",
+        "entangle"
+      ],
+      "traits": [
+        "impaling"
+      ]
+    },
+    {
+      "name": "Sap",
+      "damage": "1d3",
+      "size": "S",
+      "effects": [
+        "stun location"
+      ],
+      "traits": [
+        "crushing"
+      ]
+    },
+    {
+      "name": "Gutting knife",
+      "damage": "1d4+1",
+      "size": "S",
+      "effects": [
+        "bleed"
+      ],
+      "traits": [
+        "cutting"
+      ]
+    },
+    {
+      "name": "Weighted net",
+      "damage": "-",
+      "size": "M",
+      "effects": [
+        "entangle"
+      ],
+      "traits": [
+        "thrown"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Night Crew (gaff hook, sap, knife, net)": 70
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: big bald boatman, burst nose, oilskin. CORE: runs the taking for Crowbill and likes being good at it; thinks the buyers are temple-robbers and doesn't ask. NATURE: cheerful, loud, crude, generous to his crew. WANTS: the 25 GP a body split his way, his boats sound, no Watch trouble. PRESSURE: fights to keep a subject; runs if outmatched; will kill a guard who has seen his face. VOICE: big easy boatman's talk, jokes, calls everyone 'friend'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 10,
+  "experience_rolls": 0,
+  "location": "myth-loc-d09bf7a910cb",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T23:35:25"
+}

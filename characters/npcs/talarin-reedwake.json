@@ -1,0 +1,176 @@
+{
+  "id": "myth-char-talarin-reedwake",
+  "name": "Talarin Reedwake",
+  "type": "npc",
+  "status": "active",
+  "description": "An elf who wants the stolen dead returned and their families kept out of Severin Rusk's reach, and knows exactly what binding does to a dead elf.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 11,
+    "CON": 12,
+    "SIZ": 10,
+    "DEX": 15,
+    "INT": 15,
+    "POW": 15,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 15,
+    "luck_points": 0,
+    "magic_points": 15,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 26,
+    "Boating": 23,
+    "Brawn": 21,
+    "Conceal": 30,
+    "Customs": 30,
+    "Dance": 27,
+    "Deceit": 27,
+    "Drive": 30,
+    "Endurance": 24,
+    "Evade": 30,
+    "First Aid": 30,
+    "Influence": 24,
+    "Insight": 50,
+    "Locale": 30,
+    "Native Tongue": 27,
+    "Perception": 50,
+    "Ride": 30,
+    "Sing": 27,
+    "Stealth": 50,
+    "Swim": 23,
+    "Unarmed": 26,
+    "Willpower": 50,
+    "Lore (Burial rites)": 70,
+    "Lore (Binding)": 55,
+    "Survival": 47,
+    "Track": 47
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "ap": 6,
+      "hp": 8,
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    },
+    {
+      "name": "Short bow",
+      "damage": "1d6",
+      "force": "L",
+      "range": "15/100/200",
+      "ap": 4,
+      "hp": 4,
+      "type": "ranged",
+      "effects": "Impale"
+    }
+  ],
+  "passions": {
+    "Love (The dead of their people)": 75,
+    "Hate (Severin Rusk)": 60
+  },
+  "combat_styles": {
+    "Mourner's guard (dagger, short bow)": 50
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "species": "elf",
+    "culture": "borderland elf",
+    "gender": "unknown",
+    "pronouns": "they/them",
+    "character_type": "Minor Character",
+    "role": "Resists the trade in the dead",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Talarin Reedwake\nLOOKS: A slight elf in mourning grey, reed charms braided into dark hair.\nCORE: The dead are owed their rest, and their families their silence.\nNATURE: Quiet, precise about rites, unforgiving about the people who break them.\nWANTS: The stolen dead returned, and Rusk's buying stopped.\nPRESSURE: Follows the trade to its buyers, alone if nobody will come.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 15,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

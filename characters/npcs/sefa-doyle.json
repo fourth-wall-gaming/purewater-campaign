@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-bcf3fe973562",
+  "name": "Sefa Doyle",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, thirty, fish-gutter in the Lullwater; scarred hands, a laugh that carries, owes the Hook & Lantern more than a week's wages.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 13,
+    "SIZ": 15,
+    "DEX": 11,
+    "INT": 16,
+    "POW": 13,
+    "CHA": 7
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 3,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 25,
+    "Brawn": 27,
+    "Conceal": 24,
+    "Dance": 18,
+    "Deceit": 23,
+    "Drive": 24,
+    "Endurance": 26,
+    "Evade": 22,
+    "First Aid": 27,
+    "Influence": 14,
+    "Insight": 29,
+    "Locale": 32,
+    "Perception": 29,
+    "Ride": 24,
+    "Sing": 20,
+    "Stealth": 27,
+    "Swim": 25,
+    "Unarmed": 23,
+    "Willpower": 26,
+    "Customs": 72,
+    "Native Tongue": 63
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: thirty, scarred gutter's hands, big laugh. CORE: owes the Hook & Lantern and drinks it bigger. NATURE: loud, kind, careless. WANTS: one more night. VOICE: fishwife bawdy.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": "myth-loc-b7741b178ab1",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T23:35:36"
+}

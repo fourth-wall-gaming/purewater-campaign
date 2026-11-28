@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-ee5e5d903357",
+  "name": "Wren Tully",
+  "type": "npc",
+  "status": "active",
+  "description": "Shoals girl, sixteen, taken off the Tanner's stair four nights ago; cord burns on her wrists, salt-crusted, barefoot",
+  "narrative": null,
+  "characteristics": {
+    "STR": 14,
+    "CON": 6,
+    "SIZ": 16,
+    "DEX": 14,
+    "INT": 12,
+    "POW": 10,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 1,
+    "initiative_bonus": 13,
+    "luck_points": 2,
+    "magic_points": 10,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 28,
+    "Boating": 20,
+    "Brawn": 30,
+    "Conceal": 24,
+    "Dance": 26,
+    "Deceit": 24,
+    "Drive": 24,
+    "Endurance": 12,
+    "Evade": 28,
+    "First Aid": 26,
+    "Influence": 24,
+    "Insight": 22,
+    "Locale": 24,
+    "Perception": 22,
+    "Ride": 24,
+    "Sing": 22,
+    "Stealth": 26,
+    "Swim": 20,
+    "Unarmed": 28,
+    "Willpower": 20,
+    "Customs": 64,
+    "Native Tongue": 64
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she/her",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "WANTS: home to her mam on the Tanner's stair. EDGE: Lark Haddow's friend; they share a stair. FEARS: the dark, the bald man. VOICE: hoarse, pleading, then furious.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 10,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-22T03:25:44"
+}
