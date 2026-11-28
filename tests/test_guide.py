@@ -141,6 +141,8 @@ def test_roll20_sheets_match_the_import_format(data):
         r = roll20.to_roll20(s)
         assert list(r) == keys, slug
         assert [list(x)[0] for x in r["stats"]] == list(roll20.STATS), slug
+        skills = {k: v for x in r["skills"] for k, v in x.items()}
+        assert all(skills.get(k) == v for k, v in (s.get("passions") or {}).items()), slug
         assert all(re.fullmatch(r"\d\d(-\d\d)?", h["range"]) for h in r["hit_locations"]), slug
         assert set(r["attributes"]) == {"action_points", "damage_modifier", "magic_points", "strike_rank", "movement"}
         for style in r["combat_styles"]:
