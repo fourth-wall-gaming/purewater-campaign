@@ -24,6 +24,7 @@ Purewater have full sheets; the rest are recorded here.
 - **Conall and Randall's mother** -- a young elven mage Baron Hanzo seduced and broke before his open turn to evil; she fled to the city and died when the twins were small. Her story is the key to the twins' parentage and any claim against the Baron.
 
 **Powers of the wider realm (distant):**
+- **[[Aldous Wren]]** -- Second Clerk of the King's Closet at Caldreth, the royal spymaster [[Temerach Nebulo]] answers to. A place at court and no deep, established power; his position, and hers, is tenuous.
 - **King Ostmar** of Thornmere -- rules from the capital, Caldreth; oblivious to the Baron's true nature, which Hanzo guards with careful deniability. The ultimate authority the party might one day reach -- or fail to convince. (Uncle to [[Prince Emeric]].)
 - *(The Governor of Purewater is now a named character -- see [[Prince Emeric]] above.)*
 

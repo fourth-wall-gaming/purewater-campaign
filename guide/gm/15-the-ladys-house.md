@@ -40,7 +40,7 @@ She notices what nobody else notices, including, at the presentation of the entr
 
 *Elf. Plain full plate without a single ornament, kept perfectly. No colours, no house, no badge. Never seen arriving; already there.*
 
-Temerach is a knight of the Swords of the Lake, called the Lakelady's Javelin for what she can do with a bow. She was admitted on merit to a human order thirty years ago and she is still the outsider in every room. She does not belong to the Purewater chapter. She came from the capital, Caldreth, as an officer of the Crown's own intelligence service, and she answers to a royal spymaster at court. Her master has a place at court but no deep, established power there, and their whole position is tenuous. A baron with thirty years of friends at court could finish both of them with one wrong move on their part.
+Temerach is a knight of the Swords of the Lake, called the Lakelady's Javelin for what she can do with a bow. She was admitted on merit to a human order thirty years ago and she is still the outsider in every room. She does not belong to the Purewater chapter. She came from the capital, Caldreth, as an officer of the Crown's own intelligence service, and she answers to a royal spymaster at court, **Aldous Wren**. Her master has a place at court but no deep, established power there, and their whole position is tenuous. A baron with thirty years of friends at court could finish both of them with one wrong move on their part.
 
 She is the Baron's most dangerous enemy on the King's side. She knows about the Movement and how far it reaches: the friends at court, the money, the sworn companies in the provinces and the fire. She knows what a threat he is to the Crown, and that is why she took Conall, a King's assayer with the Baron's own face. What she does not know is the Baron's plan. Nothing she has gathered points at the Tourney or the room behind the Governor's box, and she cannot make the pieces fit.
 
@@ -70,6 +70,14 @@ For four years she has run a network around Baron Hanzo that nobody has ever see
 Temerach's squire and go-between carries her messages, screens her meetings and tends her gear, and he is usually the first of her people the characters deal with. He has made being reliable his whole identity, and he is right to. He repeats a message back to confirm it and tells you when it will be delivered. He wants promotion more than he would ever say out loud, because saying it would be unprofessional. When he decides a character is not worth his time, the warmth switches off, and nothing said afterwards moves him an inch.
 
 > "I'll carry it word for word. I'd rather you said it twice than I guessed once."
+
+## Aldous Wren
+
+*Forty, lean, ink on the second finger, a good coat worn a year too long. Never in Purewater.*
+
+Temerach's master is the Second Clerk of the King's Closet at Caldreth, a small court office that covers for the Crown's intelligence service. He rose by being useful to people above him, and he has no family or patron of his own to fall back on. He believes Temerach about the Baron and has twice carried her reports as far as he dared, which was not far. The Baron has thirty years of friends at court, and Lady Ysolde Marr's salon has already noticed the clerk who asks about border barons. He wants a case so plain that he can put it in the King's hand and survive it. The characters meet him only through Temerach and through paper, and if they send anything to Caldreth, it goes to him.
+
+> "Bring me something the King can read in one sitting, and I will put it in his hand."
 
 ## Corvin
 
