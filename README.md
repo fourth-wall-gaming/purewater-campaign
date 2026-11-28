@@ -305,11 +305,24 @@ fix to a sheet or a beat reaches the book without being retyped:
 | `<!-- lore: lore/...md -->` | A lore entry, boxed |
 | `<!-- box -->` … `<!-- endbox -->` | Boxed text |
 | `<!-- covers: beat-a, beat-b -->` | Nothing visible: records which beats the prose beside it tells |
+| `<!-- roll20 -->` | A link to `roll20/all.json`, every sheet in one Roll20 import file (web only) |
 
 The Games Master's Guide does not use beats as sections; it tells them as
 prose. The `covers` markers let `test_guide.py` prove that every beat in the
 catalogue is told somewhere, exactly once. Text from the data was written for the
 engine and says GM, PC and NPC; `guide/house.py` normalises it on the way in.
+Every stat block and sheet also links to a Roll20 import file for that
+character, `_site/roll20/<slug>.json`, in the JSON the Roll20 *Mythras* sheet
+ingests. `guide/roll20.py` makes them, and it runs on its own too:
+
+```bash
+cd guide && uv run --with pyyaml --with pillow python roll20.py randall blau      # print those sheets
+cd guide && uv run --with pyyaml --with pillow python roll20.py --out ../roll20   # one file per sheet, plus all.json
+```
+
+A player character's file leaves out the description, which is written for the
+Games Master, and a test holds the players' files to the same spoiler list as
+the Players' Guide.
 `.github/workflows/guide.yml` runs the tests and builds the site on every pull
 request, and publishes it to Pages on every push to `main`.
 

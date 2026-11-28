@@ -163,3 +163,6 @@ a.door.players .door-title { color: #1f4f5c; }
 .table-scroll { overflow-x: auto; max-width: 100%; margin: .4rem 0 1.2rem; }
 .table-scroll > table { margin: 0; }
 main table caption { caption-side: top; text-align: left; font-weight: 600; color: var(--red); padding: .2rem 0; }
+
+/* Roll20 import link under each stat block */
+p.roll20 { margin: -.4rem 0 1.4rem; font-size: .85rem; }
