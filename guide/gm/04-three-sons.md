@@ -21,13 +21,3 @@ The two the Baron does not know about were born in Purewater a little over twent
 **Conall** went to Ashwick, to a militiaman's family. At nineteen he was pulled out of a ditch by an elf knight of the Swords of the Lake, who taught him to read and then taught him a good deal more. An old Master Assayer of the King's Assay had recognised what he was as a boy, healed him, trained him and handed him on to her. Now he carries the Assay's warrant, its silver thumb-ring and a steel punch with his own mark on it, and he investigates things other people would rather call bad luck.
 
 **They have never met.** They are identical, and they strongly resemble Santo.
-
-## Who Knows
-
-**Temerach Nebulo** knows. She has known whose son Conall is since before she recruited him, and she brought him to Purewater on purpose. She has not told him, because the truth has been more useful to her kept than told. Before this week is out, that changes.
-
-**The Baron does not know**, and finding out will not be a small thing for him. A living bastard of his blood is a tool and a claim on his name at once. These two are also half-elven, in a family whose rule on the border is built on hating elves, which makes the claim unbearable to him. He wants the tool first, and then the claim extinguished. The moment anybody in his service sees two of that face together, or is *sold* the fact, he begins to hunt them: in secret at first, with a name and a purse, then with Blau, then with the Knights. He will not announce a bastard to the city. He will take one off a street at night. Once he knows, he never stops.
-
-**Being seen together is the most dangerous thing the twins can do**, so every public scene they share is a real decision. A guard who sees Randall in the wrong place sees Santo slipping his leash, and thinks nothing more of it. A guard who sees Randall and Conall side by side sees the end of the Baron's line, and runs to tell somebody. If nobody intervenes, the man who sells the secret is a canal-rat with a grudge called Sinnit, and he sells it on the eve of the Tourney unless somebody has made peace with him first.
-
-**If Santo dies**, all of this happens at once. With the heir gone, the twins are the only di Teufel blood walking, and their existence threatens everything the Baron's name stands on.
