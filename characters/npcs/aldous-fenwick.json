@@ -1,10 +1,10 @@
 {
   "id": "myth-char-63bec27869aa",
-  "name": "Aldous Wren",
+  "name": "Aldous Fenwick",
   "type": "npc",
   "status": "active",
   "description": "Temerach's master at Caldreth: Second Clerk of the King's Closet, a minor court office that is cover for the Crown's intelligence service. He has a place at court and no deep, established power there, and his whole position is tenuous.",
-  "narrative": "Aldous Wren rose by being useful to people above him, and he has no family name\nor patron of his own to fall back on. He believes Temerach about the Baron and\nthe Movement, and he has twice carried her reports as far as he dared, which was\nnot far. Hanzo has thirty years of friends at court, and Lady Ysolde Marr's salon\nhas already noticed the clerk who asks about border barons. One wrong move against\nthe Baron and Wren is finished, and Temerach with him. He wants a case so plain\nthat he can put it in front of the King himself and survive it. Some of what Temerach\nsends him comes from the Quiet Hand, and he does not know it. He never comes to\nPurewater; the characters meet him only through Temerach and through paper.",
+  "narrative": "Aldous Fenwick rose by being useful to people above him, and he has no family name\nor patron of his own to fall back on. He believes Temerach about the Baron and\nthe Movement, and he has twice carried her reports as far as he dared, which was\nnot far. Hanzo has thirty years of friends at court, and Lady Ysolde Marr's salon\nhas already noticed the clerk who asks about border barons. One wrong move against\nthe Baron and Fenwick is finished, and Temerach with him. He wants a case so plain\nthat he can put it in front of the King himself and survive it. Some of what Temerach\nsends him comes from the Quiet Hand, and he does not know it. He never comes to\nPurewater; the characters meet him only through Temerach and through paper.",
   "characteristics": {
     "STR": 9,
     "CON": 11,
@@ -153,5 +153,5 @@
   "factions": [],
   "from_template": null,
   "created_at": "2026-11-28T00:00:00",
-  "actor_notes": "Aldous Wren\nLOOKS: Forty, lean, ink on the second finger, a good coat worn a year too long.\nCORE: A clever clerk with a seat at the back of the room, who knows exactly how little stands between him and the door.\nNATURE: Careful, dry, quick to see a risk and slow to take one.\nWOUND: He has no one to fall back on.\nWANTS: A case against the Baron plain enough to carry to the King and survive.\nPRESSURE: He goes quiet and asks for it in writing.\nKEY: \"Bring me something the King can read in one sitting, and I will put it in his hand.\""
+  "actor_notes": "Aldous Fenwick\nLOOKS: Forty, lean, ink on the second finger, a good coat worn a year too long.\nCORE: A clever clerk with a seat at the back of the room, who knows exactly how little stands between him and the door.\nNATURE: Careful, dry, quick to see a risk and slow to take one.\nWOUND: He has no one to fall back on.\nWANTS: A case against the Baron plain enough to carry to the King and survive.\nPRESSURE: He goes quiet and asks for it in writing.\nKEY: \"Bring me something the King can read in one sitting, and I will put it in his hand.\""
 }

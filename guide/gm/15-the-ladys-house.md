@@ -40,9 +40,9 @@ She notices what nobody else notices, including, at the presentation of the entr
 
 *Elf. Plain full plate without a single ornament, kept perfectly. No colours, no house, no badge. Never seen arriving; already there.*
 
-Temerach is a knight of the Swords of the Lake, called the Lakelady's Javelin for what she can do with a bow. She was admitted on merit to a human order thirty years ago and she is still the outsider in every room. She does not belong to the Purewater chapter. She came from the capital, Caldreth, as an officer of the Crown's own intelligence service, and she answers to a royal spymaster at court, **Aldous Wren**. Her master has a place at court but no deep, established power there, and their whole position is tenuous. A baron with thirty years of friends at court could finish both of them with one wrong move on their part.
+Temerach is a knight of the Swords of the Lake, called the Lakelady's Javelin for what she can do with a bow. She was admitted on merit to a human order thirty years ago and she is still the outsider in every room. She does not belong to the Purewater chapter. She came from the capital, Caldreth, as an officer of the Crown's own intelligence service, and she answers to a royal spymaster at court, **Aldous Fenwick**. Her master has a place at court but no deep, established power there, and their whole position is tenuous. A baron with thirty years of friends at court could finish both of them with one wrong move on their part.
 
-Before Purewater she spent years in Caldreth as an investigator alongside **Old Johz**, the Master Assayer who later trained Conall. Johz was also a man of the Quiet Hand. Through him Temerach knows the Hand exists and has worked beside it, though she knows almost nothing of its shape and little of its people. Some of what her network brings her, and so some of what reaches Wren, comes from the Hand by roads she has stopped asking about.
+Before Purewater she spent years in Caldreth as an investigator alongside **Old Johz**, the Master Assayer who later trained Conall. Johz was also a man of the Quiet Hand. Through him Temerach knows the Hand exists and has worked beside it, though she knows almost nothing of its shape and little of its people. Some of what her network brings her, and so some of what reaches Fenwick, comes from the Hand by roads she has stopped asking about.
 
 She is the Baron's most dangerous enemy on the King's side. She knows about the Movement and how far it reaches: the friends at court, the money, the sworn companies in the provinces and the fire. She knows what a threat he is to the Crown, and that is why she took Conall, a King's assayer with the Baron's own face. What she does not know is the Baron's plan. Nothing she has gathered points at the Tourney or the room behind the Governor's box, and she cannot make the pieces fit.
 
@@ -73,7 +73,7 @@ Temerach's squire and go-between carries her messages, screens her meetings and 
 
 > "I'll carry it word for word. I'd rather you said it twice than I guessed once."
 
-## Aldous Wren
+## Aldous Fenwick
 
 *Forty, lean, ink on the second finger, a good coat worn a year too long. Never in Purewater.*
 

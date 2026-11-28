@@ -323,7 +323,7 @@ Glades is a scenario of its own.
 | Carries it out (Nimras's run) | **Severin Rusk**, he/him | his own binding venture | buys elven grave goods and the dead as anchors |
 | Carries it out (new) | **Master Edric Thale**, he/him | to be the historian of the restored age; a believer, ignorant of the Baron's aim | writes the addresses Bree prints; at the Readings names the elves as the people who broke the age; Thorne knew him in the seventies |
 | Carries it out (new) | **Dame Hesra Kell**, she/her | order on the border and the Baron's thanks | the Baron's Warden of the March; keeps the bounty rolls; was at the raid on Gardwen's steading; Act I of the Bones |
-| Resists | **Temerach Nebulo**, she/her | the Baron brought down | a Sword sent from Caldreth as a Crown spymaster; answers to Aldous Wren; Old Johz's former partner |
+| Resists | **Temerach Nebulo**, she/her | the Baron brought down | a Sword sent from Caldreth as a Crown spymaster; answers to Aldous Fenwick; Old Johz's former partner |
 | Resists | **Gleinanion Othal**, they/them until set | the Wild Line kept alive by teaching it | keeper of the Remade Grove; taught Gardwen; a walker; knows the way into the wood |
 | Resists (Nimras's run) | **Talarin Reedwake**, they/them until set | the stolen dead returned; families kept out of reach | knows what binding does to the dead; fights Rusk's buying |
 | Resists (Hrill's run) | **Serevan Ashleaf**, he/him | his pupils safe; stolen heritage back | the Wind Stair teaching house Vaust wants cleared |
@@ -605,7 +605,7 @@ In `/Users/gullyburns/purewater-campaign-v2`:
   Caldreth as an officer of the Crown's intelligence service and is the Baron's main
   threat from the King's side. She knows the Movement and how far it reaches, which is
   why she took Conall; she does not know the plan.
-- **Aldous Wren** (he/him, new): Second Clerk of the King's Closet at Caldreth, the
+- **Aldous Fenwick** (he/him, new): Second Clerk of the King's Closet at Caldreth, the
   royal spymaster she answers to. A place at court and no established power; Lady
   Marr's salon has noticed him. Their position is tenuous.
 - **The Quiet Hand placed Conall.** Restored from the original campaign, where
@@ -613,7 +613,7 @@ In `/Users/gullyburns/purewater-campaign-v2`:
   the boys so the faces would never be seen together, carried Conall to Ashwick and has
   watched Randall on the Pearl since. **Old Johz** was the Hand's man inside the Assay
   and Temerach's fellow investigator in Caldreth. Through him Temerach knows the Hand
-  exists; some of what she sends Wren is the Hand's work, unknown to him. Hesper seeks
+  exists; some of what she sends Fenwick is the Hand's work, unknown to him. Hesper seeks
   out Temerach and Conall this week on Johz's word.
 
 ## Left open
