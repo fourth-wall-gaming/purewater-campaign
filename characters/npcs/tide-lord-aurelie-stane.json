@@ -1,0 +1,177 @@
+{
+  "id": "myth-char-aurelie-stane",
+  "name": "Tide Lord Aurelie Stane",
+  "type": "npc",
+  "status": "active",
+  "description": "A Tide Lord of the Harbor Masters, under Velen Deepkeel; one of the Ember Society's Four, who gave the Baron's ship its private berth below the Forge Tower.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 11,
+    "CON": 13,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 16,
+    "POW": 13,
+    "CHA": 14
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 14,
+    "luck_points": 0,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 54,
+    "Brawn": 23,
+    "Conceal": 25,
+    "Customs": 32,
+    "Dance": 26,
+    "Deceit": 55,
+    "Drive": 25,
+    "Endurance": 26,
+    "Evade": 24,
+    "First Aid": 28,
+    "Influence": 53,
+    "Insight": 49,
+    "Locale": 32,
+    "Native Tongue": 30,
+    "Perception": 44,
+    "Ride": 25,
+    "Sing": 27,
+    "Stealth": 28,
+    "Swim": 24,
+    "Unarmed": 23,
+    "Willpower": 26,
+    "Bureaucracy": 67,
+    "Commerce": 60,
+    "Seamanship": 59,
+    "Lore (The Port)": 67
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Cutlass",
+      "damage": "1d8",
+      "size": "M",
+      "reach": "M",
+      "ap": 6,
+      "hp": 10,
+      "ap_hp": "6/10",
+      "effects": "Bleed"
+    },
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "ap": 6,
+      "hp": 8,
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    }
+  ],
+  "passions": {
+    "Ambition (Deepkeel's seat)": 75,
+    "Loyalty (The Harbor Masters)": 40,
+    "Contempt (The low water)": 55
+  },
+  "combat_styles": {
+    "Harbour officer (cutlass, dagger)": 50
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "female",
+    "pronouns": "she/her",
+    "character_type": "Minor Character",
+    "role": "One of the Four; the villain of The Drowned Trade",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Tide Lord Aurelie Stane\nLOOKS: Forties, salt-stained blue coat of office, a ring of berth seals on her belt.\nCORE: Owns the port one berth at a time.\nNATURE: Pleasant in office, exact with paper, cold about the people she calls unregistered.\nWANTS: Votes on the Anchor Council and Deepkeel's seat after him.\nPRESSURE: Impounds, arrests for maritime offences, has evidence logged away. Kills when exposure would hang her. Her weakness is Deepkeel: a properly evidenced maritime complaint reaches him.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": "myth-loc-a334a744624d",
+  "factions": [
+    "myth-faction-3f3c69cd7854"
+  ],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

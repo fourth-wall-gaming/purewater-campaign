@@ -1,0 +1,161 @@
+{
+  "id": "myth-char-56116fd29c52",
+  "name": "Edda Vale",
+  "type": "npc",
+  "status": "active",
+  "description": "she/her. Knows Maelin professionally and reports of unsafe landings; has not seen reedback, secret inner channels, Garr plan, Hrill history or other PCs.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 11,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 13,
+    "POW": 12,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Boating": 70,
+    "Commerce": 60,
+    "Influence": 45,
+    "Insight": 45,
+    "Willpower": 50,
+    "Perception": 55,
+    "Survival": 45,
+    "Swim": 55,
+    "Combat Skill": 40,
+    "Athletics": 35,
+    "Brawn": 35,
+    "Endurance": 45,
+    "Evade": 35,
+    "First Aid": 25
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Knife",
+      "damage": "1d4+1",
+      "size": "S"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 40
+  },
+  "spells": {},
+  "powers": [],
+  "extras": {
+    "race": "Human",
+    "score": {
+      "want": "Keep her supply contracts, crew and boat alive",
+      "ought": "Keep agreed duties while protecting people actually in their care.",
+      "driver": "Keep her precarious business and boat from failing",
+      "stated_reason": "Customers need dependable deliveries",
+      "blind_spot": "May overvalue own familiar methods; does not automatically read deception.",
+      "rhythm": "Weathered woman, cropped silvering hair, tar-darkened cuffs. Brisk and warm, occasional affectionate profanity; names concrete jobs. Makes fair bounded offers and retreats from losing battles. Wants her boat and customers to outlast a bad season.",
+      "physical": "Weathered woman, cropped silvering hair, tar-darkened cuffs",
+      "secret": "Knows Maelin professionally and reports of unsafe landings; has not seen reedback, secret inner channels, Garr plan, Hrill history or other PCs.",
+      "tactics": [
+        "ordinary request or warning",
+        "concrete bargain",
+        "protect or withdraw",
+        "force only when actual motive and means justify it"
+      ],
+      "when_lied_to": "miss",
+      "focus": "prevention"
+    },
+    "role": "edda",
+    "pronouns": "she/her",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Weathered woman, cropped silvering hair, tar-darkened cuffs. Brisk and warm, occasional affectionate profanity; names concrete jobs. Makes fair bounded offers and retreats from losing battles. Wants her boat and customers to outlast a bad season.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-894191c86c72",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-27T01:28:21"
+}

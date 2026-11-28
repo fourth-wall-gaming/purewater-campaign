@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-cae16505b7f2",
+  "name": "Orla Tally",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, forties, Brin Tally's mother; fish-net mender on the Shoals, three doors from Ma Marl.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 9,
+    "CON": 10,
+    "SIZ": 14,
+    "DEX": 9,
+    "INT": 13,
+    "POW": 7,
+    "CHA": 6
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": -1,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 7,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 18,
+    "Boating": 19,
+    "Brawn": 23,
+    "Conceal": 16,
+    "Dance": 15,
+    "Deceit": 19,
+    "Drive": 16,
+    "Endurance": 20,
+    "Evade": 18,
+    "First Aid": 22,
+    "Influence": 12,
+    "Insight": 20,
+    "Locale": 26,
+    "Perception": 20,
+    "Ride": 16,
+    "Sing": 13,
+    "Stealth": 22,
+    "Swim": 19,
+    "Unarmed": 18,
+    "Willpower": 14,
+    "Customs": 66,
+    "Native Tongue": 59
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: forties, net-mender's fingers, black ribbon at her throat. CORE: lost her only daughter five weeks ago and has spent every week since being told it was drink. KNOWS: Brin had rope burns on both wrists and a black mouth; the Seaward Post's men took the body from the Rag Shrine the same morning before Mother Hask could look properly; she went to the Seaward Post twice and the sergeant (Carrow) told her the log said drowned. WANTS: someone to say her girl was murdered. PRESSURE: will talk to anyone who believes her, uniform or not. VOICE: quiet, flat, exhausted.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 7,
+  "experience_rolls": 0,
+  "location": "myth-loc-e4becf72aa90",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T01:04:59"
+}

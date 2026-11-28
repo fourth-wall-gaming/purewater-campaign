@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-d46e5072d7b5",
+  "name": "Sister Wenna Lisk",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, thirties, acolyte of the Order of the Lake Lady; grey-blue habit hitched up for wading, measuring rods and a stained notebook.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 16,
+    "CON": 8,
+    "SIZ": 13,
+    "DEX": 6,
+    "INT": 12,
+    "POW": 9,
+    "CHA": 8
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 9,
+    "luck_points": 2,
+    "magic_points": 9,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 22,
+    "Boating": 24,
+    "Brawn": 29,
+    "Conceal": 15,
+    "Dance": 14,
+    "Deceit": 20,
+    "Drive": 15,
+    "Endurance": 16,
+    "Evade": 12,
+    "First Aid": 18,
+    "Influence": 40,
+    "Insight": 21,
+    "Locale": 24,
+    "Perception": 65,
+    "Ride": 15,
+    "Sing": 17,
+    "Stealth": 18,
+    "Swim": 24,
+    "Unarmed": 22,
+    "Willpower": 60,
+    "Customs": 64,
+    "Native Tongue": 60,
+    "Lore (Water)": 70
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: thirties, grey-blue habit hitched for wading, stained notebook. CORE: an acolyte who kept measuring after she was told to stop, because the readings are wrong and nobody will say why. NATURE: earnest, stubborn, frightened of her superiors. WANTS: someone to look at her book. Knows: fouling spikes on fourteen nights since the barge sailed and before, worst in the eastern pools by the Forges. PRESSURE: will show the book to anyone who treats the water as holy; hides it from the Watch. VOICE: quick, careful, uses the Order's measures (reeds, tinctures).",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 9,
+  "experience_rolls": 0,
+  "location": "myth-loc-6f1056d77024",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T23:35:35"
+}

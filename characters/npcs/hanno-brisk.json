@@ -1,0 +1,157 @@
+{
+  "id": "myth-char-f813093a338b",
+  "name": "Hanno Brisk",
+  "type": "npc",
+  "status": "active",
+  "description": "One of Crowbill's six porters; twenties, quick, a cudgel and a lantern; Crowbill's skiff-man.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 5,
+    "SIZ": 17,
+    "DEX": 11,
+    "INT": 8,
+    "POW": 8,
+    "CHA": 9
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 1,
+    "initiative_bonus": 9,
+    "luck_points": 2,
+    "magic_points": 8,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 45,
+    "Boating": 50,
+    "Brawn": 29,
+    "Conceal": 19,
+    "Dance": 20,
+    "Deceit": 17,
+    "Drive": 19,
+    "Endurance": 10,
+    "Evade": 40,
+    "First Aid": 19,
+    "Influence": 18,
+    "Insight": 16,
+    "Locale": 16,
+    "Perception": 40,
+    "Ride": 19,
+    "Sing": 17,
+    "Stealth": 40,
+    "Swim": 40,
+    "Unarmed": 45,
+    "Willpower": 40,
+    "Customs": 56,
+    "Native Tongue": 57
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Boat hook",
+      "damage": "1d6+1",
+      "size": "M",
+      "ap": 4,
+      "hp": 8
+    },
+    {
+      "name": "Knife",
+      "damage": "1d3",
+      "size": "S",
+      "ap": 4,
+      "hp": 4
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Porter (boat hook, cudgel, knife)": 45
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Crowbill porter, twenties, quick, a cudgel and a lantern; Crowbill's skiff-man. Wants the night's pay and nobody hurt on his side. Withdraws from an armed guard; fights if cornered; surrenders if trapped. Short plain speech.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 8,
+  "experience_rolls": 0,
+  "location": "myth-loc-1cc05ece2d3c",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T15:25:11"
+}

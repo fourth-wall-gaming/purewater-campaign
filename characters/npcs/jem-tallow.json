@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-0416b8708303",
+  "name": "Jem Tallow",
+  "type": "npc",
+  "status": "active",
+  "description": "Lamp-man on the Shilling Stairs round. Fifties, stooped, a long brass-capped pole, oil on his cuffs, a brass lamplighter's badge.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 11,
+    "CON": 10,
+    "SIZ": 14,
+    "DEX": 9,
+    "INT": 18,
+    "POW": 12,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 2,
+    "magic_points": 12,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 40,
+    "Boating": 21,
+    "Brawn": 25,
+    "Conceal": 21,
+    "Dance": 22,
+    "Deceit": 45,
+    "Drive": 21,
+    "Endurance": 20,
+    "Evade": 18,
+    "First Aid": 27,
+    "Influence": 26,
+    "Insight": 30,
+    "Locale": 36,
+    "Perception": 55,
+    "Ride": 21,
+    "Sing": 25,
+    "Stealth": 27,
+    "Swim": 21,
+    "Unarmed": 20,
+    "Willpower": 24,
+    "Customs": 76,
+    "Native Tongue": 71,
+    "Streetwise": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "CORE: thirty years lighting the Lullwater round, paid a few coppers a week extra by Crowbill's people to say who comes and goes at Shilling Stairs. WANTS: to keep both wages and not be noticed. EDGE: lights the lamp outside Candle Court every night and knows Fenn by sight as 'the spectacles'. Tonight he was told to watch for the dwarf. FEARS: being seen talking to the Watch. VOICE: wheezy, deferential, 'sir', 'just the round, sir'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T04:24:54"
+}

@@ -1,0 +1,152 @@
+{
+  "id": "myth-char-2b48285613fa",
+  "name": "Jory Pike",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, thirties, short and wide, shaved head, tarred smock, rope-burned hands; one of Hesk Marrow's night crew.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 14,
+    "CON": 13,
+    "SIZ": 13,
+    "DEX": 8,
+    "INT": 10,
+    "POW": 11,
+    "CHA": 14
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 2,
+    "healing_rate": 3,
+    "initiative_bonus": 9,
+    "luck_points": 2,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 22,
+    "Boating": 65,
+    "Brawn": 55,
+    "Conceal": 19,
+    "Dance": 22,
+    "Deceit": 35,
+    "Drive": 19,
+    "Endurance": 26,
+    "Evade": 16,
+    "First Aid": 18,
+    "Influence": 28,
+    "Insight": 21,
+    "Locale": 20,
+    "Perception": 50,
+    "Ride": 19,
+    "Sing": 25,
+    "Stealth": 18,
+    "Swim": 27,
+    "Unarmed": 22,
+    "Willpower": 45,
+    "Customs": 60,
+    "Native Tongue": 64,
+    "Combat Style (Night Crew)": 70
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 2,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 2,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Gaff hook"
+    },
+    {
+      "name": "Sap"
+    },
+    {
+      "name": "Knife"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: short, wide, shaved head, tarred smock, rope-burned hands. CORE: Hesk Marrow's man; sits the water door by day so nobody opens it. Has done the taking a dozen times; thinks the buyers are temple-robbers; sleeps fine. WANTS: the door shut and the sashes gone without a fuss. ORDERS: by day, no blades; it's the Oyster's private boathouse, Crowbill's, and the Watch has no business here (true: the Shut Post is nailed up). If pushed to open: refuses, bangs twice on the door for Hesk. Would kill a guard who'd seen his face, but not in daylight with a Prince's pennant and two witnesses. VOICE: low, flat, 'private', 'boathouse', 'ask the house'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T07:02:03"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "myth-char-ab6fa3e30968",
+  "name": "Rafe Duggan",
+  "type": "npc",
+  "status": "active",
+  "description": "Crowbill blade in the relief boat to the barge pier.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 9,
+    "CON": 15,
+    "SIZ": 9,
+    "DEX": 7,
+    "INT": 13,
+    "POW": 4,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 10,
+    "luck_points": 1,
+    "magic_points": 4,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 45,
+    "Boating": 50,
+    "Brawn": 18,
+    "Conceal": 11,
+    "Dance": 18,
+    "Deceit": 24,
+    "Drive": 11,
+    "Endurance": 45,
+    "Evade": 40,
+    "First Aid": 20,
+    "Influence": 22,
+    "Insight": 17,
+    "Locale": 26,
+    "Perception": 45,
+    "Ride": 11,
+    "Sing": 15,
+    "Stealth": 20,
+    "Swim": 24,
+    "Unarmed": 16,
+    "Willpower": 40,
+    "Customs": 66,
+    "Native Tongue": 64,
+    "Combat Style (Blade: long knife, cudgel)": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Long knife",
+      "damage": "1d6",
+      "size": "S",
+      "ap": 4,
+      "hp": 6
+    },
+    {
+      "name": "Cudgel",
+      "damage": "1d6",
+      "size": "M",
+      "ap": 4,
+      "hp": 6
+    },
+    {
+      "name": "Leather jerkin",
+      "ap": 2,
+      "worn": true
+    }
+  ],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": null,
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 4,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T06:58:36"
+}

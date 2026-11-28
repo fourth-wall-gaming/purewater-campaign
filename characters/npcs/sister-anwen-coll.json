@@ -1,0 +1,167 @@
+{
+  "id": "myth-char-anwen-coll",
+  "name": "Sister Anwen Coll",
+  "type": "npc",
+  "status": "active",
+  "description": "A sister of the Order of the Lake Lady, one of the Ember Society's Four, who gave the old survey of the three springs sealed under the Forges.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 9,
+    "CON": 11,
+    "SIZ": 10,
+    "DEX": 11,
+    "INT": 15,
+    "POW": 14,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 0,
+    "magic_points": 14,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 20,
+    "Boating": 20,
+    "Brawn": 19,
+    "Conceal": 25,
+    "Customs": 30,
+    "Dance": 22,
+    "Deceit": 26,
+    "Drive": 25,
+    "Endurance": 22,
+    "Evade": 22,
+    "First Aid": 46,
+    "Influence": 22,
+    "Insight": 44,
+    "Locale": 30,
+    "Native Tongue": 26,
+    "Perception": 29,
+    "Ride": 25,
+    "Sing": 25,
+    "Stealth": 26,
+    "Swim": 20,
+    "Unarmed": 20,
+    "Willpower": 43,
+    "Lore (The Order's archive)": 75,
+    "Literacy": 65,
+    "Devotion": 50,
+    "Bureaucracy": 50
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Staff",
+      "damage": "1d8",
+      "size": "M",
+      "reach": "L",
+      "ap": 4,
+      "hp": 8,
+      "ap_hp": "4/8",
+      "effects": "Stun Location"
+    }
+  ],
+  "passions": {
+    "Devotion (The Lake Lady)": 60,
+    "Resentment (Passed over)": 55,
+    "Guilt (The map)": 40
+  },
+  "combat_styles": {
+    "Temple (staff)": 25
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "female",
+    "pronouns": "she/her",
+    "character_type": "Minor Character",
+    "role": "One of the Four",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Sister Anwen Coll\nLOOKS: Thirties, archive dust on a lake-blue habit, a ring of small keys.\nCORE: She knows the archive better than the archivist they chose over her.\nNATURE: Clever, prickly, honest with herself late at night.\nWANTS: To be valued, and now to be wrong about what her map was used for.\nPRESSURE: Begins to suspect what the survey led to. Frightened, she tells the truth to whoever will protect her from the Order finding out.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 14,
+  "experience_rolls": 0,
+  "location": "myth-loc-6f1056d77024",
+  "factions": [
+    "myth-faction-2b6cfc142c63"
+  ],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

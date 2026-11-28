@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-f57df327f347",
+  "name": "Sergeant Ebbe",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, forties, day sergeant at the Seaward Post.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 8,
+    "CON": 16,
+    "SIZ": 14,
+    "DEX": 8,
+    "INT": 18,
+    "POW": 13,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 3,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 16,
+    "Boating": 24,
+    "Brawn": 22,
+    "Conceal": 21,
+    "Dance": 19,
+    "Deceit": 29,
+    "Drive": 21,
+    "Endurance": 32,
+    "Evade": 16,
+    "First Aid": 26,
+    "Influence": 22,
+    "Insight": 31,
+    "Locale": 36,
+    "Perception": 31,
+    "Ride": 21,
+    "Sing": 24,
+    "Stealth": 26,
+    "Swim": 24,
+    "Unarmed": 16,
+    "Willpower": 26,
+    "Customs": 76,
+    "Native Tongue": 69
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Day sergeant at the Seaward Post. Honest, overworked, resents that the night book closes the drowned before she sees them. Not paid by Crowbill. A possible ally against Carrow. Voice: brisk, tired.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T01:24:45"
+}

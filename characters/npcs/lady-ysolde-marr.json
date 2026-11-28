@@ -1,0 +1,168 @@
+{
+  "id": "myth-char-ysolde-marr",
+  "name": "Lady Ysolde Marr",
+  "type": "npc",
+  "status": "active",
+  "description": "Steward of the Ember House at Caldreth, about sixty, widow of a Caldreth judge; she makes the Baron's friends at court and countersigns the money with her ember mark.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 8,
+    "CON": 10,
+    "SIZ": 11,
+    "DEX": 10,
+    "INT": 16,
+    "POW": 14,
+    "CHA": 17
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 0,
+    "magic_points": 14,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 18,
+    "Boating": 18,
+    "Brawn": 19,
+    "Conceal": 24,
+    "Customs": 57,
+    "Dance": 27,
+    "Deceit": 53,
+    "Drive": 24,
+    "Endurance": 20,
+    "Evade": 20,
+    "First Aid": 26,
+    "Influence": 64,
+    "Insight": 55,
+    "Locale": 32,
+    "Native Tongue": 33,
+    "Perception": 30,
+    "Ride": 24,
+    "Sing": 31,
+    "Stealth": 26,
+    "Swim": 18,
+    "Unarmed": 18,
+    "Willpower": 28,
+    "Courtesy": 73,
+    "Bureaucracy": 57,
+    "Lore (The Court)": 67,
+    "Oratory": 51,
+    "Literacy": 62
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "ap": 6,
+      "hp": 8,
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    }
+  ],
+  "passions": {
+    "Loyalty (The Baron)": 60,
+    "Ambition (To make a king)": 75,
+    "Pride (Her salon)": 55
+  },
+  "combat_styles": {
+    "Gentlewoman (dagger)": 30
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "female",
+    "pronouns": "she/her",
+    "character_type": "Major Character (offstage)",
+    "role": "The Movement at court",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Lady Ysolde Marr\nLOOKS: About sixty; black silk, one good ring, reading glasses she takes off to listen.\nCORE: She does not want the throne. She wants to stand behind it and be thanked.\nNATURE: Gracious, attentive, a hostess whose guests leave believing the age has got smaller.\nWOUND: Thirty years as a judge's wife, listening to men take credit.\nWANTS: To be the one who made a king.\nPRESSURE: Flatters harder. She believes the Baron will be grateful; show her that a man like him never is, and she is the crack in his court.\nPLAY HER: only through paper this week: Bree's reports, the courier's packet, the ember mark on the receipts.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 14,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [
+    "myth-faction-c0a9a96aa980"
+  ],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

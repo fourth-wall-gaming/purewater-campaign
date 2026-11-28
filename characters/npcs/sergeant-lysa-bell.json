@@ -1,0 +1,197 @@
+{
+  "id": "myth-char-9566e8a59e69",
+  "name": "Sergeant Lysa Bell",
+  "type": "npc",
+  "status": "active",
+  "description": "Sergeant Lysa Bell, she/her. An attractive, compactly built Crown sergeant with dark cropped hair, dark watchful eyes, a strong nose, weathered features and a habitual crease between her brows. Her rare smile is quick and warm. She wears a creased, well-used watchcoat and carries herself with quiet practical authority.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 12,
+    "POW": 10,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 50,
+    "Boating": 24,
+    "Brawn": 50,
+    "Conceal": 22,
+    "Dance": 23,
+    "Deceit": 25,
+    "Drive": 22,
+    "Endurance": 50,
+    "Evade": 40,
+    "First Aid": 24,
+    "Influence": 50,
+    "Insight": 50,
+    "Locale": 24,
+    "Perception": 55,
+    "Ride": 22,
+    "Sing": 21,
+    "Stealth": 45,
+    "Unarmed": 24,
+    "Willpower": 50,
+    "Flight": 24,
+    "Customs": 64,
+    "Native Tongue": 63,
+    "Arms": 60,
+    "Combat Skill": 60,
+    "Survival": 40,
+    "Strategy": 55,
+    "Engineering": 30,
+    "Lore (Crown Law)": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        2
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        3,
+        4
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        5,
+        7
+      ],
+      "ap": 3,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        8,
+        10
+      ],
+      "ap": 3,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Wing",
+      "range": [
+        11,
+        12
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Wing",
+      "range": [
+        13,
+        14
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        15,
+        16
+      ],
+      "ap": 3,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        17,
+        18
+      ],
+      "ap": 3,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Short spear",
+      "damage": "1d8+1",
+      "size": "M",
+      "ap": 4,
+      "hp": 5,
+      "traits": [
+        "Impale"
+      ]
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 60
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she",
+    "score": {
+      "want": "Dark cropped hair, creased watchcoat. Direct ordinaryspeech. Wants safe roadsandCrownstoressecure;owesdistrictguardcoverage. Knowslocalroads,notAvel/privateevents. Takesactualevidence,allowshelp; can bringJoandIvowithpreparationandactualjourney,neverinstant.",
+      "ought": "Honor real surrender; no mind-reading or endless resources",
+      "tactics": "Dark cropped hair, creased watchcoat. Direct ordinaryspeech. Wants safe roadsandCrownstoressecure;owesdistrictguardcoverage. Knowslocalroads,notAvel/privateevents. Takesactualevidence,allowshelp; can bringJoandIvowithpreparationandactualjourney,neverinstant.",
+      "catches_lies": "No automatic lie detection"
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "DirectpracticalCrownsergeant,seeksactualthreatsnotordinaryopinion. AvelarmedseizureandpledgetoinhumanDragonKingsaregrave;investigatesoaths,armedrecruitment/coercionandDanecontacts. HsupportsDanehonestpurchase/fairtreatment;salvageisleftalone,oldgarrisonmarkhistoricalnotmodernCrownclaim. KnowsHreportonly,notnewcellnames/oath/Maraorfutureplans. ThreeavailableLysaJoIvo,3othersstafftown. Protectactualwitnesses,actonevidence,allowearnedearlyvictory. Noautomaticguilt,magicread,newfundsorarbitraryrefusal.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-b31a0ced1c1e",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-28T16:32:19"
+}

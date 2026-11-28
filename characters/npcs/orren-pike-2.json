@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-ecd9bc734895",
+  "name": "Orren Pike",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human male carter, patched green waistcoat, broad hands; works Palazzo water-stair opposite Bessa Dorn.",
+  "narrative": "LOOKS: Working carter with loaded handcart. CORE: Wants paid deliveries without being pulled into dockside feuds. NATURE: Matter-of-fact, helpful about what he actually saw. WANTS: Finish loading and leave. PRESSURE: Gives concrete observations, refuses to guess identities. KEY: Short plain sentences, approximate times; no deductions presented as knowledge.",
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 11,
+    "INT": 11,
+    "POW": 10,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 10,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 24,
+    "Brawn": 24,
+    "Conceal": 21,
+    "Dance": 21,
+    "Deceit": 21,
+    "Drive": 55,
+    "Endurance": 24,
+    "Evade": 22,
+    "First Aid": 22,
+    "Influence": 20,
+    "Insight": 21,
+    "Locale": 22,
+    "Perception": 45,
+    "Ride": 21,
+    "Sing": 20,
+    "Stealth": 22,
+    "Swim": 24,
+    "Unarmed": 23,
+    "Willpower": 20,
+    "Customs": 62,
+    "Native Tongue": 61
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Plain practical carter; short factual answers, no guessed identities. Wants to finish his deliveries; cooperates with a straightforward inquiry.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 10,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-05T16:09:44"
+}

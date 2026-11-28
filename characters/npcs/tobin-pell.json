@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-ba563c032b6a",
+  "name": "Tobin Pell",
+  "type": "npc",
+  "status": "active",
+  "description": "Ferry-boy, twelve, taken off the Lamprey stair; Kit Moller rowed with him",
+  "narrative": null,
+  "characteristics": {
+    "STR": 8,
+    "CON": 13,
+    "SIZ": 15,
+    "DEX": 12,
+    "INT": 14,
+    "POW": 8,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 2,
+    "magic_points": 8,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 20,
+    "Boating": 21,
+    "Brawn": 23,
+    "Conceal": 20,
+    "Dance": 23,
+    "Deceit": 25,
+    "Drive": 20,
+    "Endurance": 26,
+    "Evade": 24,
+    "First Aid": 26,
+    "Influence": 22,
+    "Insight": 22,
+    "Locale": 28,
+    "Perception": 22,
+    "Ride": 20,
+    "Sing": 19,
+    "Stealth": 26,
+    "Swim": 21,
+    "Unarmed": 20,
+    "Willpower": 16,
+    "Customs": 68,
+    "Native Tongue": 65
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "WANTS: Aldo, who he knows from the Lamprey stair. EDGE: rowed with Kit Moller. VOICE: whispers.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 8,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-22T04:29:21"
+}

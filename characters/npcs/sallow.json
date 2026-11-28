@@ -1,0 +1,184 @@
+{
+  "id": "myth-char-ed61321ccf01",
+  "name": "Sallow",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human, slight, ageless and grey; plain dark clothes, nothing to remember. Crowbill's knife. Kills on his word only.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 10,
+    "DEX": 17,
+    "INT": 14,
+    "POW": 12,
+    "CHA": 8
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 15,
+    "luck_points": 2,
+    "magic_points": 12,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 65,
+    "Boating": 24,
+    "Brawn": 22,
+    "Conceal": 29,
+    "Dance": 25,
+    "Deceit": 60,
+    "Drive": 29,
+    "Endurance": 24,
+    "Evade": 70,
+    "First Aid": 31,
+    "Influence": 16,
+    "Insight": 26,
+    "Locale": 75,
+    "Perception": 70,
+    "Ride": 29,
+    "Sing": 20,
+    "Stealth": 85,
+    "Swim": 55,
+    "Unarmed": 29,
+    "Willpower": 70,
+    "Customs": 68,
+    "Native Tongue": 62
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Stiletto",
+      "damage": "1d3+1",
+      "size": "S",
+      "ap": 4,
+      "hp": 4,
+      "effects": [
+        "impale",
+        "bypass armour"
+      ],
+      "traits": [
+        "impaling"
+      ]
+    },
+    {
+      "name": "Garrotte",
+      "damage": "1d2",
+      "size": "S",
+      "effects": [
+        "choke"
+      ],
+      "traits": [
+        "strangling"
+      ]
+    },
+    {
+      "name": "Throwing knives (3)",
+      "damage": "1d4",
+      "size": "S",
+      "traits": [
+        "thrown",
+        "impaling"
+      ],
+      "range": [
+        10,
+        20,
+        30
+      ],
+      "range_units": "metres"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Knife and Wire (stiletto, garrotte, thrown knives)": 85
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: slight, grey, forgettable. CORE: ends people Crowbill names, nobody else, and takes pride in clean work. NATURE: patient, silent, no cruelty for its own sake. WANTS: the job done unseen. PRESSURE: withdraws from two armed guards or a lit, watched door and tries again a day later; never fights fair. VOICE: almost never speaks; when he does, one quiet sentence.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": "myth-loc-1cc05ece2d3c",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T23:35:26"
+}

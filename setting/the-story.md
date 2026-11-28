@@ -85,6 +85,8 @@ anything.
 | `d-2/day` | [A boat taken off the water-stair](../beats/a-boat-taken-off-the-water-stair.md) | the occupation, on the water |
 | `d-2/day` | [Santo comes back for her](../beats/santo-comes-back-for-her.md) | only if the spirit took and he was stopped: a second try, by boat |
 | `d-2/day` | [Sinnit tells the Pearl it was Randall](../beats/sinnit-tells-the-pearl-it-was-randall.md) | cleared in a cellar, accused on every stair: Randall's home ground cools under him |
+| `d-2/day` | [Hrill stands up to the Knights](../beats/hrill-stands-up-to-the-knights.md) | a Crown knight on a water-stair, and the first stranger to say no out loud |
+| `d-2/day` | [A mage for hire](../beats/a-mage-for-hire.md) | Nimras's door is open to anybody who can pay |
 | `d-2/dusk` | [Santo's tantrum on the Pearl street](../beats/santo-s-tantrum-on-the-pearl-street.md) | thwarted, he puts fire into the house front; Blau drags him off and **the face gets a name** |
 | `d-2/night` | [The Pearl closes to the Dragon Knights](../beats/the-houses-close-to-the-di-teufels.md) | Constantine to Marisette; every house shut to the retinue, and only to them |
 | `d-2/night` | [Temerach tells Conall whose son he is](../beats/temerach-tells-conall-whose-son-he-is.md) | Conall's floor drops out |
@@ -112,6 +114,7 @@ when the Baron sleeps.
 | `d0/day` | [PIVOT: the Archery](../beats/pivot-the-archery.md) | she wins; the dice decide whether she spends thirty years of standing |
 | `d0/dusk` | [A price on the face](../beats/a-price-on-the-face.md) | only if the Baron has learned of the twins; the first counter that touches them personally |
 | `d0/night` | [Gardwen goes aboard](../beats/gardwen-goes-aboard.md) | she breaks onto the barge to talk to her brother, and comes off it with the truth and the map |
+| `d0/night` | [The Knights come back for the knight](../beats/the-knights-come-back-for-the-knight.md) | the price of the stair, paid at night, while the watch does nothing |
 | *on contact* | [Orrin Sculle decides](../beats/orrin-sculle-decides.md) | the door on the barge, reached naturally tonight: Love 70 against Fear 65 |
 
 ---
@@ -126,6 +129,8 @@ first time in four generations — and the locket comes off his neck.
 | when | beat | what it is for |
 |---|---|---|
 | `d1/day` | [The champion takes the sand -- and wins](../beats/the-champion-takes-the-sand-and-wins.md) | Thuban fights; Cailan is not there for it; the helm stays down |
+| `d1/day` | [Halla meets the champion in the final](../beats/halla-meets-the-champion-in-the-final.md) | the best fighter in the city loses to something that is not a fighter at all |
+| `d1/night` | [Crowbill calls in Halla's debt](../beats/crowbill-calls-in-halla-s-debt.md) | no purse, so the debt is paid in work; the door to *The Drowned Trade* |
 | `d1/night` | [The nightly reinforcement](../beats/the-nightly-reinforcement.md) | the seat renewed, the chain taken off, the locket on the table |
 | `d1/night` | [Nus and Randall lift the binding locket](../beats/nus-lifts-the-binding-locket.md) | THE HINGE. Over the stern in the dead hour. Success or failure picks the ending |
 | `d1/night` | [Santo comes for it himself](../beats/santo-comes-for-it-himself.md) | if the party holds his evidence: pathetic and lethal at once |
@@ -157,6 +162,18 @@ estate, and that is the next adventure.
 | `d2/dusk` | [The impossible shot](../beats/the-impossible-shot.md) | B. She names him, hits him, does not kill him, and runs with the party |
 | `d2/dusk` | [Thuban breaks out](../beats/thuban-breaks-out.md) | C. No leash; through the Dragon Knights; *would you be so kind as to help me die* |
 | `d2/night` | [Tat counts the cost](../beats/tat-counts-the-cost.md) | whatever is left of the company, and the price of having been in it |
+
+---
+
+# Halla, Hrill and Nimras
+
+They were player characters in the s1 runs and are Non-Player Characters here, each with a long thread of their own, written up in `guide/gm/18-three-more-strangers.md`:
+
+- **Halla**, agenda [Owe nothing to anyone](../agendas/owe-nothing-to-anyone.md): the Single Combat, the final lost to Thuban, then *The Drowned Trade*.
+- **Hrill**, agenda [A wrong that goes up to the Crown](../agendas/a-wrong-that-goes-up-to-the-crown.md): escalating scrapes with the Dragon Knights, then the road north.
+- **Nimras**, agenda [Which clients cost more than they pay](../agendas/which-clients-cost-more-than-they-pay.md): Mage for Hire, then *The Midnight Exchange*.
+
+Everybody those runs invented is kept, as they were before the runs began. The adventures prepared for Hrill and Nimras are in `lore/scenario/` and `lore/scenario-preparation/`; in this game none of them has happened, and their villains run on the clock.
 
 ---
 

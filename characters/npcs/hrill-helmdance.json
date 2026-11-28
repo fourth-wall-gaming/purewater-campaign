@@ -1,0 +1,368 @@
+{
+  "id": "myth-char-07bc6645bb49",
+  "name": "Hrill Helmdance",
+  "type": "npc",
+  "status": "active",
+  "description": "Hrill Helmdance, he/him, human knight aged 42, Rank 2; honorable veteran of Crown service seeking purpose beyond fighting.",
+  "narrative": "Hrill Helmdance is a human knight aged 42, Rank 2, and a veteran of about twenty years of Crown service through a regional lord's company. Born into lesser gentry with limited wealth, he entered a knightly household as a youth and was knighted in early adulthood after reliable service. He learned to keep his word, care for those in his charge and answer the Crown's call; these convictions endure. His work included supply escorts, road protection, garrison duty and occasional campaigns. He eventually led a small body of soldiers, earning trust through sound judgement, planning, provisions, negotiation and bringing people home. His world-weariness accumulated as villages were burned and rebuilt and disputed boundaries changed hands repeatedly. During a successful assault on a fortified crossing a valued younger comrade was killed; within a season a settlement restored almost the former border. Hrill performed his duty competently but struggled to explain what that death achieved. He left his last service honorably when his term ended, declining another term. His aging campaign horse retired before he tried life in Purewater, and he bought no replacement. He currently has neither horse nor squire; no tragic history for a former squire is established. Purewater was an attempt at a different life. After a few months, its crime and dishonor, culminating in Baron Di Teufel's knights bullying the town, prompted him to leave. He witnessed the baron's champion defeated by Halla, a dwarf fighter from the Forge Quarter, and found it unpleasant yet satisfying. Hrill seeks hope and useful purpose in the broader realm. He is personable, intelligent, resolute and tired of repeated costly fighting, while remaining willing to protect people and use necessary force. His passions are to be a good man, stop the killing and remain loyal to the Crown. Family names, former lord and company, particular wars, the crossing and fallen comrade's names, and former squire history remain open. No disgrace, atrocity, imposed personal culpability, formal knightly order or new obligation is established.",
+  "characteristics": {
+    "STR": 11,
+    "CON": 11,
+    "SIZ": 16,
+    "DEX": 14,
+    "INT": 15,
+    "POW": 8,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 4,
+    "magic_points": 8,
+    "movement": "6.096m (20 feet)"
+  },
+  "skills": {
+    "Athletics": 70,
+    "Boating": 22,
+    "Brawn": 70,
+    "Conceal": 27,
+    "Customs (Home culture)": 70,
+    "Dance": 24,
+    "Deceit": 30,
+    "Drive": 27,
+    "Endurance": 45,
+    "Evade": 28,
+    "First Aid": 29,
+    "Influence": 55,
+    "Insight": 59,
+    "Locale (Home region)": 40,
+    "Perception": 50,
+    "Ride": 55,
+    "Sing": 18,
+    "Stealth": 29,
+    "Swim": 22,
+    "Unarmed": 30,
+    "Willpower": 50,
+    "Language (Common)": 65,
+    "Courtesy": 53,
+    "Commerce": 30,
+    "Engineering": 40,
+    "Lore (Strategy and Tactics)": 75,
+    "Survival": 50,
+    "Combat Skill (Fighter)": 70,
+    "Lore (Military History)": 70
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 9,
+      "current_hp": 9
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Bash",
+        "Stun Location",
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ],
+      "storage": "Set beside pack immediately beside doorway working position,notreadiedwhileusingengineeringtools"
+    },
+    {
+      "name": "Short bow",
+      "damage": "1d6",
+      "size": "L",
+      "range": "45/300/600 feet",
+      "reload": 2,
+      "traits": [
+        "Impale"
+      ],
+      "storage": "Slung and unloaded whileworking,20arrowsinownquiver"
+    },
+    {
+      "name": "Common travelling clothes"
+    },
+    {
+      "name": "Chainmail (full set, AP 5)",
+      "worn": true,
+      "storage": "Worn, all pieces fastened"
+    },
+    {
+      "name": "Quiver with 20 arrows",
+      "storage": "18 existing arrows plus2boughtfromRellan,quiverfull; no shots duringmarketvisit",
+      "quantity": 20
+    },
+    {
+      "name": "Backpack"
+    },
+    {
+      "name": "Waterskin"
+    },
+    {
+      "name": "Bedroll"
+    },
+    {
+      "name": "Small empty sack"
+    },
+    {
+      "name": "Flint and tinder"
+    },
+    {
+      "name": "Two six-hour torches"
+    },
+    {
+      "name": "Belt pouch"
+    },
+    {
+      "name": "Longsword",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 6,
+      "hp": 12,
+      "traits": [
+        "Bleed",
+        "Impale"
+      ],
+      "carried": "Sheathed at belt by player order",
+      "storage": "Sheathed"
+    }
+  ],
+  "passions": {
+    "Uphold (Be a good man)": 58,
+    "Seek (Stop the killing)": 48,
+    "Loyalty (The Crown)": 43
+  },
+  "combat_styles": {
+    "Fighter (all basic and martial weapons, all shields)": 70,
+    "Longsword specialist": 75
+  },
+  "spells": {},
+  "powers": [
+    {
+      "name": "Combat Proficiency",
+      "effect": "+5 to Combat Skill and Unarmed, already included."
+    },
+    {
+      "name": "Weapon Specialization (Longsword)",
+      "effect": "+5% with longsword; one bonus parry without spending AP; bonus does not qualify for Rank. Draft weapon choice."
+    },
+    {
+      "name": "Weapon Master (Longsword)",
+      "effect": "Automatic Rank 2 ability with Combat Skill 70 and specialization. Double critical chance and improve damage modifier one step to +1d4 with longsword. Apply situationally; not included in base damage modifier."
+    },
+    {
+      "name": "Mounted Combat",
+      "effect": "Free Rank 1 creation choice; Ride 55 meets prerequisite. Mounted combat skill not capped by Ride; no mounted charge attack penalty; ignore first Ride penalty grade in combat. No mount owned yet."
+    }
+  ],
+  "extras": {
+    "class": "Fighter",
+    "rank": 2,
+    "rank_title": "Fighter",
+    "social_role": "Knight",
+    "race": "Human",
+    "species": "humanoid",
+    "culture": "Civilized",
+    "pronouns": "he/him",
+    "age_category": "Early forties",
+    "background": {
+      "confirmed": "Older knight and campaigner. Honor matters. Tired of fighting; seeks purpose and exploration beyond Purewater. Dislikes its crime and corruption. Works well with people and uses his intelligence; favor people and strategy over engineering. Hrill is resolute. Passions: be a good man; stop the killing; loyalty to the Crown.",
+      "not_assigned": [
+        "order",
+        "liege",
+        "specific wars",
+        "guilt",
+        "family",
+        "estate",
+        "starting location"
+      ],
+      "table_play": "Player says Hrill likes people, is communicative and chatty, while keeping watch; do not script his speech.",
+      "confirmed_recent_history": "Player says he had lived in Purewater for a few months; crime/dishonor and latest activity around the tourney prompted desire for change and departure. Specific witnessed events remain to be described."
+    },
+    "skill_allocation": {
+      "base": {
+        "Athletics": 25,
+        "Boating": 22,
+        "Brawn": 27,
+        "Conceal": 22,
+        "Customs (Home culture)": 70,
+        "Dance": 24,
+        "Deceit": 25,
+        "Drive": 22,
+        "Endurance": 22,
+        "Evade": 28,
+        "First Aid": 29,
+        "Influence": 20,
+        "Insight": 23,
+        "Locale (Home region)": 30,
+        "Perception": 23,
+        "Ride": 22,
+        "Sing": 18,
+        "Stealth": 29,
+        "Swim": 22,
+        "Unarmed": 25,
+        "Willpower": 16,
+        "Language (Common)": 65,
+        "Courtesy": 25,
+        "Commerce": 25,
+        "Engineering": 30,
+        "Lore (Strategy and Tactics)": 30,
+        "Survival": 19,
+        "Combat Skill (Fighter)": 25,
+        "Lore (Military History)": 30
+      },
+      "culture": {
+        "Conceal": 5,
+        "Deceit": 5,
+        "Drive": 5,
+        "Influence": 15,
+        "Insight": 15,
+        "Locale (Home region)": 10,
+        "Willpower": 15,
+        "Courtesy": 10,
+        "Commerce": 5,
+        "Lore (Military History)": 15
+      },
+      "class": {
+        "Combat Skill (Fighter)": 10,
+        "Brawn": 13,
+        "Athletics": 15,
+        "Lore (Strategy and Tactics)": 15,
+        "Ride": 15,
+        "Endurance": 13,
+        "Survival": 14,
+        "Lore (Military History)": 5
+      },
+      "bonus": {
+        "Combat Skill (Fighter)": 30,
+        "Brawn": 30,
+        "Athletics": 30,
+        "Lore (Military History)": 20,
+        "Lore (Strategy and Tactics)": 30,
+        "Influence": 20,
+        "Insight": 21,
+        "Courtesy": 18,
+        "Perception": 27,
+        "Survival": 17,
+        "Ride": 18,
+        "Endurance": 10,
+        "Engineering": 10,
+        "Willpower": 19
+      },
+      "ability_bonus": {
+        "Combat Skill (Fighter)": 5,
+        "Unarmed": 5
+      },
+      "culture_professional": [
+        "Courtesy",
+        "Commerce",
+        "Lore (Military History)"
+      ],
+      "class_professional": [
+        "Lore (Military History)",
+        "Lore (Strategy and Tactics)",
+        "Survival"
+      ],
+      "rank_qualifying_skills": {
+        "Athletics": 70,
+        "Brawn": 70,
+        "Combat Skill (Fighter)": 70,
+        "Lore (Military History)": 70,
+        "Lore (Strategy and Tactics)": 75
+      },
+      "pools": {
+        "culture": 100,
+        "class": 100,
+        "experienced_bonus": 300
+      },
+      "unspent_hobby_selection": false,
+      "hobby_professional": "Engineering"
+    },
+    "rules_source": "Vendored CFI SRD: Characters (experienced creation, derived attributes), Civilized culture, Fighter class and starting equipment. Fixed CFI base 2 AP + Rank 2 bonus 1. Five class skills at 70 excluding specialization. Two pools of 100 plus 300 experienced points.",
+    "age": 42,
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Hrill Helmdance -- Non-Player Character in this game (he was a player character in the s1 runs).\nLOOKS: A grey-templed human knight of forty-two in full chainmail, round shield, longsword and short bow; road-worn, kit kept well.\nCORE: Twenty years of Crown service taught him to fight. He is trying to find out whether he is any use for anything else.\nNATURE: Courteous, observant, a strategist who reads people and ground before he moves. Spares a beaten man when he can.\nWOUND: Too many killings done because he was told to.\nWANTS: To be a good man, and to stop the killing where he finds it.\nPRESSURE: Cannot walk past a wrong. Steps in, says who he is, and offers the other side a way to stand down; fights if they will not.\nPLAY HIM: passing through Purewater for the Tourney week. His thread is the agenda 'A wrong that goes up to the Crown'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 8,
+  "experience_rolls": 0,
+  "location": "myth-loc-b46458cc59e8",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-25T20:20:41"
+}
