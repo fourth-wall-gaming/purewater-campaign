@@ -4,7 +4,7 @@
   "type": "npc",
   "status": "active",
   "description": "Temerach's master at Caldreth: Second Clerk of the King's Closet, a minor court office that is cover for the Crown's intelligence service. He has a place at court and no deep, established power there, and his whole position is tenuous.",
-  "narrative": "Aldous Wren rose by being useful to people above him, and he has no family name\nor patron of his own to fall back on. He believes Temerach about the Baron and\nthe Movement, and he has twice carried her reports as far as he dared, which was\nnot far. Hanzo has thirty years of friends at court, and Lady Ysolde Marr's salon\nhas already noticed the clerk who asks about border barons. One wrong move against\nthe Baron and Wren is finished, and Temerach with him. He wants a case so plain\nthat he can put it in front of the King himself and survive it. He never comes to\nPurewater; the characters meet him only through Temerach and through paper.",
+  "narrative": "Aldous Wren rose by being useful to people above him, and he has no family name\nor patron of his own to fall back on. He believes Temerach about the Baron and\nthe Movement, and he has twice carried her reports as far as he dared, which was\nnot far. Hanzo has thirty years of friends at court, and Lady Ysolde Marr's salon\nhas already noticed the clerk who asks about border barons. One wrong move against\nthe Baron and Wren is finished, and Temerach with him. He wants a case so plain\nthat he can put it in front of the King himself and survive it. Some of what Temerach\nsends him comes from the Quiet Hand, and he does not know it. He never comes to\nPurewater; the characters meet him only through Temerach and through paper.",
   "characteristics": {
     "STR": 9,
     "CON": 11,
