@@ -4,6 +4,10 @@
 
 Every person in this book, in the Design Mechanism's stat block format. The principals use the major block, with characteristics, and the supporting cast uses the minor block. Initiative is given as it stands: under *Classic Fantasy Imperative*, armour a character is trained in does not count against them. The weapon tables include each character's Damage Modifier where it applies.
 
+Each stat block links to a Roll20 sheet for that character, in the JSON the Roll20 *Mythras* sheet imports.
+
+<!-- roll20 -->
+
 ## Principal Non-Player Characters
 
 <!-- statblocks: major -->

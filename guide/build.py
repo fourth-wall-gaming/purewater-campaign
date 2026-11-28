@@ -17,6 +17,7 @@ campaign files through a directive on a line of its own:
     <!-- map: districts/pearl -->   the sheet, downsized, with its key
     <!-- timeline -->, <!-- agendas -->, <!-- roster -->, <!-- areas -->
     <!-- lore: lore/...md -->       a lore entry, boxed
+    <!-- roll20 -->                 a link to every sheet in one Roll20 import file (web only)
     <!-- box --> ... <!-- endbox -->
     <!-- covers: beat-a, beat-b --> renders nothing: records which beats the prose
                                     around it tells, so a test can prove every beat
@@ -35,6 +36,7 @@ import yaml
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
+import roll20  # noqa: E402
 import statblock  # noqa: E402
 from house import house  # noqa: E402
 
@@ -134,6 +136,11 @@ def md_table(title, headers, rows):
 
 # ---------------------------------------------------------------- directives
 
+def roll20_link(slug):
+    return (f"<p class='roll20'><a href='../roll20/{slug}.json' download>"
+            f"Roll20 sheet (JSON)</a></p>")
+
+
 def d_statblock(data, arg):
     s = data["sheets"].get(arg)
     if not s:
@@ -147,7 +154,7 @@ def d_statblock(data, arg):
     note = (s.get("extras") or {}).get("stat_note")
     if note:
         prose += f"{house(note)}\n\n"
-    return prose + raw(statblock.to_html(s, lay), statblock.to_typst(s, lay))
+    return prose + raw(statblock.to_html(s, lay) + "\n" + roll20_link(arg), statblock.to_typst(s, lay))
 
 
 def d_statblocks(data, arg):
@@ -269,7 +276,12 @@ def d_sheet(data, arg):
     if not s:
         raise SystemExit(f"sheet: no sheet '{arg}'")
     lay = layout_of(s)
-    return raw(statblock.to_html(s, lay), statblock.to_typst(s, lay))
+    return raw(statblock.to_html(s, lay) + "\n" + roll20_link(arg), statblock.to_typst(s, lay))
+
+
+def d_roll20(data, _):
+    return raw(f"<p class='roll20'><a href='../roll20/all.json' download>Every sheet in this book, "
+               f"in one Roll20 import file (JSON)</a></p>", "")
 
 
 def d_covers(data, arg):
@@ -290,7 +302,7 @@ def expand(data, text, images):
             return ""
         fn = {"statblock": d_statblock, "statblocks": d_statblocks, "sheet": d_sheet, "covers": d_covers,
               "timeline": d_timeline, "agendas": d_agendas, "roster": d_roster,
-              "areas": d_areas, "lore": d_lore}.get(name)
+              "areas": d_areas, "lore": d_lore, "roll20": d_roll20}.get(name)
         if not fn:
             raise SystemExit(f"unknown directive: {name}")
         return fn(data, arg)
@@ -385,7 +397,8 @@ def build(pdf=True):
     data = load()
     images = Images()
     counts = {b["key"]: build_book(b, data, images, pdf) for b in BOOKS}
-    print(f"built {counts}, {len(images.done)} maps -> {OUT}")
+    sheets = roll20.write_all(data["sheets"], OUT / "roll20")
+    print(f"built {counts}, {len(images.done)} maps, {sheets} Roll20 sheets -> {OUT}")
 
 
 if __name__ == "__main__":

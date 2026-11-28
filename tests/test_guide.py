@@ -123,3 +123,34 @@ def test_the_players_guide_shows_no_secret_maps():
         for m in re.finditer(r"<!--\s*map:\s*(.*?)\s*-->", c.read_text()):
             assert not m.group(1).startswith(("secrets/", "encounters/")), \
                 f"players/{c.name} shows a Games Master's map: {m.group(1)}"
+
+
+def test_every_sheet_has_a_roll20_link(data, expanded):
+    text = "\n".join(v for k, v in expanded.items() if k in GM)
+    missing = [slug for slug in data["sheets"] if f"roll20/{slug}.json" not in text]
+    assert not missing, f"no Roll20 link for: {missing}"
+
+
+def test_roll20_sheets_match_the_import_format(data):
+    import roll20
+    keys = ["name", "cult_rank", "stats", "skills", "folk_spells", "theism_spells", "sorcery_spells",
+            "mysticism_spells", "hit_locations", "combat_styles", "attributes", "notes", "features",
+            "cults", "spirits", "natural_armor"]
+    for slug, s in data["sheets"].items():
+        r = roll20.to_roll20(s)
+        assert list(r) == keys, slug
+        assert [list(x)[0] for x in r["stats"]] == list(roll20.STATS), slug
+        assert all(re.fullmatch(r"\d\d(-\d\d)?", h["range"]) for h in r["hit_locations"]), slug
+        assert set(r["attributes"]) == {"action_points", "damage_modifier", "magic_points", "strike_rank", "movement"}
+
+
+def test_players_roll20_sheets_keep_the_secrets(data):
+    """The Players' Guide links each of its sheets to a Roll20 file a player will open."""
+    import json
+    import roll20
+    linked = {m.group(1) for c in PLAYERS for m in re.finditer(r"<!--\s*sheet:\s*(\S+)\s*-->", c.read_text())}
+    bad = []
+    for slug in sorted(linked):
+        text = json.dumps(roll20.to_roll20(data["sheets"][slug]))
+        bad += [f"{slug}: {m.group(0)}" for pat in SPOILERS for m in re.finditer(pat, text, re.I)]
+    assert not bad, "a player's Roll20 sheet leaks:\n" + "\n".join(bad)
