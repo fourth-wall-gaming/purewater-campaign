@@ -1,4 +1,5 @@
-"""Convert a Mythras sheet to the JSON the Roll20 Mythras sheet imports.
+"""Convert a Mythras sheet to the JSON the Roll20 Mythras sheet imports: the
+shape the Mythras Encounter Generator exports (https://mythras.skoll.xyz/instructions/).
 
     uv run --with pyyaml --with pillow python guide/roll20.py                   every sheet, as one list, to stdout
     ... roll20.py randall blau                        just those
@@ -14,9 +15,10 @@ import re
 import sys
 from pathlib import Path
 
-from statblock import LOC_ORDER
+from statblock import LOC_ORDER, NO_DM
 
 STATS = ("STR", "CON", "SIZ", "DEX", "INT", "POW", "CHA")
+TWO_HANDED = re.compile(r"staff|great|halberd|longspear|pike|maul|pole|glaive|two-hand", re.I)
 
 
 def _range(r):
@@ -29,10 +31,7 @@ def _range(r):
 def _movement(m):
     m = str(m or "").strip()
     hit = re.fullmatch(r"(\d+(?:\.\d+)?)\s*m?", m)
-    if hit:
-        metres = float(hit.group(1))
-        return f"{metres:g}m ({int(round(metres / 0.3))}')"
-    return m
+    return f"{float(hit.group(1)):g}" if hit else m
 
 
 def _features(sheet):
@@ -64,10 +63,21 @@ def _weapons(sheet):
         ap, hp = e.get("ap"), e.get("hp")
         if (ap is None or hp is None) and "/" in str(e.get("ap_hp") or ""):
             ap, hp = (int(x) if x.strip().isdigit() else x.strip() for x in e["ap_hp"].split("/", 1))
+        ranged = e.get("type") == "ranged" or bool(e.get("range"))
+        if ranged:
+            kind = "ranged"
+        elif "shield" in e["name"].lower():
+            kind = "shield"
+        else:
+            kind = "2h-melee" if TWO_HANDED.search(e["name"]) else "1h-melee"
         out.append({"name": e["name"], "damage": str(e["damage"]),
-                    "size": e.get("size") or e.get("force") or "", "reach": e.get("reach") or e.get("range") or "",
-                    "ap": ap if ap is not None else "", "hp": hp if hp is not None else "",
-                    "effects": e.get("effects") or e.get("notes") or ""})
+                    "ap": ap if ap is not None else 0, "hp": hp if hp is not None else 0,
+                    "size": e.get("size") or e.get("force") or "",
+                    "add_damage_modifier": not NO_DM.search(e["name"]),
+                    "reach": "" if ranged else e.get("reach") or "",
+                    "effects": e.get("effects") or e.get("notes") or "",
+                    "range": e.get("range") or "" if ranged else "",
+                    "type": kind})
     return out
 
 
