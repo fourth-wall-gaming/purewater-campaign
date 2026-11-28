@@ -42,7 +42,7 @@ After that, the road north, to the elven teaching house at Wind Stair, and after
 
 ## Nimras
 
-Nimras is a mage for hire who is learning which clients cost more than they pay. His business is already running. He does lawful work for a fee, for Hester, for merchants and for a growing list of the nobility on the Grand Canal. **The characters can hire him.** He will do what they pay for, and he will ask what they want it for.
+Nimras is a mage for hire who is learning which clients cost more than they pay. His business is already running. He does lawful work for a fee, for Hesper, for merchants and for a growing list of the nobility on the Grand Canal. **The characters can hire him.** He will do what they pay for, and he will ask what they want it for.
 
 **His steps:** jobs for whoever pays, each a small adventure of its own. This week Hesper's people pay him to read what kind of working marked a room, and he keeps a room in the Merchant's Quarter with a card on the door for anybody else.
 
