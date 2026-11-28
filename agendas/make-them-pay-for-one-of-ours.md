@@ -9,6 +9,7 @@ priority: 3
 holder: "myth-char-7b078f2349da"
 targets: ["myth-faction-37a5ba90873e", "myth-faction-82436b58c490"]
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What she wants.** Emmit Rill has a wire-bound jaw and no wages, and two boatmen

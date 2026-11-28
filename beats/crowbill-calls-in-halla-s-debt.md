@@ -10,6 +10,8 @@ agenda: "myth-agenda-halla-owe-nothing"
 place: "myth-loc-941ec73f1da6"
 cast: ["myth-char-77a79270f637", "myth-char-e303e68fea08", "myth-char-e1719b602c86"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/night"
 ---
 
 Crowbill's runner finds Halla at Dagna's yard after the Single Combat. The terms are plain: work, not money. Crowbill wants a dwarf who can be trusted to keep his word, and that is what Halla has always been.

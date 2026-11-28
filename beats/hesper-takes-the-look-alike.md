@@ -10,6 +10,8 @@ agenda: "myth-agenda-c447b43512d4"
 place: "myth-loc-3e03305b5abb"
 cast: ["myth-char-156265245397", "myth-char-28320448049e", "myth-char-5aa2aad55f3b", "myth-char-06f87a379bbf"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/dawn"
 ---
 
 Marisette does not wait for the Watch. By midnight the house has given her a

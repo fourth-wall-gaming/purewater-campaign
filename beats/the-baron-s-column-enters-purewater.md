@@ -10,6 +10,8 @@ agenda: "myth-agenda-e0469a5c2863"
 place: "myth-loc-b46458cc59e8"
 cast: ["myth-char-cee57a7f5de2", "myth-char-dbb5fdad535d", "myth-char-fff1e79e219c"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/day"
 ---
 
 Twenty-odd Dragon Knights, banners cased against the damp, and behind

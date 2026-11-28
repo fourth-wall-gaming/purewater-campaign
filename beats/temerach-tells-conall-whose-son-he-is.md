@@ -10,6 +10,8 @@ agenda: "myth-agenda-aa7c6a03fc20"
 place: "myth-loc-93c75b267cb2"
 cast: ["myth-char-06f87a379bbf", "myth-char-a34f0237a753"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/night"
 ---
 
 She has not been waiting for courage. She has been waiting for the moment the

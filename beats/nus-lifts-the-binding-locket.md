@@ -12,6 +12,8 @@ agenda: "myth-agenda-fa6bf991c984"
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-df4b5d854459", "myth-char-5aa2aad55f3b", "myth-char-cee57a7f5de2", "myth-char-dbb5fdad535d"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/night"
 ---
 
 **THE HINGE OF THE WHOLE ADVENTURE.**

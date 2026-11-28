@@ -9,6 +9,8 @@ agenda: null
 place: "myth-loc-95b0d058ff45"
 cast: ["myth-char-a34f0237a753", "myth-char-cee57a7f5de2"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/day"
 ---
 
 **The set piece of Act III.**

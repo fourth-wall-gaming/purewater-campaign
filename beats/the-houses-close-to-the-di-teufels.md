@@ -14,6 +14,8 @@ agenda: "myth-agenda-c447b43512d4"
 place: "myth-loc-6062ee281912"
 cast: ["myth-char-28320448049e", "myth-char-49ee20e7a554"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/night"
 ---
 
 Constantine comes to the Mother of Pearl with smoke still in her hair -- or, if

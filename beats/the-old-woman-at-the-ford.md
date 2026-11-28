@@ -9,6 +9,8 @@ agenda: null
 place: "myth-loc-e68bde0d7264"
 cast: ["myth-char-d8b643d61817"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/dawn"
 ---
 
 Carts three deep at the gravel ford, heat, horses, crushed fennel, and

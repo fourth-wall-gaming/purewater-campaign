@@ -9,6 +9,8 @@ agenda: null
 place: null
 cast: ["myth-char-1ebc75c92e6a"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/night"
 ---
 
 At night, for the evidence, himself, because he cannot report the loss to his

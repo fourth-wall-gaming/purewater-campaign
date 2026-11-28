@@ -10,6 +10,8 @@ agenda: "myth-agenda-2439f19d6b5c"
 place: "myth-loc-e4becf72aa90"
 cast: ["myth-char-7b078f2349da"]
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+2/dawn"
 ---
 
 **CONDITIONAL BEAT -- fires only if *Make them pay for one of ours* has reached 4,

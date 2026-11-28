@@ -10,6 +10,8 @@ agenda: "myth-agenda-8ae3c076d6a9"
 place: "myth-loc-7c1e9a4d0b62"
 cast: ["myth-char-33c0da8d53fe", "myth-char-dbb5fdad535d"]
 created_at: "2026-10-05T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+2/night"
 ---
 
 **Only if *Make Randall say it* has reached 3** and nobody has turned him. If

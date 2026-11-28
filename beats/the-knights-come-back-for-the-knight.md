@@ -10,6 +10,8 @@ agenda: "myth-agenda-hrill-wrong"
 place: "myth-loc-e4becf72aa90"
 cast: ["myth-char-07bc6645bb49"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/night"
 ---
 
 Six Dragon Knights come for Hrill where he is lodging, after dark, to finish what he started on the stair. The watch has written orders not to act, and does not.

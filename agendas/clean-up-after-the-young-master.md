@@ -9,6 +9,7 @@ priority: 4
 holder: "myth-char-dbb5fdad535d"
 targets: ["myth-char-1ebc75c92e6a"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Commander Vask -- Blau to the men -- is the albino

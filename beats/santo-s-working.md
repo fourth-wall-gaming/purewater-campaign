@@ -10,6 +10,8 @@ agenda: "myth-agenda-a070bb7c02b6"
 place: "myth-loc-d70253b09da8"
 cast: ["myth-char-1ebc75c92e6a", "myth-char-b713577f61eb", "myth-char-d8b643d61817", "myth-char-5c39daf64e36"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/night"
 ---
 
 The inciting event of the campaign, and **the dice decide which one it is.**

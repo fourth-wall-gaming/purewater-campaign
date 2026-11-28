@@ -10,6 +10,8 @@ agenda: "myth-agenda-nimras-clients"
 place: "myth-loc-477fc558c083"
 cast: ["myth-char-4fc52ae14026", "myth-char-156265245397"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 Nimras keeps a room in the Merchant's Quarter with a card on the door. This week Hesper's people pay him for a small job: to read what kind of working left the marks on a particular room. He does it, prices it fairly, and does not ask who wants to know.

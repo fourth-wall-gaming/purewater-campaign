@@ -12,6 +12,8 @@ agenda: null
 place: "myth-loc-d70253b09da8"
 cast: ["myth-char-06f87a379bbf", "myth-char-49ee20e7a554", "myth-char-b713577f61eb"]
 created_at: "2026-10-05T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 **The moment Conall learns what was done at the Sylph's Embrace, he investigates

@@ -10,6 +10,8 @@ agenda: "myth-agenda-hrill-wrong"
 place: "myth-loc-e4becf72aa90"
 cast: ["myth-char-07bc6645bb49"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 Three Dragon Knights are taking a boat off a water-stair on the Shoals, the way they take everything. A grey-templed knight in mail steps down onto the stair between them and the boatman, says his name, and tells them to give the man his boat back.

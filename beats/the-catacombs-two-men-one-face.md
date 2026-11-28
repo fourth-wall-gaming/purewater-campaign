@@ -11,6 +11,8 @@ agenda: "myth-agenda-c447b43512d4"
 place: "myth-loc-3e03305b5abb"
 cast: ["myth-char-28320448049e", "myth-char-156265245397", "myth-char-5aa2aad55f3b", "myth-char-06f87a379bbf", "myth-char-d8b643d61817", "myth-char-5c39daf64e36"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/dawn"
 ---
 
 **THE PIVOTAL SCENE OF THE OPENING, and where the party is made.**

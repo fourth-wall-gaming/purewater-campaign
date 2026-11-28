@@ -10,6 +10,8 @@ agenda: "myth-agenda-halla-owe-nothing"
 place: "myth-loc-eb0e6fbaed52"
 cast: ["myth-char-77a79270f637", "myth-char-cac22cc2cbf6", "myth-char-a46cf24af084"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/day"
 ---
 
 **The final of the Single Combat**, and the last bout before *The champion takes the sand -- and wins* is settled. Halla has won every bout to get here, with axe and shield and very little talk, and the crowd has started shouting for the dwarf.

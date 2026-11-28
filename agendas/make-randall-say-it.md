@@ -9,6 +9,7 @@ priority: 3
 holder: "myth-char-33c0da8d53fe"
 targets: ["myth-char-5aa2aad55f3b", "myth-char-df4b5d854459"]
 created_at: "2026-10-05T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Seven years ago, on the Pearl Quay in front of the Promise of

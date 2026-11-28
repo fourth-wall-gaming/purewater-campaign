@@ -9,6 +9,7 @@ priority: 3
 holder: "myth-char-a34f0237a753"
 targets: ["myth-char-06f87a379bbf", "myth-char-cee57a7f5de2"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What she wants.** Temerach Nebulo of the Swords of the Lake came from Caldreth

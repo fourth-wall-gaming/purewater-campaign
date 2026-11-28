@@ -9,6 +9,7 @@ priority: 4
 holder: "myth-faction-37a5ba90873e"
 targets: ["myth-loc-93c75b267cb2", "myth-faction-82436b58c490"]
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What they want.** Not conquest. *Habit.* Every day the Knights take a bridge, a

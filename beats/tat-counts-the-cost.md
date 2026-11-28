@@ -10,6 +10,8 @@ agenda: "myth-agenda-a253870b6526"
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-fff1e79e219c"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/night"
 ---
 
 Tat counts the cost in the open if anyone is watching: men lost, a

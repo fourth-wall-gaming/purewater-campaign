@@ -11,6 +11,8 @@ agenda: null
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-cac22cc2cbf6", "myth-char-a34f0237a753", "myth-char-df4b5d854459"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/dusk"
 ---
 
 **The third ending, and the one the players have to earn.** Only fires if the

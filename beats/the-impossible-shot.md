@@ -11,6 +11,8 @@ agenda: "myth-agenda-aa7c6a03fc20"
 place: "myth-loc-eb0e6fbaed52"
 cast: ["myth-char-a34f0237a753", "myth-char-cee57a7f5de2", "myth-char-eb79260a2a9b"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/dusk"
 ---
 
 **The last image of the second ending.** It fires after the Prince is summoned

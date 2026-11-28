@@ -9,6 +9,7 @@ priority: 4
 holder: "myth-char-cee57a7f5de2"
 targets: ["myth-char-cac22cc2cbf6"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Nobody -- not a servant, not a priest, not a

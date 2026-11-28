@@ -52,6 +52,7 @@ which is correct.
 | Journal events | 1 |
 | Agendas | 19 |
 | Beats | 45 |
+| Adventure templates | 1 |
 | Facts | 17 |
 
 ### Layout
@@ -60,6 +61,7 @@ which is correct.
 |---|---|
 | `agendas/` | What each character or faction wants, on a progress clock (markdown + frontmatter) |
 | `beats/` | What happens next if nobody interferes, scheduled in world time (markdown + frontmatter) |
+| `adventures/` | Prepared adventures as templates: a start, and the agendas and beats tagged to them (mythras-gm 1.1) |
 | `characters/` | `pcs/`, `npcs/`, `creatures/` — full Mythras sheets as JSON, with prose and actor notes |
 | `templates/` | Reusable stat blocks the engine can `spawn` (Dragon Knights, the Watch, cutpurses) |
 | `locations/` | Places, with staging notes and a **Map:** line naming the sheet they appear on |
