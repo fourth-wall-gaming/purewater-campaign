@@ -89,8 +89,8 @@ of the Hand, kept watch on Conall, then healed and trained him and handed him to
 **Temerach and the Crown.** Temerach worked for years beside Johz as an
 investigator in Caldreth, and through him knows the Hand exists, though not its
 shape. The Hand feeds her network by roads she has stopped asking about, and
-through her it reaches the Crown: what she sends [[Aldous Wren]] is partly the
-Hand's work, and Wren does not know it. This is the Hand's way: it acts through
+through her it reaches the Crown: what she sends [[Aldous Fenwick]] is partly the
+Hand's work, and Fenwick does not know it. This is the Hand's way: it acts through
 others and takes no power for itself. This week, once Hesper has the truth of the
 catacombs night, they seek out Temerach and Conall on Johz's word.
 
