@@ -346,7 +346,7 @@ def build_book(book, data, images, pdf):
         next_l = (f"<a href='{chs[i + 1]['page']}'>{html.escape(chs[i + 1]['title'])} &rarr;</a>"
                   if i + 1 < len(chs) else "")
         out = pandoc(["-f", "markdown", "-t", "html5", "--template", str(GUIDE / "templates" / "page.html"),
-                      "--toc", "--toc-depth=3", "-M", f"pagetitle={c['title']}", "-V", f"book={TITLE}",
+                      "--toc", f"--toc-depth={4 if c['slug'] == 'statistics' else 3}", "-M", f"pagetitle={c['title']}", "-V", f"book={TITLE}",
                       "-V", f"booktitle={book['title']}", "-V", f"bookkey={key}",
                       "-V", f"other={other['title']}", "-V", f"otherkey={other['key']}",
                       "-V", f"part={c['part']}", "-V", f"nav={nav}", "-V", f"prev={prev_l}",
