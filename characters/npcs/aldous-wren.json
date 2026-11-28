@@ -1,0 +1,157 @@
+{
+  "id": "myth-char-63bec27869aa",
+  "name": "Aldous Wren",
+  "type": "npc",
+  "status": "active",
+  "description": "Temerach's master at Caldreth: Second Clerk of the King's Closet, a minor court office that is cover for the Crown's intelligence service. He has a place at court and no deep, established power there, and his whole position is tenuous.",
+  "narrative": "Aldous Wren rose by being useful to people above him, and he has no family name\nor patron of his own to fall back on. He believes Temerach about the Baron and\nthe Movement, and he has twice carried her reports as far as he dared, which was\nnot far. Hanzo has thirty years of friends at court, and Lady Ysolde Marr's salon\nhas already noticed the clerk who asks about border barons. One wrong move against\nthe Baron and Wren is finished, and Temerach with him. He wants a case so plain\nthat he can put it in front of the King himself and survive it. He never comes to\nPurewater; the characters meet him only through Temerach and through paper.",
+  "characteristics": {
+    "STR": 9,
+    "CON": 11,
+    "SIZ": 11,
+    "DEX": 12,
+    "INT": 16,
+    "POW": 13,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 2,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 21,
+    "Brawn": 20,
+    "Conceal": 40,
+    "Customs": 70,
+    "Dance": 30,
+    "Deceit": 62,
+    "Endurance": 22,
+    "Evade": 24,
+    "First Aid": 27,
+    "Influence": 58,
+    "Insight": 72,
+    "Locale": 40,
+    "Native Tongue": 76,
+    "Perception": 60,
+    "Ride": 35,
+    "Stealth": 35,
+    "Unarmed": 21,
+    "Willpower": 55,
+    "Bureaucracy": 75,
+    "Courtesy": 68,
+    "Literacy": 80,
+    "Lore (The Court at Caldreth)": 70
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 3,
+      "current_hp": 3
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "notes": "Bleed, Impale",
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    }
+  ],
+  "passions": {
+    "Loyalty to the Crown": 65,
+    "Fear of losing my place at court": 60
+  },
+  "combat_styles": {
+    "Courtier (dagger)": 30
+  },
+  "spells": null,
+  "extras": {
+    "character_type": "Minor Character",
+    "location": "Caldreth (offscreen)",
+    "gender": "male",
+    "pronouns": "he/him"
+  },
+  "fatigue": "Fresh",
+  "luck_current": 2,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-28T00:00:00",
+  "actor_notes": "Aldous Wren\nLOOKS: Forty, lean, ink on the second finger, a good coat worn a year too long.\nCORE: A clever clerk with a seat at the back of the room, who knows exactly how little stands between him and the door.\nNATURE: Careful, dry, quick to see a risk and slow to take one.\nWOUND: He has no one to fall back on.\nWANTS: A case against the Baron plain enough to carry to the King and survive.\nPRESSURE: He goes quiet and asks for it in writing.\nKEY: \"Bring me something the King can read in one sitting, and I will put it in his hand.\""
+}
