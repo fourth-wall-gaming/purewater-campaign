@@ -85,9 +85,6 @@ def _notes(sheet):
     # A player character's description is written for the Games Master and
     # carries the secrets, so the player's own sheet goes without it.
     parts = [] if sheet.get("_kind") == "pcs" else [sheet.get("description") or ""]
-    passions = sheet.get("passions") or {}
-    if passions:
-        parts.append("Passions: " + ", ".join(f"{k} {v}%" for k, v in passions.items()))
     armour = [e["name"] for e in sheet.get("equipment") or [] if isinstance(e, dict) and e.get("armor") and e.get("ap")]
     if armour:
         parts.append("Armour: " + "; ".join(armour))
@@ -110,7 +107,8 @@ def to_roll20(sheet):
         "name": sheet["name"],
         "cult_rank": "None",
         "stats": [{k: c[k]} for k in STATS if k in c],
-        "skills": [{k: v} for k, v in (sheet.get("skills") or {}).items()],
+        # The generator has no passions field; they go in as custom skills.
+        "skills": [{k: v} for k, v in {**(sheet.get("skills") or {}), **(sheet.get("passions") or {})}.items()],
         **_spells(sheet),
         "hit_locations": [{"name": h["name"].capitalize(), "range": _range(h.get("range")),
                            "hp": h.get("hp", 0), "ap": h.get("ap", 0)} for h in locs],
