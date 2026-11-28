@@ -128,7 +128,8 @@ def test_the_readme_counts_match_the_disk():
                            ("Factions", "factions/*.md"),
                            ("Agendas", "agendas/*.md"),
                            ("Beats", "beats/*.md"),
-                           ("Facts", "facts/*.md")):
+                           ("Facts", "facts/*.md"),
+                           ("Adventure templates", "adventures/*.md")):
         actual = len(glob.glob(str(ROOT / pattern)))
         m = re.search(rf"\|\s*{label}\s*\|\s*(\d+)", readme)
         assert m, f"README has no {label} row"

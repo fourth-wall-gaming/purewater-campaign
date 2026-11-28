@@ -12,6 +12,8 @@ agenda: null
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-5c39daf64e36", "myth-char-cac22cc2cbf6", "myth-char-6ecea7177538"]
 created_at: "2026-10-04T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/night"
 ---
 
 She has seen his face for four seconds after ten years, and she is not going to

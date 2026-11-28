@@ -9,6 +9,7 @@ priority: 5
 holder: "myth-char-1ebc75c92e6a"
 targets: ["myth-char-b713577f61eb", "myth-char-49ee20e7a554"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** One girl. Santo sees [[Emmeralda]] dance on his first

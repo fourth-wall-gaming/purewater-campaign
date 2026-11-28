@@ -9,6 +9,8 @@ agenda: null
 place: null
 cast: ["myth-char-e303e68fea08"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/dawn"
 ---
 
 He collects a PC off a ledge at first light, as he has done to people in this

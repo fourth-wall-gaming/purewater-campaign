@@ -14,6 +14,7 @@ agenda: null
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-6ecea7177538", "myth-char-cac22cc2cbf6"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **This beat has no time and never fires on its own** -- though in the natural

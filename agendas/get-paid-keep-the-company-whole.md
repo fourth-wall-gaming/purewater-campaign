@@ -9,6 +9,7 @@ priority: 2
 holder: "myth-char-fff1e79e219c"
 targets: ["myth-faction-37a5ba90873e"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Tat Atarer is a mercenary captain, not a fanatic. The

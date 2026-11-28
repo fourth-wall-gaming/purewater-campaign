@@ -9,6 +9,8 @@ agenda: null
 place: "myth-loc-93c75b267cb2"
 cast: []
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/day"
 ---
 
 **Tourney day three, and the only event that leaves the Tournament Ground.**

@@ -10,6 +10,8 @@ agenda: "myth-agenda-e0469a5c2863"
 place: "myth-loc-eb0e6fbaed52"
 cast: ["myth-char-cac22cc2cbf6", "myth-char-cee57a7f5de2", "myth-char-a46cf24af084"]
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/day"
 ---
 
 THE CLIMAX THE WHOLE CLOCK RUNS TOWARD, and it is a real fight, not a formality.

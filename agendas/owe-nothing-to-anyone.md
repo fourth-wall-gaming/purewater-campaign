@@ -9,6 +9,7 @@ priority: 2
 holder: "myth-char-77a79270f637"
 targets: ["myth-char-e303e68fea08"]
 created_at: "2026-11-28T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **Halla's thread, carried from the s1 runs.** Halla is a dwarf of the Forge Quarter who owes Crowbill for the stolen silver planted in his sister Dagna's boat yard. He has entered the Single Combat to win the purse and be clear of it. He is good enough to reach the final, and he loses it to the champion, because there is a dragon-knight inside the champion.

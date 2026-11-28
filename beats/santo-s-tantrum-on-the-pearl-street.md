@@ -10,6 +10,8 @@ agenda: "myth-agenda-a070bb7c02b6"
 place: "myth-loc-6062ee281912"
 cast: ["myth-char-1ebc75c92e6a", "myth-char-49ee20e7a554", "myth-char-dbb5fdad535d"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/dusk"
 ---
 
 **Fires if Santo does not have her** -- the working failed, or the boat did.

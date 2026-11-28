@@ -10,6 +10,8 @@ agenda: null
 place: "myth-loc-b46458cc59e8"
 cast: ["myth-char-5aa2aad55f3b", "myth-char-cee57a7f5de2"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/day"
 ---
 
 Caravan Square, mid-morning, the column coming through the gate, and every eye in

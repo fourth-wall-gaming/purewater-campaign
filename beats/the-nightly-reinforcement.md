@@ -10,6 +10,8 @@ agenda: "myth-agenda-55bff683c859"
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-cac22cc2cbf6", "myth-char-cee57a7f5de2"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+4/night"
 ---
 
 Every night, the ritual. Anyone close enough to hear it learns the two

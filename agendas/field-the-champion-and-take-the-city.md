@@ -9,6 +9,7 @@ priority: 5
 holder: "myth-char-cee57a7f5de2"
 targets: ["myth-char-cac22cc2cbf6", "myth-faction-2b6cfc142c63"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Not standing. **The room.**

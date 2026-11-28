@@ -11,6 +11,8 @@ agenda: "myth-agenda-e0469a5c2863"
 place: "myth-loc-d09bf7a910cb"
 cast: ["myth-char-cee57a7f5de2", "myth-char-dbb5fdad535d", "myth-char-df4b5d854459"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/dawn"
 ---
 
 **Only if the locket was taken.**

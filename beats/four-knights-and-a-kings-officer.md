@@ -9,6 +9,8 @@ agenda: null
 place: "myth-loc-d7201945f52a"
 cast: ["myth-char-a34f0237a753"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/day"
 ---
 
 A day short of the city. Four knights, bored, who stop a King's officer

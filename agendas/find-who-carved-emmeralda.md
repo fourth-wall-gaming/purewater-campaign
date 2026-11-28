@@ -9,6 +9,7 @@ priority: 4
 holder: "myth-char-28320448049e"
 targets: ["myth-char-b713577f61eb", "myth-faction-c22ef5f70cb3"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What she wants.** Marisette rules the Pearl. A girl of hers has been

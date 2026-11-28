@@ -9,6 +9,7 @@ priority: 2
 holder: "myth-char-1f1bcc8ed954"
 targets: ["myth-faction-2b6cfc142c63", "myth-loc-6f1056d77024"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What she wants.** The Lake Lady's Tourney is the year's holy business

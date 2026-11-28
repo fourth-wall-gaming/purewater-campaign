@@ -12,6 +12,8 @@ agenda: "myth-agenda-8ae3c076d6a9"
 place: "myth-loc-6062ee281912"
 cast: ["myth-char-33c0da8d53fe"]
 created_at: "2026-10-05T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 The Pearl already thinks it was Randall: half the hall at the Sylph's Embrace

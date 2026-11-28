@@ -10,6 +10,8 @@ agenda: "myth-agenda-a070bb7c02b6"
 place: "myth-loc-d70253b09da8"
 cast: ["myth-char-1ebc75c92e6a", "myth-char-49ee20e7a554", "myth-char-b713577f61eb"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 **Only fires if the working took and he failed to get her out of the house on

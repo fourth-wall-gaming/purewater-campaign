@@ -10,6 +10,8 @@ agenda: "myth-agenda-630e0bafcdf7"
 place: "myth-loc-0900adc8395d"
 cast: ["myth-char-cee57a7f5de2"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+2/night"
 ---
 
 A quiet boat and a sealed packet from Lady Ysolde Marr at Caldreth: word from

@@ -9,6 +9,7 @@ priority: 2
 holder: "myth-char-df4b5d854459"
 targets: ["myth-char-cee57a7f5de2", "myth-faction-b13b4eec5c17"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Nus is a pickpocket with more nerve than sense who

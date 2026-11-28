@@ -12,6 +12,8 @@ agenda: null
 place: null
 cast: ["myth-char-b74e0a3c1d58"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/day"
 ---
 
 Fifty, distinguished, guild indigo, instruments kept beautifully, and he has

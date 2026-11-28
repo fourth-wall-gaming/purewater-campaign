@@ -11,6 +11,8 @@ agenda: "myth-agenda-8ae3c076d6a9"
 place: "myth-loc-d09bf7a910cb"
 cast: ["myth-char-33c0da8d53fe", "myth-char-dbb5fdad535d", "myth-char-df4b5d854459"]
 created_at: "2026-10-05T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+5/dawn"
 ---
 
 **Only if the locket was taken.** Braids into *The Lullwater burns*: this is how

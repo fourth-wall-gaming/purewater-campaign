@@ -9,6 +9,8 @@ onscreen_if: "Any PC entering the city by the Gate of Triumph -- which is Conall
 agenda: "myth-agenda-a6db36c7e985"
 place: "myth-loc-b46458cc59e8"
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+0/day"
 ---
 
 THE FIRST THING PUREWATER TEACHES YOU, and it costs nothing and takes four

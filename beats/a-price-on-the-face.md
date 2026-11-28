@@ -10,6 +10,8 @@ agenda: "myth-agenda-a0372f11e971"
 place: "myth-loc-93c75b267cb2"
 cast: ["myth-char-dbb5fdad535d"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+3/dusk"
 ---
 
 **Only reachable once *A di Teufel who is not his* has been activated.**

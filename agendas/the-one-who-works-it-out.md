@@ -9,6 +9,7 @@ priority: 1
 holder: "myth-char-npc-kag"
 targets: ["myth-char-e303e68fea08"]
 created_at: "2026-09-18T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **Kag's own track, and it does not touch the plot.** She is not chasing the
