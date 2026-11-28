@@ -78,6 +78,22 @@ reached Purewater, and the seizing of [[Conall]] and [[Randall]] into the cataco
 was the Hand controlling a volatile night and getting at the truth -- and keeping
 the soul-knife out of worse hands -- not the cruelty it appeared to be.
 
+**The twins are the Hand's old charge.** When their mother died among the street
+children, Hesper noticed the boys and knew whose sons they were. The Hand split
+them so the two faces would never be seen together: Hesper carried [[Conall]] to a
+militiaman's family in Ashwick and has watched [[Randall]] on the Pearl ever since.
+At the other end, **Old Johz**, a Master Assayer of [[The King's Assay]] and a man
+of the Hand, kept watch on Conall, then healed and trained him and handed him to
+[[Temerach Nebulo]].
+
+**Temerach and the Crown.** Temerach worked for years beside Johz as an
+investigator in Caldreth, and through him knows the Hand exists, though not its
+shape. The Hand feeds her network by roads she has stopped asking about, and
+through her it reaches the Crown: what she sends [[Aldous Wren]] is partly the
+Hand's work, and Wren does not know it. This is the Hand's way: it acts through
+others and takes no power for itself. This week, once Hesper has the truth of the
+catacombs night, they seek out Temerach and Conall on Johz's word.
+
 For the party, this means a **secret patron**. If they prove themselves against the
 Baron, a door will quietly open, a guard will be looking the wrong way, the thing
 they need will already be where they need it. They may, in time, learn whose hand

@@ -26,9 +26,11 @@ To Purewater, Hesper is Marisette's mage-enforcer: cold, quiet and dangerous, ab
 
 Hesper is very calm, very quick and privately entertained by the world. They enjoy precision the way other people enjoy music. They are far kinder than the work requires, and they think of that kindness as their one professional weakness, because gratitude produces descriptions, and a described intelligencer is a dead one.
 
+Hesper has known the twins longer than anybody living. When their mother died among the street children, it was Hesper who noticed the boys, Hesper who carried Conall out of the city to Ashwick, and Hesper who has kept an eye on Randall on the Pearl ever since. Old Johz watched over Conall at the other end. Neither boy knows any of it.
+
 > "I am going to help you, and you are not going to tell anyone that I did."
 
-**This week** Hesper takes both men with the face before dawn on the second day, as Marisette orders, without a fight worth the name. They are also working in secret against the Awake the Dragon Movement, and they are the best hidden patron the characters could find, if the characters ever see past the costume. They will never take credit or seize power, and they will spare whoever they can. Under pressure the warmth goes and only economy is left: shorter sentences, exact numbers, no adjectives at all. Then they will tell you the true and unpleasant thing rather than let you walk off comfortable.
+**This week** Hesper takes both men with the face before dawn on the second day, as Marisette orders, without a fight worth the name. Once they have the truth of the night, they seek out Temerach and Conall, on Johz's word. They are also working in secret against the Awake the Dragon Movement, and they are the best hidden patron the characters could find, if the characters ever see past the costume. They will never take credit or seize power, and they will spare whoever they can. Under pressure the warmth goes and only economy is left: shorter sentences, exact numbers, no adjectives at all. Then they will tell you the true and unpleasant thing rather than let you walk off comfortable.
 
 ## Constantine
 

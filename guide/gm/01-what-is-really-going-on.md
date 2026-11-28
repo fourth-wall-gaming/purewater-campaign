@@ -66,7 +66,7 @@ Santo wants a girl. **Emmeralda** is the finest dancer on the Pearl, and he want
 
 The Baron does not know he has three sons. Long before his open descent he seduced and broke a young elven mage, who fled to Purewater and died there when her children were small. She was the only person who ever saw what he was, and *What the Dragons Were* tells what she saw.
 
-She bore twins. **Randall** was raised by the women of a pleasure house on the Pearl and became a thief. **Conall** was taken to Ashwick, pulled out of a ditch at nineteen by a knight of the Swords of the Lake, and trained by the King's Assay as an arcane investigator. Both of them wear the di Teufel face, and so does Santo.
+She bore twins. **Randall** was raised by the women of a pleasure house on the Pearl and became a thief. **Conall** was taken to Ashwick by the Quiet Hand, pulled out of a ditch at nineteen by a knight of the Swords of the Lake, and trained by the King's Assay as an arcane investigator. Both of them wear the di Teufel face, and so does Santo.
 
 Nobody in Purewater knows the heir by sight, because he has never needed to show himself. But everybody on the Pearl knows Randall. On the night Santo goes upstairs with Emmeralda, the house sees Randall the Pearl thief in a rich man's coat, playing the gentleman for a joke, and thinks nothing of it. When the city goes looking for the man who did it, it goes looking for Randall, and three men in Purewater wear his face.
 

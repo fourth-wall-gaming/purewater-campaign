@@ -35,7 +35,7 @@ Randall is a Pearl thief, raised by the women of the Promise of Heaven. He knows
 
 ## Conall Bjornlasch
 
-Conall is a militiaman's son from Ashwick. At nineteen Temerach Nebulo pulled him out of a ditch, taught him to read, and then taught him a good deal more. The King's Assay trained him and gave him a warrant, a silver thumb-ring and a steel punch with his own mark. He is an arcane investigator, with find-magic, illusion and a borrowed face when the work needs one, and he is a serious fighter, which surprises people who have decided he is a clerk. He rides into Purewater beside Temerach on an errand she has not explained.
+Conall is a militiaman's son from Ashwick, placed there as a small boy by the Quiet Hand, though he has no idea of it. At nineteen Temerach Nebulo pulled him out of a ditch, taught him to read, and then taught him a good deal more. The King's Assay trained him and gave him a warrant, a silver thumb-ring and a steel punch with his own mark. He is an arcane investigator, with find-magic, illusion and a borrowed face when the work needs one, and he is a serious fighter, which surprises people who have decided he is a clerk. He rides into Purewater beside Temerach on an errand she has not explained.
 
 **What he does not know:** almost everything that matters about himself. Temerach has known for years whose son he is. He gets the first hint at dusk on the first day, when a canal-rat in the Lullwater calls him *Randall*, and the truth from Temerach herself on the second night, once telling him has become more useful to her than keeping quiet.
 
