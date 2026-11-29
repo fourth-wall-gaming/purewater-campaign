@@ -43,7 +43,7 @@ useful introductions and a share of recoverable property with actual ownership
 considered. He need not become an Assay employee, swear to the Crown or agree
 to save the kingdom. Each contract can end before another is offered.
 
-The central antagonist is **Severin Rusk**, a newly designed former factor in
+The central antagonist is **Mattias Rusk**, a newly designed former factor in
 Hanzo's border estates. He administered payments, transport and confiscated
 property, not the Baron's private possession rite. With the Baron's Purewater
 venture ended, Rusk wants to turn assets he can actually control into independent
@@ -111,7 +111,7 @@ situation. Names are new people, not aliases for existing characters.
 
 | Person | Wants, means and limits | Knowledge, ignorance and bargains |
 |---|---|---|
-| Severin Rusk, estate factor | Sell the demonstration, secure freedom from his old subordinate status; controls 80GP venture money, six contracted armed retainers, one cart and two riding horses. Four retainers initially at the border depot, two available to travel. No reinforcements without recruitment, payment and elapsed travel | Knows the receipts, cache and buyer's intermediary; knows bindings need anchors but cannot cast them. Does not know Nimras or his cover. Offers money for silence; abandons the sale for a credible escape with remaining capital, surrenders when defeat makes that impossible |
+| Mattias Rusk, estate factor | Sell the demonstration, secure freedom from his old subordinate status; controls 80GP venture money, six contracted armed retainers, one cart and two riding horses. Four retainers initially at the border depot, two available to travel. No reinforcements without recruitment, payment and elapsed travel | Knows the receipts, cache and buyer's intermediary; knows bindings need anchors but cannot cast them. Does not know Nimras or his cover. Offers money for silence; abandons the sale for a credible escape with remaining capital, surrenders when defeat makes that impossible |
 | Seressa Venn, auction proprietor | Wants sale fees and exclusive access to valuable lots, not imperial restoration. Velvet Hold barge, four paid guards, captain and two ordinary crew, one auction ledger. These are her assets, not Rusk's free troops | Knows Rusk's commercial identity and that provenance is dubious, initially ignorant of the host experiment. Can trade her ledger for compensation or protection; will not automatically die or burn her business for him |
 | Malrec Dain, binding researcher | Wants recognition and a patron-funded laboratory; a new practitioner who has acquired partial estate papers. Owns one working apparatus, one research notebook and one assistant; no completed host at the opening | Knows his own experimental procedure, not all Hanzo's techniques or family secrets. Will sacrifice an unwilling subject if he can get away with it. Loses capability if notes/apparatus are seized. Can bargain for custody and surrender of research; no guaranteed redemption |
 | Nessa Rill, independent appraiser | Wants her stolen case, reputation and earned fees; offers 10GP recovery fee (3GP advance included), funded from her savings. One workshop and ordinary trade contacts. No kinship to Ysabet Rill implied | Knows maker's marks and her own appraisal, not demonology. Her duplicate rubbing and consignment receipt supply leads. Can withdraw from dangerous dealings; does not force a follow-up contract |

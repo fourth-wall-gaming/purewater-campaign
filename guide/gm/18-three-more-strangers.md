@@ -52,7 +52,7 @@ After the Tourney comes *The Midnight Exchange*, where somebody is buying what n
 
 **Where he meets the Baron's people:**
 
-- Severin Rusk's binding venture, which buys elven grave goods and the elven dead as anchors;
+- Mattias Rusk's binding venture, which buys elven grave goods and the elven dead as anchors;
 - Talarin Reedwake, who is trying to stop it;
 - and the binding buyers of the Exchange.
 

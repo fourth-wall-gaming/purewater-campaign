@@ -22,6 +22,6 @@ created_at: "2026-11-28T12:00:00"
 | **2** | A job from Hesper that is about the twins, though he is not told so |
 | **4** | A client from the nobility who wants something bound, and pays well for it |
 
-**Where it goes after the Tourney:** *The Midnight Exchange* (`lore/scenario-preparation/`): Severin Rusk's binding venture, the elven dead bought as anchors, Talarin Reedwake who is trying to stop it, and the binding buyers of the Exchange.
+**Where it goes after the Tourney:** *The Midnight Exchange* (`lore/scenario-preparation/`): Mattias Rusk's binding venture, the elven dead bought as anchors, Talarin Reedwake who is trying to stop it, and the binding buyers of the Exchange.
 
 **Thwart it** by lying to him about a job. He finds out, and he walks.
