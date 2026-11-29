@@ -3,7 +3,7 @@
   "name": "Gil the lamp-man",
   "type": "npc",
   "status": "active",
-  "description": "Adult human man, sixties, lamp-lighter on the Forges cut with a hooked pole and a tin of oil; one of Crowbill's watchers for a penny a night.",
+  "description": "Adult human man, sixties, lamp-lighter on the Forges cut with a hooked pole and a tin of oil; a watcher for a penny a night, for people he thinks are Crowbill's.",
   "narrative": null,
   "characteristics": {
     "STR": 13,
@@ -128,7 +128,7 @@
   "extras": {
     "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
   },
-  "actor_notes": "LOOKS: sixties, lamp-pole, oil tin. CORE: lights the Forges cut and tells Crowbill's people what moves on it for a penny a night. NATURE: timid, observant. WANTS: his penny and no trouble. PRESSURE: runs from a guardsman; talks if caught and frightened. Reports to the Lullwater post and the chandlery. VOICE: mumbled, 'didn't see nothing'.",
+  "actor_notes": "LOOKS: sixties, lamp-pole, oil tin. CORE: lights the Forges cut and tells the people he thinks are Crowbill's what moves on it for a penny a night. NATURE: timid, observant. WANTS: his penny and no trouble. PRESSURE: runs from a guardsman; talks if caught and frightened. Reports to the Lullwater post and the chandlery. VOICE: mumbled, 'didn't see nothing'.",
   "fatigue": "Fresh",
   "luck_current": 0,
   "magic_current": 12,

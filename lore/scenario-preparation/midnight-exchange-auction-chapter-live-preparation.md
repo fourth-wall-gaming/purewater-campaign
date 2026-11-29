@@ -101,7 +101,7 @@ Any purchase requires an actual negotiated budget; Nimras is never made a bidder
   Ashwick, not Malrec's full rite. Initially know no Nimras, cover, lodging,
   friends or employer. Must observe/ask/follow and actually report. Surrender
   when isolated or badly hurt; no attacks on random locals to motivate play.
-- **Severin Rusk:** at Ashwick depot, knows his own confiscation chain and
+- **Mattias Rusk:** at Ashwick depot, knows his own confiscation chain and
   Malrec's need for this particular anchor. Await agents. Owns no surveillance
   network in Purewater; recruitment, courier travel and spending take real time.
 - **Venn's captain Istra Den:** safe vessel/crew; can cast off only with actual

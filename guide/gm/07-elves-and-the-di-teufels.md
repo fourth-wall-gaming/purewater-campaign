@@ -30,7 +30,7 @@ Show the hatred at the table through what people do: the laws, the bounty rolls,
 - **Dame Hesra Kell** is the Baron's Warden of the March. She wants order on the border and the Baron's thanks, and she keeps the bounty rolls. She was at the raid on Gardwen's steading, and she holds the road north in the first act of the Bones.
 - **Master Edric Thale** wants to be the historian of the restored age. He is a believer with no idea what the Baron is really for. He writes the addresses Cassian Bree prints, and at the Readings he names the elves as the people who broke the age. Thorne knew him, years ago.
 - **Sir Aldren Vaust** wants a lasting estate of his own, and wants the Wind Stair pass cleared of the elven teaching house that stands in it. He carries a stolen imperial funerary standard to a collector who wants the old age back.
-- **Severin Rusk** wants a binding venture of his own, and buys elven grave goods, and the elven dead, to use as anchors.
+- **Mattias Rusk** wants a binding venture of his own, and buys elven grave goods, and the elven dead, to use as anchors.
 
 ## People Who Resist It
 

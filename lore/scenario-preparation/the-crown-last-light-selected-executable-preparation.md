@@ -96,7 +96,7 @@ companion setup manifest. Human NPCs have no Luck or spells. No horses.
 | Arlo Fen, he | Laconic boat archer; wants wages and no drowning | Knows pursuit task, not imperial strategy. Remains with Pike and bow, no shot without clear order/target; yields if isolated |
 | Mar Lusk, she | Brusque, mocks hesitation; wants Pike's respect and pay | Knows recover Halwen task; underestimates a lone older knight until tested. At doorway with sword; bow slung. Backs away from superior force |
 | Toll Reed, he | Repeats captain's wording; wants berth and passage home | Same limited task; doorway with cudgel. Follows Mar unless seriously threatened; accepts surrender terms |
-| Avel's five: Enna Rusk, Corl Hen, Venn Tal, Essa Gant, Jerr Low | Paid soldiers with individual names and ordinary separate lives; no secret connection to Severin Rusk is implied by surname | Enna carries crossbow, four have spears/shields; all know employer's explicit imperial aspiration but no Hanzo link. At outer yard. Will surrender under half strength without workable advantage |
+| Avel's five: Enna Rusk, Corl Hen, Venn Tal, Essa Gant, Jerr Low | Paid soldiers with individual names and ordinary separate lives; no secret connection to Mattias Rusk is implied by surname | Enna carries crossbow, four have spears/shields; all know employer's explicit imperial aspiration but no Hanzo link. At outer yard. Will surrender under half strength without workable advantage |
 | Guards Noll Beck and Vela Sorn | Noll cautious, Vela outspoken; protect their corporal and keepers | Know tower duties and seen demand; spear/shield and crossbow respectively. No outside intelligence |
 
 Avel:24GP remaining, six military ration-days/person for36 person-days total,

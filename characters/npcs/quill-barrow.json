@@ -3,7 +3,7 @@
   "name": "Quill Barrow",
   "type": "npc",
   "status": "active",
-  "description": "Crowbill's bow-man in the longboat, light crossbow, spanned",
+  "description": "Bow-man in the longboat, one of the Tide Lord's paid blades, light crossbow, spanned",
   "narrative": null,
   "characteristics": {
     "STR": 14,
@@ -147,7 +147,7 @@
     "pronouns": "he/him",
     "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
   },
-  "actor_notes": "WANTS: to earn Crowbill's notice. EDGE: Crowbill's own man, not Hesk's. Shoots first.",
+  "actor_notes": "WANTS: to earn the Tide Lord's notice. EDGE: a paid blade, not Hesk's man. Shoots first.",
   "fatigue": "Fresh",
   "luck_current": 0,
   "magic_current": 13,

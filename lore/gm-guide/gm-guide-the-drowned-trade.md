@@ -63,7 +63,26 @@ he does not know what she does with the rest of her nights.
 When he learns, he wants her dead, quietly, with those books in his hands first. He is
 merciless and useful and will spend the characters to get there. The crows chalked on
 doors are *hers*, put there to frighten witnesses and to make the low water think it is
-him. Showing him one is the fastest way to his table.
+him. Her killer, [[Ilse Quarle]], borrows [[Sallow]]'s name the same way. She was his
+apprentice for six years, until he put her out of the work for wanting to be feared more
+than she wanted the work done. A witness who finds a crow on the door is told Sallow is
+coming, and most run or go quiet before she has to do anything. Sallow kills only on
+Crowbill's word, so every one of those deaths is a killing done in Crowbill's name that he
+never ordered. Showing him a crow, or a body the street says was Sallow's, is the fastest
+way to his table, and Sallow will want her.
+
+**How to tell she is not him.** Anybody who knows Sallow's work can see it is not his:
+
+- **Her crow is too big.** Sallow warns with the inverted crow, and she draws it the way he
+  taught her, but not where he puts it. His is small and low by the hinge, for the one it is
+  meant for. Hers is a hand high at eye height, for the whole stair. Crowbill, his boatmen,
+  [[Odo Fenn]] and the old Lullwater know his, and will say so if asked.
+- **His dead are dry.** They are found where they stood, with one narrow wound under the
+  arm. Hers come up out of the canal with a hook tear and a cosh bruise behind the ear,
+  and Carrow logs them as drowned. A First Aid or Healing roll on a body finds the tear and
+  the bruise.
+- **He does not kill canal folk.** Her witnesses are low-water people, which Crowbill's
+  first rule forbids.
 
 ## The opposition, fixed before play
 
@@ -73,14 +92,14 @@ him. Showing him one is the fastest way to his table.
 | Harbor patrol | 3 boats, 6 harbormen each | lawful; obey a seal; do not know, and most would balk |
 | Hesk Marrow's night crew | Hesk + 6 | once Crowbill's boatmen; the *Mallard* and the *Coot*, black; gaffs, saps, a weighted net |
 | Paid blades | 12 | combat 50-60, knives and cudgels, three crossbows; six on call any night |
-| Sallow | 1 | a killer; garrotte and stiletto; will not face two armed guards |
+| [[Ilse Quarle]] | 1 | her killer, once Sallow's apprentice; gaff hook, cosh and gutting knife; comes by water |
 | Bought Watch | Sergeant Carrow + 3 | Seaward Post, 2 GP a week; logs the drownings |
 | Watchers | 10 | lamp-men and children, who think they report to Crowbill |
 | Coin and paper | 350 GP | in the impound shed with her private tide-book: dates, heads, votes promised |
 | Kade | 1, two apprentices | fire-binder, dangerous caster; lodges on Lantern Row as a glass merchant |
 | The ember-bone | 1 | a finger of bone in a lead case, always with Kade |
 
-Losses are real. Without Hesk there is no taking for a week. Sallow cannot be replaced.
+Losses are real. Without Hesk there is no taking for a week. Ilse Quarle cannot be replaced.
 A harborman shown what is in the shed stops obeying.
 
 ## Who knows what
@@ -92,6 +111,7 @@ A harborman shown what is in the shed stops obeying.
 - **Carrow:** that the drownings are false, and that the harbor wants them so.
 - **[[Kerrin (brown coat)]]:** that there are night boats that are not Crowbill's. Not what they carry.
 - **[[Crowbill]]:** that Hesk left his boats and is spending silver. Not whose.
+- **[[Sallow]]:** whose work it is, the moment he hears the dead came out of the water.
 - **[[Harbormaster Velen Deepkeel]]:** that three impound entries do not add up.
 - **[[Nus]]:** nothing. If he learns, he does something rash the same night.
 - **[[Marda Blackwater]]:** has counted fourteen drowned in nine weeks, where two a
@@ -112,7 +132,7 @@ Each has a warning and can be prevented. Roll once where the outcome is uncertai
 | Day 2, dusk | a harbor clerk brings a courteous word and a purse to leave it alone | asking in the low water about the drowned | none needed; refusal is remembered |
 | Day 2, night | somebody is taken at the Oyster's water door | the *Mallard* moored dark from dusk | be there, follow the boat, or break it |
 | Day 3, night | that person dies in Kade's gallery | the fouling rises | reach the Warm Pool by midnight |
-| Day 3, night | Sallow kills a witness | an inverted crow chalked on the door at dusk | move or guard them |
+| Day 3, night | Ilse Quarle kills a witness | an inverted crow chalked on the door at dusk | move them away from the water, or watch the water side |
 | Day 4 on | the character is arrested under a harbor seal or taken outright, alive, for Kade | watchers thick, the canal empty, a patrol boat where none belongs | do not be alone; break the crew |
 | A day later | somebody they love is taken, or the house burned | a chalk crow the night before | guard them |
 | Day 7, night | **the full kindling**: a burning, half-mad thing with the strength of three comes up into the Forges | Kade gathers his best subject; ten blades post at the run and pier | kill or stop Kade, free the subject, or ruin the font |

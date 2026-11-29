@@ -89,7 +89,9 @@ The adventure falls into three acts:
 - **If the Baron lost,** it is covert, and an investigation.
 - **If he won,** it is open. The "unregistered" are taken lawfully under royal warrant, Stane is the new regime's harbour officer, and the story is a resistance.
 
-Halla is already working it, from his own side.
+Halla is already working it, from his own side: the first body is Teo Marl, his sister
+Dagna's apprentice. It is an adventure template, pinned to the dusk after the Tourney
+(d3/dusk), and it runs whether or not anybody at the table goes near the low water.
 
 ## Threads to Carry Forward
 

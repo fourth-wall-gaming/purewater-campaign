@@ -320,7 +320,7 @@ Glades is a scenario of its own.
 | | Who | Want | Edge |
 |---|---|---|---|
 | Carries it out (Hrill's run) | **Sir Aldren Vaust** | his own lasting estate; the Wind Stair pass cleared of the elven teaching house | carries a stolen imperial funerary standard to a restorationist collector |
-| Carries it out (Nimras's run) | **Severin Rusk**, he/him | his own binding venture | buys elven grave goods and the dead as anchors |
+| Carries it out (Nimras's run) | **Mattias Rusk**, he/him | his own binding venture | buys elven grave goods and the dead as anchors |
 | Carries it out (new) | **Master Edric Thale**, he/him | to be the historian of the restored age; a believer, ignorant of the Baron's aim | writes the addresses Bree prints; at the Readings names the elves as the people who broke the age; Thorne knew him in the seventies |
 | Carries it out (new) | **Dame Hesra Kell**, she/her | order on the border and the Baron's thanks | the Baron's Warden of the March; keeps the bounty rolls; was at the raid on Gardwen's steading; Act I of the Bones |
 | Resists | **Temerach Nebulo**, she/her | the Baron brought down | a Sword sent from Caldreth as a Crown spymaster; answers to Aldous Fenwick; Old Johz's former partner |
@@ -499,7 +499,7 @@ archived):
 |---|---|---|---|
 | **Halla** | A dwarf who owes everything to Crowbill wants to owe nothing to anyone | the Tourney, losing the final to Thuban; then *The Drowned Trade* after it | Stane (one of the Four), Kade and the relic of Aun, Lady Marr's ember mark on the receipts, the Ember House; Crowbill |
 | **Hrill** | A traveller who cannot walk past a wrong finds that this one goes up to the Crown | scrapes with the Dragon Knights in Purewater; then the road: Wind Stair, *The Unbroken Crown* | Caldus Vane and the oath companies; Sir Aldren Vaust and Serevan Ashleaf at Wind Stair; Sergeant Lysa Bell at Ashwick, Act I of the Bones; Captain Ward |
-| **Nimras** | A mage for hire learns which clients cost more than they pay | Mage for Hire jobs (Hesper, the nobility); then *The Midnight Exchange* | Severin Rusk's binding venture and the elven dead as anchors; Talarin Reedwake; the binding buyers of the Exchange |
+| **Nimras** | A mage for hire learns which clients cost more than they pay | Mage for Hire jobs (Hesper, the nobility); then *The Midnight Exchange* | Mattias Rusk's binding venture and the elven dead as anchors; Talarin Reedwake; the binding buyers of the Exchange |
 
 - **New players** start with their own saga line and adventures as the engine
   already requires. When a player's adventure crosses one of these threads, the

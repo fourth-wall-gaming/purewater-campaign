@@ -3,7 +3,7 @@
   "name": "Talarin Reedwake",
   "type": "npc",
   "status": "active",
-  "description": "An elf who wants the stolen dead returned and their families kept out of Severin Rusk's reach, and knows exactly what binding does to a dead elf.",
+  "description": "An elf who wants the stolen dead returned and their families kept out of Mattias Rusk's reach, and knows exactly what binding does to a dead elf.",
   "narrative": "",
   "characteristics": {
     "STR": 11,
@@ -148,7 +148,7 @@
   ],
   "passions": {
     "Love (The dead of their people)": 75,
-    "Hate (Severin Rusk)": 60
+    "Hate (Mattias Rusk)": 60
   },
   "combat_styles": {
     "Mourner's guard (dagger, short bow)": 50
