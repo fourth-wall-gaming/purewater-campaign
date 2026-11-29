@@ -103,12 +103,30 @@
       "certainty": "knows",
       "source": "witnessed",
       "knower": "myth-char-cee57a7f5de2"
+    },
+    {
+      "fact": "myth-fact-stane-sells-the-low-water",
+      "knower": "myth-char-aurelie-stane",
+      "since": 0,
+      "source": "witnessed",
+      "certainty": "knows"
+    },
+    {
+      "fact": "myth-fact-stane-sells-the-low-water",
+      "knower": "myth-char-7b4e19c0975d",
+      "since": 0,
+      "source": "witnessed",
+      "certainty": "knows"
     }
   ],
   "agenda_requires": [
     {
       "agenda": "myth-agenda-a0372f11e971",
       "fact": "myth-fact-75a1618d2f6f"
+    },
+    {
+      "agenda": "myth-agenda-crowbill-wants-her-books",
+      "fact": "myth-fact-stane-sells-the-low-water"
     }
   ],
   "consequences": [

@@ -3,7 +3,7 @@
   "name": "Mags Tiller",
   "type": "npc",
   "status": "active",
-  "description": "Crowbill blade, wiry, holds the sack and the cord; wants out of Purewater before the outlawry catches her; owes Sallow her place",
+  "description": "Paid blade on Hesk's taking crew, wiry, holds the sack and the cord; wants out of Purewater before the outlawry catches her; owes Ilse Quarle her place",
   "narrative": null,
   "characteristics": {
     "STR": 11,

@@ -3,7 +3,7 @@
   "name": "Hesk Marrow",
   "type": "npc",
   "status": "active",
-  "description": "Adult human man, forties, big and bald with a boatman's shoulders and a burst nose; oilskin coat. Runs Crowbill's night crew and its two black boats.",
+  "description": "Adult human man, forties, big and bald with a boatman's shoulders and a burst nose; oilskin coat. Runs a night crew and two black boats; once Crowbill's boatman, now working under a harbour seal.",
   "narrative": null,
   "characteristics": {
     "STR": 15,
@@ -180,7 +180,7 @@
     "pronouns": "he/him",
     "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
   },
-  "actor_notes": "LOOKS: big bald boatman, burst nose, oilskin. CORE: runs the taking for Crowbill and likes being good at it; thinks the buyers are temple-robbers and doesn't ask. NATURE: cheerful, loud, crude, generous to his crew. WANTS: the 25 GP a body split his way, his boats sound, no Watch trouble. PRESSURE: fights to keep a subject; runs if outmatched; will kill a guard who has seen his face. VOICE: big easy boatman's talk, jokes, calls everyone 'friend'.",
+  "actor_notes": "LOOKS: big bald boatman, burst nose, oilskin. CORE: left Crowbill's boats nine weeks ago and runs the taking for Tide Lord Stane, whose seal keeps the patrols off him; likes being good at it; thinks the buyers are temple-robbers and doesn't ask. FEAR: Crowbill finding out what his old boatman does with his nights. NATURE: cheerful, loud, crude, generous to his crew. WANTS: the 25 GP a body split his way, his boats sound, no Watch trouble. PRESSURE: fights to keep a subject; runs if outmatched; will kill a guard who has seen his face. VOICE: big easy boatman's talk, jokes, calls everyone 'friend'.",
   "fatigue": "Fresh",
   "luck_current": 0,
   "magic_current": 10,

@@ -3,7 +3,7 @@
   "name": "Lamp-man Corvin Slade",
   "type": "npc",
   "status": "active",
-  "description": "Lamp-man in a long oiled coat, forties, lean, slouched, a pole-hook over his shoulder; one of Crowbill's lamp-men who run the watchers on the Forges' south shore.",
+  "description": "Lamp-man in a long oiled coat, forties, lean, slouched, a pole-hook over his shoulder; runs the watchers on the Forges' south shore in Crowbill's name, for the harbour's money.",
   "narrative": null,
   "characteristics": {
     "STR": 10,

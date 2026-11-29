@@ -3,7 +3,7 @@
   "name": "Wat Pellow",
   "type": "npc",
   "status": "active",
-  "description": "Crowbill blade, young, Rook's second minder in the Oyster bar; long knife",
+  "description": "Paid blade, young, Rook's second minder in the Oyster bar; long knife",
   "narrative": null,
   "characteristics": {
     "STR": 11,
@@ -142,7 +142,7 @@
     "pronouns": "he/him",
     "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
   },
-  "actor_notes": "WANTS: to prove himself to Rook. EDGE: heard what the dwarf did to Sallow and is scared of him. VOICE: too loud.",
+  "actor_notes": "WANTS: to prove himself to Rook. EDGE: has seen the dwarf from Dagna's yard fight in the Single Combat and is scared of him. VOICE: too loud.",
   "fatigue": "Fresh",
   "luck_current": 0,
   "magic_current": 9,

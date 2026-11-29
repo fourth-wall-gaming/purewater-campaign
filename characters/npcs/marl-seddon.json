@@ -3,7 +3,7 @@
   "name": "Marl Seddon",
   "type": "npc",
   "status": "active",
-  "description": "Crowbill blade with Kade's boat at the Lantern Row water stair.",
+  "description": "Paid blade with Kade's boat at the Lantern Row water stair.",
   "narrative": null,
   "characteristics": {
     "STR": 3,
