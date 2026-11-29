@@ -6,6 +6,7 @@ description: "A Classic Fantasy Imperative port of 'And then the Dragons Came', 
 game_date: "d-3/dawn -- three days before the Lake Lady's Tourney"
 current_scene: "NOTHING HAS BEGUN, AND NO CHARACTER HAS BEEN CHOSEN YET. The world stands at d-3/dawn: the di Teufel column is coming down the Ashwick road with a curtained litter laced shut in the middle of it, the Tourney is three days out, and four strangers are converging on Purewater without knowing about one another. Run /purewater:start -- offer the four entry points in lore/entry-points/ or a rolled character, and do not narrate a scene until one is picked and set-scene has been called."
 time_index: 52
+arc: "setting/the-story.md"
 session_number: 0
 created_at: "2026-09-05T12:00:00"
 exported_at: "2026-09-18T00:00:00"
