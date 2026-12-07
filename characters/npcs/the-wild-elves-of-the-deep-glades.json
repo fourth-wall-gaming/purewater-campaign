@@ -1,0 +1,72 @@
+{
+  "id": "myth-char-the-deep-glades",
+  "name": "The wild elves of the Deep Glades",
+  "type": "npc",
+  "status": "active",
+  "description": "The wild elves of the Wildwood, made of reed, root and moss; alien, very old and powerful shamans. They broke the Dragon Kings at Drakesfall and drowned the Crowned in the Lake. A presence, never an envoy.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 12,
+    "CON": 18,
+    "SIZ": 12,
+    "DEX": 14,
+    "INT": 16,
+    "POW": 24,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 4,
+    "initiative_bonus": 15,
+    "luck_points": 0,
+    "magic_points": 24,
+    "movement": "6"
+  },
+  "skills": {
+    "Willpower": 110,
+    "Perception": 90,
+    "Stealth": 95,
+    "Insight": 80,
+    "Survival": 100,
+    "Lore (Spirits)": 110
+  },
+  "hit_locations": [],
+  "equipment": [],
+  "passions": {
+    "Memory (The knight who would not burn the grove)": 90,
+    "Hatred (The Crowned)": 100
+  },
+  "combat_styles": {},
+  "spells": null,
+  "powers": [
+    {
+      "name": "The Wild Line",
+      "rule": "magic/powers/the-wild-line",
+      "boosts": [
+        "Sanctuary (2 PP)",
+        "Unseat (4 PP)"
+      ],
+      "limits": []
+    },
+    {
+      "name": "Spirit Walk",
+      "rule": "magic/powers/spirit-walk",
+      "boosts": [
+        "Enter the Trance (2 PP)"
+      ],
+      "limits": [
+        "Walk as hosts in the Wildwood"
+      ]
+    }
+  ],
+  "extras": {
+    "pronouns": "they/them",
+    "character_type": "Collective presence",
+    "role": "The Deep Glades",
+    "origin": "new for The Bones (2026-12-06)",
+    "template": "myth-template-the-bones"
+  },
+  "actor_notes": "The wild elves of the Deep Glades\nLOOKS: Reed and root and moss standing up on the shore in the shape of people; faces like a wood seen in the corner of the eye.\nVOICE: Very few words, slow, as though translated from something that takes a year to say. They state what is so. They do not lie, explain, flatter or bargain. NEVER play a diplomat or spokesman.\nWANTS: The boy who carried the honest knight, for a year and a day in the Glades, to be taught. Gardwen will do instead.\nEDGE: Remember Thuban refused to burn their grove; the tarn is where it stood. Can open the drowned road, veil the thread, tear the Wantings out of Ash Lords.\nPRESSURE: Refusal is taken without anger. They give nothing for nothing and do not ask twice."
+}

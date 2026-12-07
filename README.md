@@ -47,12 +47,12 @@ which is correct.
 | Lore entries | 53 |
 | Characters | 327 (playable: Conall Bjornlasch, Gardwen, Magda, Randall; Halla, Hrill and Nimras are Non-Player Characters with threads of their own) |
 | Creature templates | 4 |
-| Locations | 112 |
+| Locations | 120 |
 | Factions | 23 |
 | Journal events | 1 |
-| Agendas | 23 |
-| Beats | 55 |
-| Adventure templates | 2 |
+| Agendas | 30 |
+| Beats | 66 |
+| Adventure templates | 3 |
 | Facts | 18 |
 
 ### Layout
