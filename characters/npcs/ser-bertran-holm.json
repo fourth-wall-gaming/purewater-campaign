@@ -1,0 +1,174 @@
+{
+  "id": "myth-char-bertran-holm",
+  "name": "Ser Bertran Holm",
+  "type": "npc",
+  "status": "active",
+  "description": "Senior of the three Ash Lords at Emberhold, a Charred Captain who took a Wanting of the Pale Tallyman twelve years ago; courteous until he is not, then a furnace.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 16,
+    "CON": 15,
+    "SIZ": 13,
+    "DEX": 13,
+    "INT": 11,
+    "POW": 13,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d4",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 2,
+    "magic_points": 13,
+    "movement": "6"
+  },
+  "skills": {
+    "Athletics": 73,
+    "Brawn": 77,
+    "Endurance": 83,
+    "Evade": 67,
+    "Willpower": 73,
+    "Conceal": 50,
+    "Deceit": 47,
+    "First Aid": 45,
+    "Influence": 45,
+    "Insight": 50,
+    "Locale": 35,
+    "Native Tongue": 57,
+    "Perception": 67,
+    "Ride": 65,
+    "Stealth": 55,
+    "Unarmed": 77,
+    "Intimidation": 77,
+    "Survival": 60,
+    "Lore (Fire demonology)": 45
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Greatsword",
+      "damage": "2d8",
+      "size": "H",
+      "reach": "VL",
+      "notes": "Bleed, Impale, Sunder",
+      "ap_hp": "6/12",
+      "effects": "Bleed, Impale, Sunder"
+    },
+    {
+      "name": "War Axe",
+      "damage": "1d8+1",
+      "size": "M",
+      "reach": "M",
+      "notes": "Bleed, Sunder",
+      "ap_hp": "4/8",
+      "effects": "Bleed, Sunder"
+    },
+    {
+      "name": "Ember Shield",
+      "damage": "1d4",
+      "size": "L",
+      "reach": "S",
+      "notes": "Passive Block; radiates heat",
+      "ap_hp": "6/12",
+      "effects": "Bash, Stun Location"
+    },
+    {
+      "name": "Scale-and-plate (all locations)",
+      "armor": true,
+      "ap": 5,
+      "notes": "AP 5; runs hot"
+    }
+  ],
+  "passions": {
+    "Loyalty (The Baron)": 70,
+    "Rage (The Pale Tallyman's Wanting)": 80
+  },
+  "combat_styles": {
+    "Ash Lord (greatsword, axe, shield)": 87
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "male",
+    "pronouns": "he/him",
+    "character_type": "Minor Character",
+    "role": "Ash Lord of Emberhold",
+    "seated": "a Wanting of the Pale Tallyman (POW 15, Willpower 60)",
+    "origin": "new for The Bones (2026-12-06)",
+    "template": "myth-template-the-bones"
+  },
+  "actor_notes": "Ser Bertran Holm\nLOOKS: Forty-five, burn-scarred hands, a face that has forgotten how to rest; heat comes off him in cold rooms.\nVOICE: Very polite, very formal, with long pauses; the politeness breaks all at once.\nWANTS: To be useful enough to be given a stronger demon.\nEDGE: Commands the keep's fighting men in practice; stood beside the champion at Purewater and knows Thuban's face and bearing.\nPRESSURE: Hunts room by room with hounds. Dying with his Wanting seated sends him to the Pale Tallyman, and some small part of him knows."
+}

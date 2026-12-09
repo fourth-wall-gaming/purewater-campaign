@@ -4,11 +4,13 @@
 
 The Baron's men stop elves on the bridges of Purewater and nobody else. They are following policy. Hatred of elves is a defining feature of di Teufel rule, and underneath it is a reason the family has never said aloud.
 
-## Two Kinds of Elf
+## Three Kinds of Elf
 
 **Most elves are the elves everybody knows**: long-lived, graceful, at home in cities and on the border, and as ordinary a sight in Thornmere as dwarves. Temerach, Emmeralda, Ila and Gardwen are all elves of this kind, and so are the borderland elves the Knights have raided for thirty years. Any elf a player makes is one of them.
 
-**The wild elves of the Deep Glades are something else.** They are made of growing things, more plant than flesh. They have almost no dealings with anybody outside the wood. They are alien and strange, and in the end far more powerful than anybody else in the realm, because they are shamans, and they walk among spirits as easily as other people walk down a street. At Drakesfall they were the only power in the world able to pull demons out of men at the scale of an army, and that is how they broke the Dragon Kings.
+**Between them are the Between-folk**: ordinary elves who lived a year and a day in a grove among its spirits and came out changed, bound to the wood, barefoot and very still. They were always the bridge between the wood and the world. The raids have left perhaps a dozen of them alive. Gleinanion Othal is one. Gardwen is one too, half-made, and does not know it. The whole truth is in the secret lore of the Deep Glades and the Between-folk.
+
+**The wild elves of the Deep Glades are something else.** They are elves grown rather than born, more plant than flesh: bark-skinned, leaf-haired, sap-eyed, and each grove's folk shaped like its heart-tree. They have almost no dealings with anybody outside the wood. They are alien and strange, and in the end far more powerful than anybody else in the realm, because they are shamans, and they walk among spirits as easily as other people walk down a street. At Drakesfall they were the only power in the world able to pull demons out of men at the scale of an army, and that is how they broke the Dragon Kings.
 
 **That is what the Movement fears.** Anybody who wants the old age back has to fear the people who ended it.
 
@@ -35,7 +37,7 @@ Show the hatred at the table through what people do: the laws, the bounty rolls,
 ## People Who Resist It
 
 - **Temerach Nebulo**, a Sword of the Lake sent from Caldreth as the Crown's spymaster, wants the Baron brought down, and has carried her right to accuse him for four years.
-- **Gleinanion Othal** keeps the Remade Grove, and wants the Wild Line kept alive by teaching it. They taught Gardwen, they walk among spirits, and they are one of the very few people who still know the way into the deep wood.
+- **Gleinanion Othal** (he/him) keeps the Remade Grove, and wants the Wild Line kept alive by teaching it. He is one of the last of the Between-folk. He found Gardwen living wild in the grove she had grown, taught her what she was already doing, walks among spirits, and is one of the very few people who still know the way into the deep wood.
 - **Talarin Reedwake** wants the stolen dead returned and the families of the dead kept out of Rusk's reach, and knows exactly what binding does to a dead elf.
 - **Serevan Ashleaf** keeps the Wind Stair teaching house that Vaust wants cleared, and wants his pupils safe and their stolen heritage back.
 

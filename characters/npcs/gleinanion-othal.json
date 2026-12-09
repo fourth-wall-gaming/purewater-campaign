@@ -3,7 +3,7 @@
   "name": "Gleinanion Othal",
   "type": "npc",
   "status": "active",
-  "description": "Keeper of the Remade Grove, a borderland elf who taught Gardwen the Wild Line; a spirit walker, and one of the few who still know the way into the deep wood.",
+  "description": "Keeper of the Remade Grove and one of the last of the Between-folk, the half-wild elves bound to the deep wood; a spirit walker who found Gardwen living wild in the grove she had grown and taught her the Wild Line.",
   "narrative": "",
   "characteristics": {
     "STR": 10,
@@ -182,14 +182,14 @@
   ],
   "extras": {
     "species": "elf",
-    "culture": "borderland elf",
-    "gender": "unknown",
-    "pronouns": "they/them",
+    "culture": "Between-folk (borderland elf, changed in the Glades)",
+    "gender": "male",
+    "pronouns": "he/him",
     "character_type": "Minor Character",
     "role": "Teacher of the Wild Line",
     "origin": "new for the restart (design 2026-11-26)"
   },
-  "actor_notes": "Gleinanion Othal\nLOOKS: An elf of no clear age, moss-green cloak, bare feet, a staff worn smooth at the grip.\nCORE: The Wild Line survives only if it is taught.\nNATURE: Patient, dry, very still; listens to spirits and people the same way.\nWANTS: Pupils who live long enough to teach.\nPRESSURE: Withdraws into the wood. Will walk among spirits for somebody they trust, and will not take a stranger into the Deep Glades.",
+  "actor_notes": "Gleinanion Othal\nLOOKS: An elf of no clear age, moss in his hair, moss-green cloak, bare feet, a staff worn smooth at the grip.\nCORE: The Wild Line survives only if it is taught.\nNATURE: Patient, dry, very still; listens to spirits and people the same way.\nWANTS: Pupils who live long enough to teach.\nPRESSURE: Withdraws into the wood. Will walk among spirits for somebody he trusts, and will not take a stranger into the Deep Glades.\nWITH GARDWEN: Her teacher since she was a feral child of eleven, and the nearest thing to family she has. Warm, dry, tender; he touches her hands, teases her gently, sits up while she sleeps. He knows she is Between-folk, half-made, and has never told her: the binding is a chain as well as a gift, and he wanted her free to choose.",
   "fatigue": "Fresh",
   "luck_current": 0,
   "magic_current": 18,

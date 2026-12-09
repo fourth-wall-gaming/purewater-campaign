@@ -71,12 +71,13 @@ def test_every_directive_resolves(expanded):
 def test_every_beat_is_told_once(data):
     """The Games Master's Guide is prose, not a list of beats -- but every beat in
     the catalogue is told somewhere in it, exactly once, and says so with a
-    <!-- covers: --> marker beside the prose that tells it."""
+    <!-- covers: --> marker beside the prose that tells it. Beats that belong to an
+    adventure template are told in that adventure's own GM guide, not here."""
     told = []
     for c in GM:
         for m in re.finditer(r"<!--\s*covers:\s*(.*?)\s*-->", c.read_text()):
             told += [s.strip() for s in m.group(1).split(",") if s.strip()]
-    missing = set(data["beats"]) - set(told)
+    missing = {b for b, fm in data["beats"].items() if not fm.get("template")} - set(told)
     dupes = {b for b in told if told.count(b) > 1}
     assert not missing, f"beats the guide never tells: {sorted(missing)}"
     assert not dupes, f"beats told more than once: {sorted(dupes)}"
