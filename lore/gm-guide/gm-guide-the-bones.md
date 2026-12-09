@@ -147,13 +147,15 @@ with twenty-five men and no pay since Purewater fell apart. The Baron pays for h
 swords, not his opinions, and the Baron has not paid. He wants his company home
 whole and paid, in that order.
 
-**Gleinanion Othal** (they/them). Keeper of the Remade Grove, Gardwen's teacher in
-the Wild Line, a walker, and one of the very few who still know the way into the
-deep wood. Patient, dry and very still. They want the Wild Line kept alive by
-teaching it, and they will not take a stranger into the Deep Glades.
+**Gleinanion Othal** (he/him). Keeper of the Remade Grove, Gardwen's teacher in
+the Wild Line, a walker, and one of the last of the Between-folk, the half-wild
+elves who still know the way into the deep wood. Patient, dry and very still, and
+the nearest thing to family Gardwen has left. He wants the Wild Line kept alive by
+teaching it, and he will not take a stranger into the Deep Glades. See *GM
+Secrets: The Deep Glades and the Between-folk*.
 
 **The wild elves of the Deep Glades.** They have no envoy and no name anybody
-outside the wood can say. They are made of plants, and they are alien and very old.
+outside the wood can say. They are elves grown from plants, not born, and they are alien and very old.
 They broke the Dragon Kings at Drakesfall and drowned the Crowned in the Lake. They
 remember the one knight of the Kings who refused to burn a grove of theirs, and
 they want the boy who carried him. See *The Wildwood*.
@@ -330,18 +332,18 @@ season. The fire marks are still on the stones of the hearth, under moss. Gardwe
 father carved owls on the doorposts. One post is still standing, in the middle of a
 rowan.
 
-Gleinanion Othal keeps it. They are there on the morning of day 3 if the characters
-come straight, and they listen to everything Gardwen has to say without moving.
-They will not go to Emberhold; the Wild Line survives only if somebody lives to
-teach it. They will give three things if asked:
+Gleinanion Othal keeps it. He is there on the morning of day 3 if the characters
+come straight, and he listens to everything Gardwen has to say without moving.
+He will not go to Emberhold; the Wild Line survives only if somebody lives to
+teach it. He will give three things if asked:
 
-- **The way into the deep wood:** they know the old paths to Drakesfall and how to
+- **The way into the deep wood:** he knows the old paths to Drakesfall and how to
   be seen there by the people who matter.
 - **A night's sanctuary:** the Grove is warded. A hunter walking along the thread
   finds it blurred and loses it for one night.
 - **A judgement on Thuban:** Gleinanion looks at him with Spirit Sight for a long
-  time and then says he is honest. That is worth more to Gardwen than anything they
-  can say about the rite, which they have never seen.
+  time and then says he is honest. That is worth more to Gardwen than anything he
+  can say about the rite, which he has never seen.
 
 ### Event: Kell comes to the Grove (day 3 or day 4)
 
@@ -407,16 +409,26 @@ goes looking for the wild elves meets them in one of two ways:
 
 - **Through the bridge.** Gleinanion Othal takes them to Drakesfall and stands on the
   causeway at dusk singing the old songs, and in the night the reeds come up out of
-  the water and stand on the shore in the shape of people.
+  the reed-beds and stand on the shore: the reed-folk of the Lake.
 - **Through the spirit world.** Gardwen walks from Drakesfall. In the spirit world
   the Wildwood is a green roar of life so loud it hurts, and something there notices
   her at once, as a guest, because the Wild Line walks as a guest. Finding them is
   Perception; being heard is ordinary social play, in Druid's Cant or her Native
   Tongue.
 
-**What they are like.** They are made of reed and root and moss, and their faces are
-the faces of a wood seen in the corner of your eye. They speak very little, and what
-they say comes slowly, as though translated from something that takes a year to say.
+**What they are like.** They are elves: elf-height, elf-shaped, and beautiful the way a stand of birch is
+beautiful. But they are grown, not born. Their skin is like green bark or the
+inside of a reed, their hair is leaf or rush or moss, their eyes are dark as sap,
+and they bleed green. Each grove's folk take after its heart-tree: the reed-folk
+of the Lake shore are slight and green-brown, the oak-folk of the deep wood are
+heavier and darker, and in the dark under the oldest trees there are folk of moss
+and fungus who are seen least of all. They carry bows, they know every way
+through the wood, and they are seldom seen because they do not wish to be.
+They speak plainly and briefly, and they do not hurry; to them a season is a short while.
+The oldest are another matter. Over centuries the Rooted grow taller, slower and
+more rooted, until the eldest are great shapes of reed and root and moss who speak
+a word at a time. The elders of the drowned grove come to Drakesfall themselves, with
+a few young ones at their side.
 They do not bargain the way people bargain; they state what is so. They do not lie,
 and they do not explain. Never give them a spokesman who speaks like a diplomat.
 
@@ -425,6 +437,17 @@ know he lies under the black tower and that his water is the tarn where their gr
 stood. They have heard the boy's humming come up through the spirit world every
 dawn for ten years, and they know what a body that has carried a spirit that long
 becomes.
+
+**Why they sit still.** The groves that tore the demons out at Drakesfall took the
+demons in, and died of it; the tarn under Emberhold is where one of them stood.
+The Rooted swore afterwards not to come out at that scale again unless the world
+paid a price worth a grove. What they offer here is help for one rescue. A second
+Drakesfall, across the whole kingdom, needs a compact with the Crown, and that is
+a campaign of its own (see *GM Secrets: The Deep Glades and the Between-folk*).
+
+**What they see in Gardwen.** She is Between-folk, half-made, and does not know
+it. The Rooted see it the moment they look at her, and greet her as kin. Show it;
+do not explain it.
 
 **What they can give**, if the price is paid:
 
@@ -447,8 +470,9 @@ elves hold a seat better than anybody, which is why the Baron chose him. When
 Thuban is laid down, Gabriel comes into the Deep Glades for a year and a day, to be
 taught. He will come out again. He will not be quite the same.
 
-Gardwen can offer herself instead. They will accept her: she is of the Wild Line,
-and they would rather have her than nothing. A year and a day in the Glades, after
+Gardwen can offer herself instead. They will accept her, and gladly: she is
+Between-folk already, half-made, and a year and a day in the Glades would finish
+her and bind her to the wood for the rest of a very long life. A year and a day in the Glades, after
 the rite, while her brother learns to live without his father somewhere else.
 
 They can be refused, and they will take refusal without anger. They give nothing
