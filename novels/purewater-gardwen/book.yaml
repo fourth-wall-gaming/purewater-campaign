@@ -1,0 +1,44 @@
+title: And then the Dragons Came
+author: Fourth Wall Gaming
+slug: purewater-gardwen
+campaign_id: myth-campaign-purewater-7e73dcb2cf8c
+style: gully-burns
+status: drafted
+parts:
+  - {n: 1, title: Four Falling Notes, chapters: "1-16"}
+  - {n: 2, title: Little Grove, chapters: "17-30"}
+source_note: >-
+  Dialogue is taken from the play transcript (harness session a6d69d84),
+  not from journal summaries. See NOVELIZATION.md step 5. Where play was
+  rewound at the table, the corrected version is written.
+outline:
+  - {n: 1,  pov: Gardwen, title: The Ford,                 covers: "d-3 dawn -- the column, Magda in the queue, the bridge knights, the litter, the gate, the jump"}
+  - {n: 2,  pov: Gardwen, title: Not a Dog,                covers: "d-3 night -- the Sylph's Embrace, the young man at the desk, Magda's dream, the scream, Emmeralda"}
+  - {n: 3,  pov: Gardwen, title: Rope,                     covers: "d-3 night -- the boat-slip, Santo held, the ledger, the chalk ring, the knife, Hesper, Marisette, Gabriel"}
+  - {n: 4,  pov: Gardwen, title: Where's My Brother,       covers: "d-2 morning -- knights at the door, the knife before the Baron, Nerissa, the invitation"}
+  - {n: 5,  pov: Gardwen, title: The Wanting,              covers: "d-2 day -- spirit walk, the bargain, Sanctuary, Pia, the failed closings, Conall, the burial"}
+  - {n: 6,  pov: Gardwen, title: The Face in the Cellar,   covers: "d-2 -- Santo chained; Caravan Square; Conall plays Santo; Randall"}
+  - {n: 7,  pov: Gardwen, title: Fish with Shallots,       covers: "d-2 dusk -- supper on the black barge; Gabriel's name; the hatch; Orrin's book"}
+  - {n: 8,  pov: Gardwen, title: Brothers,                 covers: "d-2 night -- Conall's news; the twins; Randall's roof; Temerach"}
+  - {n: 9,  pov: Gardwen, title: The Presentation,         covers: "d-1 -- the roof; the helm off; Thuban and the threads; 'You saw him'"}
+  - {n: 10, pov: Gardwen, title: Liniment and Lamp Oil,    covers: "d0 dawn -- Orrin at the chandler's; the grey coat; the lullaby"}
+  - {n: 11, pov: Gardwen, title: The Lady's Water,         covers: "d0 morning -- Nerissa in the pool; the fire-heart; the chase; Ser Aldren drowns"}
+  - {n: 12, pov: Gardwen, title: The False Reading,        covers: "d0 midday -- Calder; Linnet's needle; Abel Weir; Wat"}
+  - {n: 13, pov: Gardwen, title: The Stair,                covers: "d0 afternoon -- Lullwater; Jory; the owl; Marda; thievery; Hob; the feather"}
+  - {n: 14, pov: Gardwen, title: Gannet's Roof,            covers: "d0 night -- Crowbill; Conall's name for Nus; Conall refuses; Santo's coat"}
+  - {n: 15, pov: Gardwen, title: The Dead Hour,            covers: "d0 night -- the pier fire; the locket; Blau burned; the stern; the hammer; Orrin and the boy"}
+  - {n: 16, pov: Gardwen, title: And then the Dragons Came,       covers: "d0 night to d1 dawn -- the promise; Gabriel; Thuban's account; Temerach's letter; the Lake"}
+  - {n: 17, pov: Gardwen, title: The Lake,               covers: "d1 -- the panic in the boat; no more knives; Aldo's landing and Pip; the reeve's riders befuddled; the coppice; the hounds lose the line"}
+  - {n: 18, pov: Gardwen, title: The Charcoal Coppice,    covers: "d1 night to d2 -- the bad camp; Remove Fear at dawn; Magda into Ashwick; horses, boots, mail; Thuban on the road"}
+  - {n: 19, pov: Gardwen, title: Dragonshits,             covers: "d2 -- the Crown road post; the head shot; Wren; the healed face; are we murderers; Hollin Ford"}
+  - {n: 20, pov: Gardwen, title: The Black Water,         covers: "d2 night -- spirit walk to the Emberhold tarn; the grove spirit; the woman with three lights; telling Magda"}
+  - {n: 21, pov: Gardwen, title: The Remade Grove,        covers: "d3 -- Gleinanion; the chain; Hennith and the Ashbrook bows; raise your helm; they all die"}
+  - {n: 22, pov: Gardwen, title: Kell,                    covers: "d3 -- the ambush at the grove; the hammer; Ruhi hunts; the pony; Kell's end"}
+  - {n: 23, pov: Gardwen, title: The Satchel,             covers: "d3 night -- the orders; Gabriel and Thuban; ten years; horses for Hennith; leaving Orrin"}
+  - {n: 24, pov: Gardwen, title: Drakesfall,              covers: "d4 -- the Rooted; the Lake Father; the price; the shoots; little grove"}
+  - {n: 25, pov: Gardwen, title: The Drowned Road,        covers: "d5 dawn -- the alder; the culvert; the well; Thuban's sling; the ladder"}
+  - {n: 26, pov: Gardwen, title: The Forge,               covers: "d5 -- Tobin and Old Garr; the gatehouse fire; the tower door; the stair; don't be a fool"}
+  - {n: 27, pov: Gardwen, title: Now,                     covers: "d5 -- the cage; run or I'll burn you too; the tearing"}
+  - {n: 28, pov: Gardwen, title: "Hel's Claim",           covers: "d5 -- the well; Tobin's lie; the Lowgate; Magda's rite; the letting go; the Baron on the stair"}
+  - {n: 29, pov: Gardwen, title: Warmwater,               covers: "d6 -- the ford; Ide's patrol; the marsh; the slings; first aid"}
+  - {n: 30, pov: Gardwen, title: Little Grove,            covers: "d7-d8 -- Orrin and Gabriel; Gleinanion; goodbyes; into the deep wood"}
