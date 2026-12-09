@@ -18,5 +18,5 @@ template: "myth-template-the-bones"
 
 | clock | what surfaces |
 |---|---|
-| **2** | The bones and the rite both in the characters' hands |
+| **2** | The bones in the characters' hands, and somebody ready to say the burial |
 | **4** | Laid to rest |

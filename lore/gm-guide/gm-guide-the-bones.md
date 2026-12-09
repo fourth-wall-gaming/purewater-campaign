@@ -54,7 +54,9 @@ place their power began.
   texts and kept it, because a family that wanted to own a dead knight could not
   risk anybody laying him down. It is in his library in the keep, behind a
   binder's ward. Gabriel can read it. Nobody else alive can, except one woman
-  who has spent twenty years trying.
+  who has spent twenty years trying. It is the old way to lay him down, not the
+  only one: a priestess of Hel or a cleric can say a burial over him too (see
+  *Event: the rite*).
 
 **What the Baron does about it.** He woke on the morning after the theft to an
 empty table, and since then he has lost his champion, his barge, his proof and his
@@ -481,10 +483,11 @@ for nothing, and they do not ask twice.
 ## Act II: How do you get into the Baron's house?
 
 The characters reach Emberhold, find it closed against them, and have to get three
-things done inside it: take the silver rite from the library, take the bones from
-the top of the tower, and carry both to the shelf in the Lowgate. By the end of the
-act they should have at least one of the three, know where the others are, and know
-how long they have before the Baron is home.
+things done inside it: take the bones from the top of the tower, carry them to the
+shelf in the Lowgate, and bring somebody to the shelf who can say the burial. The
+silver rite in the library is one way to say it; Magda and Gardwen are the others.
+By the end of the act they should have the bones or know where they are, know who
+will say the words, and know how long they have before the Baron is home.
 
 ### Place: Emberhold
 
@@ -652,7 +655,7 @@ him safe since the barge, and he says so once.
 
 ## Act III: Can Thuban be laid to rest without losing Gabriel?
 
-The silver rite, the bones and the boy come together on the shelf in the Lowgate,
+The bones, the boy and a burial come together on the shelf in the Lowgate,
 and somebody says that what was done there was wrong. By the end of the act Thuban
 is at rest or he is not, Gabriel is free or he is not, and the Baron knows who did
 it.
@@ -666,10 +669,23 @@ The rite needs four things, in order:
 2. **The saying.** Somebody stands where the company stood and says that what they
    did was wrong, and means it. Let the player write it. No roll is needed if they
    mean it; the rock knows.
-3. **The words.** Gabriel reads the silver strip aloud in the old court tongue. It
-   takes about five minutes (twenty-five combat rounds), and he cannot defend
-   himself while he reads. If he is interrupted, he must start again.
-4. **The letting go.** As the last line is spoken, Thuban begins to go down into his
+3. **The words.** Somebody says the burial over him. There are three ways, and
+   any one of them will do. Whoever says it cannot fight or defend themselves while
+   they speak, and if they are interrupted they must start again.
+
+   - **Magda, for Hel.** Hel keeps the dead, and Magda is sworn to her. She claims
+     him in her own tongue, as a summons, not a prayer. It takes five rounds, and
+     then she rolls Lore (Hel). On a failure she goes on for one more round and
+     rolls again.
+   - **Gardwen, as a cleric.** She says the burial office of her own faith over a
+     stranger's dead. It takes five rounds, and then she rolls Devotion at Hard.
+     On a failure she goes on for one more round and rolls again.
+   - **Gabriel, from the old rite.** He reads the silver strip aloud in the old
+     court tongue, the rite that was never said. It takes about five minutes
+     (twenty-five rounds) and needs no roll; the words are his and they are right.
+     This needs the strip out of the library, and Vey would give a great deal to
+     hear it.
+4. **The letting go.** As the last word is spoken, Thuban begins to go down into his
    rest, and Gabriel has to let him. Roll Gabriel's Willpower (55) against his own
    passion, Love (Thuban) 85.
 
