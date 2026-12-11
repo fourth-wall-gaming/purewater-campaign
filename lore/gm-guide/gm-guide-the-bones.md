@@ -785,32 +785,197 @@ the Dragons Came*, Thuban is not with the characters at all.
 
 ## In Gardwen's game
 
-As of the end of session 3 (`myth-campaign-purewater-7e73dcb2cf8c`), the characters
-are on the afternoon of day 2, on a bracken rise above the Crown road beside the
-Ashwick fort, with five King's horses and Thuban in boots, mail, a grey cloak and a
-barred helm. The fort's commander burned Temerach's letter and asked nothing.
+This is how the scenario went the first time it was played, in Gardwen's save
+(`myth-campaign-purewater-7e73dcb2cf8c`, sessions 3 and 4). It is here for two
+reasons: it is the canon of that save, and it shows how the parts above behave
+once a player starts pulling on them. Nothing below changes the scenario for
+anybody else.
 
-What the save has decided:
+### Before the scenario
 
-- **The witch at the reed landing.** Two of the Reedgate reeve's men, Ned and Harl,
-  were befuddled at Aldo Fenn's landing, and Harl shouted *witch* before it took. The
-  reeve turned out hounds and lost the trail in the charcoal coppice. The witch story
-  is what reaches Kell on day 3.
-- **The Lullwater burned** on day 1. Randall got out with the stair's help.
-- **Nus was sold by Sinnit** and taken alive by Blau's men. He is in Blau's cart.
-- **Blau's arms** are both major wounds. He rides; he cannot fight.
-- **Temerach and Conall** stayed in Purewater to put Thuban's account and the attack
-  in front of the Prince. Whether the Prince acts is rolled on day 3: on 50 or less
-  a Crown warrant for the Baron's arrest rides north with twenty of the Prince's
-  riders, and reaches Ashwick on day 6 and Emberhold on day 8. This is a backstop,
-  and only a backstop. It arrives on its day or not at all, and it does not arrive
-  because anybody wishes it.
-- **Gabriel's mornings.** He still surfaces terrified at first light, waiting for the
-  knife. Gardwen's Remove Fear helped once and failed once; Orrin's voice brought him
-  down once. Every dawn until the rite is a scene if Gardwen wants it to be, and each
-  one he gets through on his own makes the next a grade easier.
-- **Gardwen** has 17 of 18 Magic Points, 4 of 6 Luck and full Power Points at the end
-  of session 3. Luck refreshes at the start of the next session.
+The locket went over the Baron's stern on day 0, night. Nus lifted it; Randall
+took it off him and gave it to Gardwen, and she gave it to Thuban in Jory
+Pellow's boat. Temple Isle closed against the Baron, and a temple boat carried
+Gardwen, Magda, Ruhi, Orrin Sculle and the boy north across the Lake before dawn
+on day 1. Temerach and Conall stayed in Purewater to put Thuban's account in
+front of the Prince.
+
+The crossing was the first test of the locket. Without the Baron's renewal
+Gabriel surfaced mid-Lake in terror and tried to throw it into the water.
+Gardwen caught his fist, and Remove Fear brought him down. After that, every
+first light was a scene.
+
+At Aldo Fenn's reed landing two of the Reedgate reeve's men found them. Ned was
+befuddled; Harl shouted *witch* before it took. The party lost the burners' path
+in the charcoal coppice, spent a cold night in it with hounds behind them, and
+came out above the Ashwick fort on day 2. Magda carried Temerach's letter in
+alone. The commander burned it, asked nothing, and gave them five King's horses.
+
+### Act I
+
+**The oath-men's post.** A mile north of the fort, four of Vane's oath-men were
+beating an elf carter, Ilvan Reedmere, and his daughter Wren. Gleinanion had told
+the border elves to go south three nights before, and the March was already
+taking its price from the ones who did. Gardwen, Magda and Thuban took the post
+by surprise. They kept the horn and its signals (one long blast for an elf, two
+for riders). The young oath-man who was sworn on blood to the Kings returning
+would not turn. Gardwen told him who had burned the Baron's barge and who had
+taken his sword. He will carry that story.
+
+**The walks.** That night the Baron walked to Thuban's water and followed the far
+thread south to the woods past Hollin Ford. Gardwen walked the same thread north,
+hid at the tarn and heard him give his orders to Hollin Vey: Kell to burn the
+Remade Grove at dusk on day 3, the keep closed, the blood-cup and the silver made
+ready for a new locket. **Vey sensed her and said nothing.** At first light Vey
+tried to pull Thuban through the bones without locket or blood, on the Baron's
+order, and failed. Gabriel screamed for Thuban in the old court tongue.
+
+On the morning of day 3 Thuban gave Gardwen the locket. She asked whether he
+trusted her. *They would only take me if they take you.* From then on Vey's dawn
+pulls went through her hand, and she could feel them coming and shut the door.
+
+**The Remade Grove.** Gardwen did not run from Kell; she fought for the grove.
+Hennith of Ashbrook brought eight bows on her own price, that nobody who saw them
+rode home, and Gardwen agreed to it in so many words. Gleinanion stood in the
+open meadow as bait. Kell and ten riders came up with the sun behind them.
+Spiritual Hammer broke Kell's helm and put her on the ground, the Ashbrook bows
+broke the line, and no rider escaped. Befuddled, Kell gave up the keep: the
+order came by bird under Vey's seal, Corwin's twelve had gone north to close the
+tower and the water-gate, Pike had thirty men and three Ash Lords, and ten years
+ago the boy had cried in the cart and Blau had said *gag him*. Gardwen killed her.
+
+Hennith's people killed every wounded rider and prisoner. The bodies went into a
+marl pit by the cart track, too close to it: a charcoal-burner found them at
+midday on day 4, and the Reedgate post knew by dusk.
+
+**Drakesfall.** On the night of day 4 the Rooted came to Drakesfall and named
+their price, and Gardwen paid it for herself and her brother together: after
+Thuban is laid down, both of them go into the Deep Glades for a year and a day,
+Gardwen to be finished and Gabriel begun. She asked what *finished* meant and was
+told: bound to the wood for life. In return they gave her the drowned road into
+the rock below the tower, the veil on the thread from that night, and the tearing
+at an hour of her naming. A green shoot coiled round each of their wrists.
+
+That night the Baron's walk met the veil and he knew it for what it was. **He
+stopped hunting and rode for home without sleeping,** and reached the tarn road
+on the morning of day 5 instead of that night. He fears the Glades. He says so to
+nobody.
+
+### Act II
+
+**The way in was the water.** The party rode all night and lay on the valley rim
+at dawn on day 5 with the Baron's column visible on the road below. The Rooted
+carried them along the drowned road, and it nearly killed Magda: in mail she
+panicked in the culvert, Gardwen breathed water going back for her, and Thuban
+dragged them both to the bottom of the outer-ward well. Magda came round to Cure
+Minor Wounds and First Aid, coughing loud enough to carry up the shaft.
+
+Thuban killed two men at the well, one with a sling stone down the shaft and
+one with a sword at the windlass. **Tobin Hale,** the burned stable boy, saw the
+second killing. Gardwen befuddled the smith and then Tobin, and as the outriders
+rode in she put a Flame Strike into the fodder stacks by the gatehouse. Ser
+Bertran Holm brought the drill men to the fire. The party rushed the tower door
+unseen, fought up the stair with Spiritual Hammer clearing the turn, and Gardwen
+Commanded the last guard to open the top door.
+
+The cage would not pick. Thuban and Magda levered it off its top hinge with a
+crossbow stirrup, loudly, and Thuban lifted out the lead box. Gardwen turned the
+garrison men on the stair by promising to burn them, and they broke.
+
+**NOW.** At the top of the Ember Tower, with the bones in Thuban's arms, Gardwen
+named the hour through the shoot. The Rooted came up out of the tarn in their
+dozens and tore the Wantings out of every Ash Lord in sight of the water. Holm
+fell at the gatehouse fire, Dame Ulla Sorne and the Grey Ash Lord with the drill
+men. The fire-bound riders at the head of the Baron's column fell out of their
+saddles on the tarn road. The Baron is not an Ash Lord, and it did not touch him.
+
+**Tobin.** Going back across the ward to the well with the lead box, the party
+was seen by Tobin Hale in the stable door. Gardwen read him with Know Alignment:
+Lawful, strong. He sent Castellan Pike up the tower. *The tower, ser, they went
+back up the tower.* He has lied to his castellan for an elf witch, and he will
+have to live in Emberhold afterwards.
+
+### Act III
+
+**The rite was said in the Lowgate, under assault.** The party went upstream on
+the drowned road to the landing stage under the Lowgate. The six crossbowmen
+there had watched the Rooted climb past them, and when Gardwen promised fire they
+laid down their bows and the sergeant unchained the grille.
+
+The silver strip was still in the library, and in this save it was not needed.
+**Magda said the burial for Hel.** She is Hel's sworn, she laid Thuban down on
+Hel's behalf at the shelf where he was drowned, and that is the ruling that made
+the burial three ways in *Event: the rite*. Magda and Thuban broke the lead box
+open on the shelf: bones in rotted silk, the skull cracked. Magda said the wrong
+was wrong and began the claim.
+
+One disarmed guard ran up the stair shouting. Three men-at-arms came down it
+before the claim was half done. Gardwen held the stair foot with a sling and a
+bluff that did not take, and evaded a sword cut onto the floor. Ruhi took the
+first man's legs a stride short of the boy. The claim finished in its fifth round
+and Lore (Hel) held. Then the letting go: Gabriel's Willpower against his Love
+(Thuban). Both succeeded and Gabriel's was higher.
+
+He let go. Thuban Eta was laid to rest on the shelf, and the boy was free.
+
+A calm voice came down the stair from the keep, not hurrying. The party went out
+through the open grille and down the steps into the tarn, and the drowned road
+took them under before the Baron reached the stair foot. **He stood in the
+Lowgate over Thuban's bones and watched the water close.** He did not send riders
+after them; the gate stayed shut.
+
+### Afterwards
+
+They rode west over the burned hills. At Warmwater ford on day 6, Corporal Ide's
+five riders from Kell's roster were waiting for a relief that was never coming,
+and the party was riding Kell's bay and branded King's horses. The spares
+scattered; three riders went after Kell's horse; Ide saw a horse's head in the
+reeds and walked down to it with one man. Gardwen's sling broke her skull. Gardwen
+then gave her First Aid without magic, and she lived. Her man was left bound in
+the mud with an arm smashed. The three others followed the trail and were half a
+day behind on the March road when the party reached the Remade Grove on day 7.
+
+At the grove Gardwen said goodbye to Magda, Orrin and Gleinanion. Magda and Orrin
+rode away together. Gleinanion walked Gardwen and Gabriel north to the edge of the
+Deep Glades, and at dawn on day 8 the Rooted took them in for a year and a day.
+
+### Where the save stands
+
+- **Gardwen and Gabriel** are in the Deep Glades until a year and a day after day 8.
+- **Magda and Orrin** have ridden away from the Remade Grove together, destination
+  unplayed.
+- **Thuban** is at rest in the Lowgate. The Baron's agenda is thwarted: no new
+  locket can be made.
+- **The Baron** is home at Emberhold and has lost his Warden Kell and ten riders,
+  three Ash Lords, and his champion. He fears the Glades. Whether he
+  calls the March is open.
+- **Hollin Vey** knows Gardwen's face from the water and has told nobody she was
+  there.
+- **Tobin Hale** sent Pike the wrong way. Nobody knows yet.
+- **Corporal Ide** lives, with a Major head wound, and will remember the elf woman
+  who broke her skull and then knelt in the mud to keep her alive.
+- **The oath-man** at the post north of Ashwick is telling the March who burned
+  the barge.
+- **Nus** is not in Blau's cart in this save. The capture by Sinnit was retracted
+  when Randall's storyline began (the player's ruling); where Nus and Lis went
+  after Eel Bay is open.
+- **The Lullwater** burned on day 1, as written. Randall's storyline runs on its own
+  clock from day 1, dawn.
+- **The Crown warrant** was rolled on day 3 and failed (92). No Crown riders came.
+
+What it showed about the scenario:
+
+- **The Baron's walk is the engine of Act I.** Gardwen used the same thread back at
+  him, heard his orders, and turned an ambush into her own ambush. Let a spirit-walker
+  do that; it is the best scene in the act.
+- **The tearing should be spent at the keep.** Spent at NOW from the top of the tower
+  it emptied the garrison's officers and unhorsed the column at the same moment.
+- **The Lowgate is the place to say the rite even without the strip,** if the party
+  has someone who can say a burial. Five rounds is long enough to need a defence and
+  short enough to hold.
+- **Somebody in the keep should be able to choose.** Tobin Hale is not in this
+  guide; he was invented at the table as a burned stable boy who saw a killing, and
+  his lie was the turning point of Act II.
 
 ## Experience
 

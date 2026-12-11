@@ -45,7 +45,7 @@ which is correct.
 | Contents | Count |
 |---|---|
 | Lore entries | 55 |
-| Characters | 327 (playable: Conall Bjornlasch, Gardwen, Magda, Randall; Halla, Hrill and Nimras are Non-Player Characters with threads of their own) |
+| Characters | 334 (playable: Conall Bjornlasch, Gardwen, Magda, Randall; Halla, Hrill and Nimras are Non-Player Characters with threads of their own) |
 | Creature templates | 4 |
 | Locations | 120 |
 | Factions | 23 |
