@@ -48,7 +48,7 @@ def _clean_env(home):
 
 def _source_engine(home, cwd):
     """Source engine.sh under `set -u` and report GM_ROOT and anything it
-    printed to stderr. cwd matters: probe 5 looks at ../mythras-gm."""
+    printed to stderr. cwd matters: probe 6 looks at ../mythras-gm."""
     r = subprocess.run(
         ["bash", "-c", f'set -uo pipefail; . "{ENGINE}"; printf "%s" "${{GM_ROOT:-}}"'],
         capture_output=True, text=True, env=_clean_env(home), cwd=str(cwd),
@@ -130,7 +130,7 @@ def test_the_hook_never_exits_non_zero(plugin_root_set, empty_home, tmp_path):
 
     The hook's scripts are staged into a throwaway directory with no engine
     beside it, rather than run in place. Two reasons, both load-bearing:
-    probe 5 looks at ${CLAUDE_PLUGIN_ROOT}/../mythras-gm, which IS this
+    probe 6 looks at ${CLAUDE_PLUGIN_ROOT}/../mythras-gm, which IS this
     developer's checkout when the hook runs from its own repo -- and once the
     engine is found the hook calls `init-db`, which adopts any TypeDB already
     listening on the default port and reloads schema and rules into whatever
@@ -273,3 +273,49 @@ def test_the_hook_names_a_skill_not_only_a_slash_command(empty_home, tmp_path):
         f"install command with no skill named:\n{out}")
     assert "/plugin install" not in out, (
         "that command does not exist in Codex; describe the plugin browser")
+
+
+def _desktop_install(base, engine_name="mythras-gm"):
+    """The Claude desktop app's layout: every plugin unpacked side by side as
+    plugin_<id>/, with nothing in the folder name to say which is which."""
+    campaign = base / "rpm" / "plugin_01campaign"
+    (campaign / ".claude-plugin").mkdir(parents=True)
+    (campaign / ".claude-plugin" / "plugin.json").write_text('{"name": "purewater"}')
+    engine = base / "rpm" / "plugin_01engine"
+    (engine / GM_REL).parent.mkdir(parents=True)
+    (engine / GM_REL).touch()
+    (engine / ".claude-plugin").mkdir()
+    (engine / ".claude-plugin" / "plugin.json").write_text(
+        '{\n  "name": "%s",\n  "version": "1.3.0"\n}\n' % engine_name)
+    return campaign, engine
+
+
+def _source_as_plugin(home, cwd, plugin_root):
+    env = _clean_env(home)
+    env["CLAUDE_PLUGIN_ROOT"] = str(plugin_root)
+    r = subprocess.run(
+        ["bash", "-c", f'set -uo pipefail; . "{ENGINE}"; printf "%s" "${{GM_ROOT:-}}"'],
+        capture_output=True, text=True, env=env, cwd=str(cwd),
+    )
+    return r.stdout.strip(), r.stderr
+
+
+def test_the_engine_is_found_beside_us_in_a_desktop_app_install(empty_home, tmp_path):
+    """The desktop app keeps plugins in neither ~/.claude/plugins nor
+    ~/.codex/plugins, and the engine's folder is plugin_<id>, not mythras-gm.
+    Every other probe missed it and the hook told the player their engine was
+    not installed. A space in the path, as under Application Support, too."""
+    campaign, engine = _desktop_install(tmp_path / "Application Support")
+    nowhere = tmp_path / "nowhere"
+    nowhere.mkdir()
+    got, err = _source_as_plugin(empty_home, nowhere, campaign)
+    assert got == str(engine), f"expected {engine}, got {got or '<empty>'}\n{err}"
+
+
+def test_a_sibling_is_not_the_engine_unless_its_manifest_says_so(empty_home, tmp_path):
+    """The skills path alone is not proof: match on the manifest's name."""
+    campaign, _ = _desktop_install(tmp_path / "apps", engine_name="not-the-engine")
+    nowhere = tmp_path / "nowhere"
+    nowhere.mkdir()
+    got, err = _source_as_plugin(empty_home, nowhere, campaign)
+    assert got == "", f"a sibling with the wrong manifest was taken: {got}\n{err}"
