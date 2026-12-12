@@ -25,7 +25,21 @@ _engine_find() {
     fi
   fi
 
-  # 3. Search the plugin cache. Written against the real layout -- note the
+  # 3. Installed beside us under an opaque folder name. The Claude desktop app
+  #    unpacks every plugin into one directory as plugin_<id>/, outside the
+  #    plugin cache, so the engine is a sibling that cannot be found by name.
+  #    Identify it by its manifest instead.
+  local sib
+  for sib in "${CLAUDE_PLUGIN_ROOT:-/nonexistent}"/../*/; do
+    sib="${sib%/}"
+    if [ -f "${sib}/skills/mythras-gm/mythras_gm.py" ] && \
+       grep -Eq '"name"[[:space:]]*:[[:space:]]*"mythras-gm"' \
+         "${sib}/.claude-plugin/plugin.json" 2>/dev/null; then
+      ( cd "$sib" && pwd ); return 0
+    fi
+  done
+
+  # 4. Search the plugin cache. Written against the real layout -- note the
   #    two-segment skills/mythras-gm/ -- and taking the HIGHEST version, because
   #    several can be installed at once and the newest is the one to use.
   local hit
@@ -36,7 +50,7 @@ _engine_find() {
     printf '%s' "${hit%/skills/mythras-gm/mythras_gm.py}"; return 0
   fi
 
-  # 4. Local development: --plugin-dir siblings, or a checkout next door.
+  # 5. Local development: --plugin-dir siblings, or a checkout next door.
   local cand
   for cand in "${CLAUDE_PLUGIN_ROOT}/../mythras-gm" \
               "${CLAUDE_PROJECT_DIR:-.}/../mythras-gm" \
