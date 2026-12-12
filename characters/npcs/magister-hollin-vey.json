@@ -1,0 +1,173 @@
+{
+  "id": "myth-char-hollin-vey",
+  "name": "Magister Hollin Vey",
+  "type": "npc",
+  "status": "active",
+  "description": "Binder and keeper of the first di Teufel's library at Emberhold; twenty years trying to read the old court tongue, and the only person alive besides Gabriel who half can.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 8,
+    "CON": 10,
+    "SIZ": 9,
+    "DEX": 11,
+    "INT": 18,
+    "POW": 16,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d4",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 15,
+    "luck_points": 2,
+    "magic_points": 16,
+    "movement": "6"
+  },
+  "skills": {
+    "Athletics": 25,
+    "Brawn": 17,
+    "Customs": 55,
+    "Deceit": 48,
+    "Endurance": 30,
+    "Evade": 30,
+    "Influence": 45,
+    "Insight": 66,
+    "Locale": 50,
+    "Native Tongue": 80,
+    "Perception": 70,
+    "Stealth": 35,
+    "Willpower": 82,
+    "Lore (The binding school)": 88,
+    "Lore (Old court tongue)": 46,
+    "Lore (The Dragon Kings)": 75,
+    "Literacy": 90,
+    "Courtesy": 40
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    }
+  ],
+  "passions": {
+    "Devotion (The work)": 85,
+    "Loyalty (The Baron)": 40,
+    "Curiosity (The rite that was never said)": 75
+  },
+  "combat_styles": {
+    "Scholar's knife (dagger)": 30
+  },
+  "spells": null,
+  "powers": [
+    {
+      "name": "The Binding",
+      "rule": "magic/powers/the-binding",
+      "boosts": [
+        "Open the Channel (2 PP)",
+        "Seat the Bound (4 PP)",
+        "Anchor (2 PP each)",
+        "Reinforce the Seat (1 PP)"
+      ],
+      "limits": [
+        "Needs an anchor for anything but a lesser spirit"
+      ]
+    },
+    {
+      "name": "Spirit Walk",
+      "rule": "magic/powers/spirit-walk",
+      "boosts": [
+        "Enter the Trance (2 PP)"
+      ],
+      "limits": [
+        "Walks as a hunter -- friendly spirits hide from her",
+        "Body helpless, deaf and blind while she walks"
+      ]
+    }
+  ],
+  "extras": {
+    "gender": "female",
+    "pronouns": "she/her",
+    "character_type": "Major Character",
+    "role": "Binder-archivist of Emberhold",
+    "origin": "new for The Bones (2026-12-06)",
+    "template": "myth-template-the-bones"
+  },
+  "actor_notes": "Magister Hollin Vey\nLOOKS: Fifty, small, short-sighted, ink-stained fingers, three lamps always lit around her.\nCORE: Twenty years at the first di Teufel's notebooks; the art is the only thing she has ever loved.\nVOICE: The one precise speaker in The Bones. Corrects grammar, names sources, asks the exact question. Nobody else gets this.\nWANTS: To finish the translation and be recognised as the art's master; above all, to hear the silver rite spoken aloud, though it ends everything she has studied.\nEDGE: Meets the Baron every night at Thuban's water in the spirit world; keeps the binder's ward on the rite; can make a new locket with him over the bones in one night.\nPRESSURE: Will not betray him for money or her life. Would for a seat in the Lowgate while the rite is read, and the silver strip afterwards."
+}

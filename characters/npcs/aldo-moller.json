@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-56974bf90d31",
+  "name": "Aldo Moller",
+  "type": "npc",
+  "status": "active",
+  "description": "Old Lullwater ferryman, seventies, rope-scarred hands, Sunday coat. Kit Moller's grandfather (Kit, 15, ferry-boy, #5 in Fenn's tally book, debt 3 sp at the Lamprey; logged drowned). WANTS: Kit's name spoken in the Lady's rite: the Order refuses the rite to the drowned-in-drink, and Kit was written up as drowned drunk. Has petitioned every day for five weeks. EDGE: rows a ferry from the Lamprey stair; Kit rowed it with him; knows the Lamprey's owner and its night trade by sight. VOICE: slow, plain, Lullwater, calls everyone 'son'.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 14,
+    "SIZ": 12,
+    "DEX": 15,
+    "INT": 13,
+    "POW": 17,
+    "CHA": 9
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 14,
+    "luck_points": 3,
+    "magic_points": 17,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 25,
+    "Boating": 70,
+    "Brawn": 22,
+    "Conceal": 32,
+    "Dance": 24,
+    "Deceit": 22,
+    "Drive": 32,
+    "Endurance": 28,
+    "Evade": 30,
+    "First Aid": 28,
+    "Influence": 18,
+    "Insight": 30,
+    "Locale": 75,
+    "Perception": 55,
+    "Ride": 32,
+    "Sing": 26,
+    "Stealth": 28,
+    "Swim": 24,
+    "Unarmed": 25,
+    "Willpower": 34,
+    "Customs": 66,
+    "Native Tongue": 62
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Aldo Moller. Old ferryman, slow plain Lullwater speech, calls men 'son'. Wants Kit (grandson, 15) named in the Lady's rite; the Order refused because the Watch wrote him drowned drunk, and Kit never drank. Heard Nerissa say the fouling was real and broke. Knows the Lamprey stair, its owner and the boats that come at night by sight. Gives grief and a want, not conclusions.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 17,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T20:31:39"
+}

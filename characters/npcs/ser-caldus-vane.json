@@ -1,0 +1,177 @@
+{
+  "id": "myth-char-9ea95fe01beb",
+  "name": "Ser Caldus Vane",
+  "type": "npc",
+  "status": "active",
+  "description": "Damagedleftear,clippedmilitaryspeech.WantsswornnucleustoinhumanDragonKingsandMaraoathcopyrecovered.Be lievesimposedhumanobediencesacredduty.Authorisesabduction,armedresistance,lethalforceonlyactualfreedom/cellstake.Bargainsforretreat,surrendersseriouswound/encirclement.Nospells/mastery/freeparries.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 13,
+    "CON": 13,
+    "SIZ": 13,
+    "DEX": 13,
+    "INT": 14,
+    "POW": 11,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 55,
+    "Boating": 26,
+    "Brawn": 50,
+    "Conceal": 24,
+    "Dance": 26,
+    "Deceit": 27,
+    "Drive": 24,
+    "Endurance": 60,
+    "Evade": 45,
+    "First Aid": 27,
+    "Influence": 60,
+    "Insight": 25,
+    "Locale": 28,
+    "Perception": 55,
+    "Ride": 24,
+    "Sing": 24,
+    "Stealth": 27,
+    "Swim": 26,
+    "Unarmed": 26,
+    "Willpower": 65,
+    "Customs": 68,
+    "Native Tongue": 67,
+    "Arms": 75,
+    "Strategy": 65
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 3,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 3,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 3,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Longsword",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 6,
+      "hp": 12,
+      "traits": [
+        "Bleed",
+        "Impale"
+      ]
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 75
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he",
+    "age": 48,
+    "score": {
+      "want": "Make Reedgate an armed enclave owing allegiance to the Dragon Kings.",
+      "ought": "Preserve the oath and those who accept it; in his corrupt ethic human sovereignty must yield.",
+      "tactics": "U0 surveillance; U1 witness recovery; U2 named recruitment; U3 initiation; U4 resupply; U5 courier interception; U6 forgery; U7 checkpoint. Reconcile losses before every attempt.",
+      "catches_lies": "No automatic detection; requires observed contradiction or actual report."
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Former knight with damaged left ear and clipped military speech. Fanatic human agent of inhuman Dragon Kings. Recruited Avel by exploiting her family propaganda, but did not command Greywatch. Now seeks an armed Reedgate enclave through recruits, stolen Crown credentials, forgery and a staffed roadblock. Authorises abduction and armed resistance; lethal force only to preserve escape or cell. Bargains, retreats and surrenders at serious wound or credible encirclement. No spells, reinforcements or omniscience.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-b31a0ced1c1e",
+  "factions": [
+    "myth-faction-c0a9a96aa980"
+  ],
+  "from_template": null,
+  "created_at": "2026-10-28T22:48:35"
+}

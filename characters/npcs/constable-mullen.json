@@ -1,0 +1,142 @@
+{
+  "id": "myth-char-2e311dab6137",
+  "name": "Constable Mullen",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human, Seaward Post night constable in Carrow's boat crew.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 13,
+    "DEX": 11,
+    "INT": 10,
+    "POW": 9,
+    "CHA": 9
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 10,
+    "luck_points": 2,
+    "magic_points": 9,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 50,
+    "Brawn": 25,
+    "Conceal": 20,
+    "Dance": 20,
+    "Deceit": 19,
+    "Drive": 20,
+    "Endurance": 24,
+    "Evade": 22,
+    "First Aid": 21,
+    "Influence": 18,
+    "Insight": 19,
+    "Locale": 20,
+    "Perception": 45,
+    "Ride": 20,
+    "Sing": 18,
+    "Stealth": 21,
+    "Swim": 24,
+    "Unarmed": 23,
+    "Willpower": 40,
+    "Customs": 60,
+    "Native Tongue": 59
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {
+    "City Watch (club, shortsword)": 50
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: thickset, forties, red-veined cheeks, a Watch coat buttoned wrong. CORE: senior of Carrow's three night constables, and the one who keeps the desk when Carrow is out on the water. Took Carrow's share and kept his eyes shut. WANTS: the desk, the quiet, nothing on him; Daw kept in line. FEAR: going in the cell next to Carrow. EDGE: Slade's runners pass through his door; he passes word up to the chandlery as Carrow did. VOICE: blustering procedure borrowed from Carrow, 'the log', 'as is usual', but he gets it wrong.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 9,
+  "experience_rolls": 0,
+  "location": "myth-loc-1eeeff0b3b8e",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T01:24:33"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "myth-char-7b4e19c0975d",
+  "name": "Severin Kade",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, thirties, burn-scarred hands, soft capital accent, fine clothes ruined at the cuffs. Fire-binder sent by the Awake the Dragon Movement.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 11,
+    "SIZ": 11,
+    "DEX": 12,
+    "INT": 17,
+    "POW": 17,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 3,
+    "magic_points": 17,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 22,
+    "Boating": 21,
+    "Brawn": 21,
+    "Conceal": 29,
+    "Dance": 24,
+    "Deceit": 29,
+    "Drive": 29,
+    "Endurance": 22,
+    "Evade": 40,
+    "First Aid": 29,
+    "Influence": 24,
+    "Insight": 60,
+    "Locale": 34,
+    "Perception": 55,
+    "Ride": 29,
+    "Sing": 29,
+    "Stealth": 29,
+    "Swim": 21,
+    "Unarmed": 22,
+    "Willpower": 80,
+    "Customs": 74,
+    "Native Tongue": 69,
+    "Lore (Draconic)": 75,
+    "Arcane Casting": 80,
+    "Arcane Knowledge": 75
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "effects": [
+        "bleed",
+        "impale"
+      ],
+      "traits": [
+        "impaling"
+      ]
+    },
+    {
+      "name": "Lead case with the ember-bone",
+      "note": "A finger of Thuban Eta bone; hot to touch through lead"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Duellist (rapier, dagger)": 45
+  },
+  "spells": {
+    "Burning Hands": {
+      "rule": "magic/cfi/spell-burning-hands",
+      "rank": 1
+    },
+    "Magic Missile": {
+      "rule": "magic/cfi/spell-magic-missile",
+      "rank": 1
+    },
+    "Fireball": {
+      "rule": "magic/cfi/spell-fireball",
+      "rank": 2
+    },
+    "Fire Shield": {
+      "rule": "magic/cfi/spell-fire-shield",
+      "rank": 3
+    }
+  },
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: thirties, burn-scarred hands, ruined fine cuffs. CORE: a fire-binder who believes the age of dragons can be made to come back and that the deaths are the cost of method. NATURE: polite, curious, utterly without pity. WANTS: one surviving vessel. PRESSURE: fights with fire workings in the gallery; flees by the outflow if the working is lost. Prepare his CFI spells before any fight. VOICE: soft capital accent, precise, explains.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 17,
+  "experience_rolls": 0,
+  "location": "myth-loc-3c94bc7be352",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T23:35:26"
+}

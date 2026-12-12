@@ -1,0 +1,157 @@
+{
+  "id": "myth-char-0d84d89645ea",
+  "name": "Sir Aldren Vaust",
+  "type": "npc",
+  "status": "active",
+  "description": "Wants personal permanence; owes lawful road protection. Aid is real, coercion is chosen. Bargains or surrenders when survival requires it.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 13,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 13,
+    "POW": 12,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 12,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Combat Skill": 75,
+    "Athletics": 60,
+    "Brawn": 60,
+    "Endurance": 65,
+    "Evade": 50,
+    "Influence": 65,
+    "Deceit": 60,
+    "Insight": 50,
+    "Willpower": 65,
+    "Perception": 55,
+    "Lore (Strategy and Tactics)": 70,
+    "Ride": 65
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 5,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 5,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Longsword",
+      "damage": "1d8",
+      "size": "M"
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 75
+  },
+  "spells": {},
+  "powers": [],
+  "extras": {
+    "race": "Human",
+    "score": {
+      "want": "Control Wind Stair and secure restorationist patronage",
+      "ought": "Wants personal permanence; owes lawful road protection. Aid is real, coercion is chosen. Bargains or surrenders when survival requires it.",
+      "focus": "promotion",
+      "tactics": [
+        "ordinary specific request",
+        "offer a practical bargain",
+        "withdraw or resist a concrete threat"
+      ],
+      "when_lied_to": "miss"
+    },
+    "role": "vaust",
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: tall weathered knight, neatly repaired mail and a plain red cloak. CORE: order belongs to whoever has the nerve to impose it. NATURE: energetic, courteous, enjoys practical accomplishments and competent company. WOUND: royal employers discarded his service when peace made it inconvenient. WANTS: a permanent command and recognition. PRESSURE: turns bargains into tests of obedience, then force. KEY: confident soldierly brevity, makes tangible offers.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": "myth-loc-1518aa5a203b",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-25T21:09:17"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "myth-char-80f49573131e",
+  "name": "Bram Nettle",
+  "type": "npc",
+  "status": "active",
+  "description": "Rook's oarsman on the Coot; big, slow; wants Rook's favour, owes Rook a debt from the dice at Gannet's",
+  "narrative": null,
+  "characteristics": {
+    "STR": 5,
+    "CON": 8,
+    "SIZ": 14,
+    "DEX": 11,
+    "INT": 12,
+    "POW": 10,
+    "CHA": 7
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 10,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 16,
+    "Boating": 60,
+    "Brawn": 19,
+    "Conceal": 21,
+    "Dance": 18,
+    "Deceit": 19,
+    "Drive": 21,
+    "Endurance": 50,
+    "Evade": 40,
+    "First Aid": 23,
+    "Influence": 14,
+    "Insight": 22,
+    "Locale": 24,
+    "Perception": 50,
+    "Ride": 21,
+    "Sing": 17,
+    "Stealth": 23,
+    "Swim": 13,
+    "Unarmed": 16,
+    "Willpower": 20,
+    "Customs": 64,
+    "Native Tongue": 59
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Long knife",
+      "damage": "1d6",
+      "size": "S",
+      "ap": 4,
+      "hp": 6,
+      "traits": [
+        "cutting"
+      ],
+      "effects": [
+        "bleed"
+      ]
+    },
+    {
+      "name": "Light crossbow",
+      "damage": "1d8",
+      "size": "L",
+      "ap": 4,
+      "hp": 5,
+      "traits": [
+        "ranged",
+        "impaling"
+      ],
+      "range": [
+        20,
+        150,
+        300
+      ],
+      "load": 3
+    },
+    {
+      "name": "Leather jerkin",
+      "armour_points": 1
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Canal Tough (knife, cudgel, crossbow)": 55
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": null,
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 10,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T20:44:11"
+}

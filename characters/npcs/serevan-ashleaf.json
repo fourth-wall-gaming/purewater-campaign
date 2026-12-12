@@ -1,0 +1,149 @@
+{
+  "id": "myth-char-9794605d1347",
+  "name": "Serevan Ashleaf",
+  "type": "npc",
+  "status": "active",
+  "description": "Wants restitution but owes living pupils safety. Can leave, trade information or demand an actual protective plan.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 12,
+    "INT": 13,
+    "POW": 12,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 12,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Courtesy": 60,
+    "Influence": 50,
+    "Insight": 60,
+    "Willpower": 65,
+    "Perception": 60,
+    "Survival": 60,
+    "Stealth": 55,
+    "Lore (Imperial Funerary Practice)": 70,
+    "Combat Skill": 45
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 45
+  },
+  "spells": {},
+  "powers": [],
+  "extras": {
+    "race": "Elf",
+    "score": {
+      "want": "Keep pupils safe and recover the funerary standard",
+      "ought": "Wants restitution but owes living pupils safety. Can leave, trade information or demand an actual protective plan.",
+      "focus": "prevention",
+      "tactics": [
+        "ordinary specific request",
+        "offer a practical bargain",
+        "withdraw or resist a concrete threat"
+      ],
+      "when_lied_to": "miss"
+    },
+    "role": "serevan",
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: lean elf with ink-stained sleeves and a travelling cloak repaired at both shoulders. CORE: teaching is how a household survives being driven away. NATURE: dry humour, patient with learners, impatient with flattery. WOUND: forced to choose what books and possessions could be carried. WANTS: pupils safe and stolen heritage returned. PRESSURE: retreats into exact answers and independent action. KEY: measured plain speech, sparse figurative language.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 12,
+  "experience_rolls": 0,
+  "location": "myth-loc-4fc1fb5cf167",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-25T21:09:17"
+}

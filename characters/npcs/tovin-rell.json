@@ -1,0 +1,144 @@
+{
+  "id": "myth-char-29fe0d260315",
+  "name": "Tovin Rell",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human canal veteran; bald, broad, split left eyebrow. One of the four veterans already in Bren eight-man company, not additional manpower. Present during wool interception and chainworks visit. Leather armour, spear and shield; sword at belt.",
+  "narrative": "Short informal soldier speech, dry practical humour. Wants reliable wages and a berth through winter. Respects competent soldiers; will chat when approached civilly. Took disputed wool assignment as employer work; has participated in intimidation, does not see himself as a thief. Will not volunteer operational plans or betray comrades for friendly conversation. Under pressure checks Bren orders before committing. No knowledge of Halla private history.",
+  "characteristics": {
+    "STR": 13,
+    "CON": 12,
+    "SIZ": 13,
+    "DEX": 12,
+    "INT": 11,
+    "POW": 11,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 25,
+    "Boating": 25,
+    "Brawn": 26,
+    "Conceal": 23,
+    "Dance": 22,
+    "Deceit": 21,
+    "Drive": 23,
+    "Endurance": 24,
+    "Evade": 24,
+    "First Aid": 23,
+    "Influence": 20,
+    "Insight": 45,
+    "Locale": 22,
+    "Perception": 50,
+    "Ride": 23,
+    "Sing": 21,
+    "Stealth": 23,
+    "Swim": 25,
+    "Unarmed": 25,
+    "Willpower": 45,
+    "Customs": 62,
+    "Native Tongue": 61
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {
+    "Canal soldier": 65
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "gender_note": "adult man",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Tovin Rell, adult bald broad canal veteran split left eyebrow. Brief informal soldier talk, dry humour. Wants regular wages and winter berth; respects competence. Will chat civilly but not betray comrades or volunteer employer plans. Rationalises intimidation as paid duty. Checks Bren before committing under pressure. One existing veteran of company, not reinforcement.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": "myth-loc-e8c76cddd3ea",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-30T19:03:06"
+}

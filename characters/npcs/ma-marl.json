@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-13980cd5f1b7",
+  "name": "Ma Marl",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, fifties, Teo's mother; washerwoman on the Shoals, red-knuckled, widowed, loud.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 13,
+    "SIZ": 11,
+    "DEX": 9,
+    "INT": 10,
+    "POW": 14,
+    "CHA": 17
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 3,
+    "initiative_bonus": 9,
+    "luck_points": 3,
+    "magic_points": 14,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 19,
+    "Boating": 23,
+    "Brawn": 21,
+    "Conceal": 23,
+    "Dance": 26,
+    "Deceit": 27,
+    "Drive": 23,
+    "Endurance": 26,
+    "Evade": 18,
+    "First Aid": 19,
+    "Influence": 34,
+    "Insight": 24,
+    "Locale": 20,
+    "Perception": 24,
+    "Ride": 23,
+    "Sing": 31,
+    "Stealth": 19,
+    "Swim": 23,
+    "Unarmed": 19,
+    "Willpower": 28,
+    "Customs": 60,
+    "Native Tongue": 67
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: fifties, red washerwoman's hands, shawl. CORE: widow who put her only son to a trade so he'd never row the Shoals stairs. Lives off the Fishmarket in the Shoals; knows the Tally family three doors down (Brin Tally drowned five weeks ago). Does not yet know Teo is dead. WANTS: her boy. PRESSURE: grief turns to fury at the Watch; distrusts a Prince's man but trusts Dagna. VOICE: loud Shoals talk, 'my Teo'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 14,
+  "experience_rolls": 0,
+  "location": "myth-loc-e4becf72aa90",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T00:39:54"
+}

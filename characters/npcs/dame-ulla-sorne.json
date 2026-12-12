@@ -1,0 +1,174 @@
+{
+  "id": "myth-char-ulla-sorne",
+  "name": "Dame Ulla Sorne",
+  "type": "npc",
+  "status": "active",
+  "description": "Second of the Ash Lords at Emberhold; seven years seated, and the Wanting has nearly finished with her.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 16,
+    "CON": 15,
+    "SIZ": 13,
+    "DEX": 13,
+    "INT": 11,
+    "POW": 13,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d4",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 2,
+    "magic_points": 13,
+    "movement": "6"
+  },
+  "skills": {
+    "Athletics": 68,
+    "Brawn": 72,
+    "Endurance": 78,
+    "Evade": 62,
+    "Willpower": 68,
+    "Conceal": 45,
+    "Deceit": 42,
+    "First Aid": 40,
+    "Influence": 40,
+    "Insight": 45,
+    "Locale": 30,
+    "Native Tongue": 52,
+    "Perception": 62,
+    "Ride": 60,
+    "Stealth": 50,
+    "Unarmed": 72,
+    "Intimidation": 72,
+    "Survival": 55,
+    "Lore (Fire demonology)": 40
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Greatsword",
+      "damage": "2d8",
+      "size": "H",
+      "reach": "VL",
+      "notes": "Bleed, Impale, Sunder",
+      "ap_hp": "6/12",
+      "effects": "Bleed, Impale, Sunder"
+    },
+    {
+      "name": "War Axe",
+      "damage": "1d8+1",
+      "size": "M",
+      "reach": "M",
+      "notes": "Bleed, Sunder",
+      "ap_hp": "4/8",
+      "effects": "Bleed, Sunder"
+    },
+    {
+      "name": "Ember Shield",
+      "damage": "1d4",
+      "size": "L",
+      "reach": "S",
+      "notes": "Passive Block; radiates heat",
+      "ap_hp": "6/12",
+      "effects": "Bash, Stun Location"
+    },
+    {
+      "name": "Scale-and-plate (all locations)",
+      "armor": true,
+      "ap": 5,
+      "notes": "AP 5; runs hot"
+    }
+  ],
+  "passions": {
+    "Loyalty (The Baron)": 50,
+    "Rage (The Pale Tallyman's Wanting)": 85
+  },
+  "combat_styles": {
+    "Ash Lord (greatsword, axe, shield)": 82
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "female",
+    "pronouns": "she/her",
+    "character_type": "Minor Character",
+    "role": "Ash Lord of Emberhold",
+    "seated": "a Wanting of the Pale Tallyman (POW 15, Willpower 60)",
+    "origin": "new for The Bones (2026-12-06)",
+    "template": "myth-template-the-bones"
+  },
+  "actor_notes": "Dame Ulla Sorne\nLOOKS: Thirty-five, cropped red hair singed at the ends, eyes that do not quite focus.\nVOICE: Few words, often the wrong ones; laughs at nothing.\nWANTS: The next fight. Underneath, a woman who once wanted to be a knight of the March.\nPRESSURE: Charges. If unseated she weeps and asks what year it is."
+}

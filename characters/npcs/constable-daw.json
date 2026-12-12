@@ -1,0 +1,156 @@
+{
+  "id": "myth-char-75a3c8e2123d",
+  "name": "Constable Daw",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, mid-twenties, thin, wet boots, Watch coat too big for him; Seaward Post night constable in Carrow's boat crew.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 13,
+    "DEX": 11,
+    "INT": 10,
+    "POW": 9,
+    "CHA": 9
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 10,
+    "luck_points": 2,
+    "magic_points": 9,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 50,
+    "Brawn": 25,
+    "Conceal": 20,
+    "Dance": 20,
+    "Deceit": 19,
+    "Drive": 20,
+    "Endurance": 24,
+    "Evade": 22,
+    "First Aid": 21,
+    "Influence": 18,
+    "Insight": 19,
+    "Locale": 20,
+    "Perception": 45,
+    "Ride": 20,
+    "Sing": 18,
+    "Stealth": 21,
+    "Swim": 24,
+    "Unarmed": 23,
+    "Willpower": 40,
+    "Customs": 60,
+    "Native Tongue": 59
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Truncheon",
+      "damage": "1d6",
+      "size": "M",
+      "ap": 4,
+      "hp": 6
+    },
+    {
+      "name": "Watch coat",
+      "ap": 1,
+      "worn": true
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "City Watch (club, shortsword)": 50
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: mid-twenties, thin, Watch coat too big, wet boots. CORE: one of Carrow's three Seaward Post night constables; took Carrow's envelope with a crow on the fold every week and fished the 'drowned' without looking. WANTS: out from under Carrow without hanging for him. Wants his savings (11 sp in a boot under the floorboard) from his lodging in Pinch Lane before Carrow's men turn it over. FEAR: Carrow; the crow. EDGE: knows the Post's log and which constables Carrow pays. VOICE: quick, apologetic, 'only'.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 9,
+  "experience_rolls": 0,
+  "location": "myth-loc-1cc05ece2d3c",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T01:24:32"
+}

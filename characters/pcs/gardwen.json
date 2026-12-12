@@ -140,7 +140,9 @@
       "notes": "Stun Location",
       "ap": 2,
       "hp": 8,
-      "enc": 2
+      "enc": 2,
+      "ap_hp": "4/8",
+      "effects": "Stun Location"
     },
     {
       "name": "Dagger",
@@ -150,7 +152,9 @@
       "notes": "Bleed / Impale",
       "ap": 6,
       "hp": 8,
-      "enc": 0
+      "enc": 0,
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
     }
   ],
   "passions": {
@@ -181,6 +185,7 @@
     "culture": "Elf / Feral",
     "frame": "Lithe",
     "class": "Cleric",
+    "rank": 2,
     "game_system": "Classic Fantasy",
     "character_type": "Major Character",
     "magic_tradition": "Divine Magic",
@@ -230,6 +235,17 @@
       ],
       "limits": [
         "Limited Power -- spirits and the spirit-touched only"
+      ]
+    },
+    {
+      "name": "Spirit Walk",
+      "rule": "magic/powers/spirit-walk",
+      "boosts": [
+        "Enter the Trance (2 PP)"
+      ],
+      "limits": [
+        "Walks as a guest -- spirits that hide from binders will talk to her",
+        "Body helpless, deaf and blind while she walks"
       ]
     },
     {

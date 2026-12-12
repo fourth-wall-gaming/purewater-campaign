@@ -54,9 +54,10 @@ which is also why nobody in Purewater is glad to see one.
 **It is not connected to [[The Swords of the Lake]], and there is no arrangement
 between them.** A Crown inspectorate and a goddess's knights have separate
 charters, separate loyalties, and no institutional business with each other at
-all. [[Temerach Nebulo]] did not come to Conall through the Assay; **Old Johz
-delivered Conall to *her***, personally, and then left -- and neither body was
-consulted.
+all. [[Temerach Nebulo]] did not come to Conall through the Assay; she came
+through **Old Johz**, beside whom she worked for years as an investigator in
+Caldreth. **Johz delivered Conall to *her***, personally, and then left -- and
+neither body was consulted.
 
 But an elf who rose to greatness among human knights and a ditch-boy who rose
 among Crown assayers **recognise each other on sight**. Both were let in by an
@@ -103,7 +104,8 @@ when he was a boy in Ashwick, healed him years later in Caldreth, trained him
 *"so that power didn't fall into the wrong hands"*, and then delivered him to
 Temerach and abruptly departed. Nobody has said where he went, and an assayer
 walking away from the Register without a word is itself irregular. His absence is
-a live question.
+a live question. *(GM: Johz is also a man of [[The Quiet Hand]], which placed
+Conall in Ashwick as a boy; Johz watched over him there for the Hand.)*
 
 **For anyone else:** the Assay keeps correspondents in most cities of size, and a
 warrant opens doors. It is worth far more with [[Abel Weir]], [[Maro Quist]] and

@@ -9,6 +9,7 @@ priority: 2
 holder: "myth-char-fff1e79e219c"
 targets: ["myth-faction-37a5ba90873e"]
 created_at: "2026-09-05T12:00:00"
+template: "myth-template-and-then-the-dragons-came"
 ---
 
 **What he wants.** Tat Atarer is a mercenary captain, not a fanatic. The
@@ -17,7 +18,7 @@ men alive, and no part of whatever is going on behind the Baron's inner doors.
 
 **How he pursues it.** Professional soldiering, and a careful blindness.
 
-**What changes his mind.** Arithmetic. Show him the contract is going to cost him
+**What changes his mind.** The cost. Show him the contract is going to cost him
 men or reputation -- or show him he is guarding something that will get the
 company hanged -- and he becomes negotiable in a way no other Dragon Knight is.
 

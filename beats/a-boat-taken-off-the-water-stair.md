@@ -9,6 +9,8 @@ onscreen_if: "Any PC on the Pearl, the Shoals, or anywhere on the water when it 
 agenda: "myth-agenda-a6db36c7e985"
 place: "myth-loc-6062ee281912"
 created_at: "2026-09-09T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+1/day"
 ---
 
 Four of them come down the water-stair and step into a working skiff that is

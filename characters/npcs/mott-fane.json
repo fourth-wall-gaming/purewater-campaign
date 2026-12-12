@@ -1,0 +1,175 @@
+{
+  "id": "myth-char-9f199cda4d00",
+  "name": "Mott Fane",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human man, twenties, big, slow, a Crowbill porter. WANT: a place on a crew. EDGE: owes the Pearl. Business only unless written.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 9,
+    "SIZ": 12,
+    "DEX": 11,
+    "INT": 12,
+    "POW": 13,
+    "CHA": 7
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 3,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 55,
+    "Brawn": 55,
+    "Conceal": 24,
+    "Dance": 18,
+    "Deceit": 19,
+    "Drive": 24,
+    "Endurance": 18,
+    "Evade": 40,
+    "First Aid": 23,
+    "Influence": 14,
+    "Insight": 25,
+    "Locale": 24,
+    "Perception": 45,
+    "Ride": 24,
+    "Sing": 20,
+    "Stealth": 23,
+    "Swim": 21,
+    "Unarmed": 23,
+    "Willpower": 26,
+    "Customs": 64,
+    "Native Tongue": 59,
+    "Combat Style (Knife and Cudgel)": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Leather jerkin"
+    },
+    {
+      "name": "Iron bar",
+      "damage": "1d6",
+      "size": "M",
+      "ap": 6,
+      "hp": 8,
+      "effects": [
+        "bash",
+        "stun location"
+      ],
+      "hands": 1,
+      "traits": [
+        "crushing"
+      ]
+    },
+    {
+      "name": "Knife",
+      "damage": "1d4",
+      "size": "S",
+      "ap": 6,
+      "hp": 5,
+      "effects": [
+        "bleed",
+        "impale"
+      ],
+      "hands": 1
+    },
+    {
+      "name": "Bucket and lye"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: big, twenties, slack-shouldered, soft face, river water still in his hair. CORE: a Crowbill porter two years; first time on the run; was told it was cleaning work. Believes the man upstairs looks after his own, because the man paid his mother's rent once. Owes the Pearl 3 GP. Knows nothing of the takings beyond rumour. WANTS: a place on a crew; to not be the one who talked. EDGE: hero-worships Crowbill second-hand; Gib is the nearest thing to a boss he has. PRESSURE: cracks if shown Crowbill abandoned someone like him. VOICE: hoarse, slow, repeats what he has been told as if it were his own.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-20T00:54:58"
+}

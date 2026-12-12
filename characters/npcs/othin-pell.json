@@ -1,0 +1,172 @@
+{
+  "id": "myth-char-64a3662e6aed",
+  "name": "Othin Pell",
+  "type": "npc",
+  "status": "active",
+  "description": "Narrowinkstainedhands,conversationalevasiveunderproof.Recruitingclerk/messenger.Wantscellsurviveandhimselffree.KnowsMarapublicrouteandcopiedfull oath.WarnsVaneonlyactualmessagejourney.Nohope lessfight;maytradepapersforprotection.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 12,
+    "CON": 12,
+    "SIZ": 12,
+    "DEX": 13,
+    "INT": 14,
+    "POW": 11,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 13,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 45,
+    "Boating": 24,
+    "Brawn": 50,
+    "Conceal": 24,
+    "Dance": 26,
+    "Deceit": 65,
+    "Drive": 24,
+    "Endurance": 40,
+    "Evade": 40,
+    "First Aid": 27,
+    "Influence": 55,
+    "Insight": 25,
+    "Locale": 28,
+    "Perception": 50,
+    "Ride": 24,
+    "Sing": 24,
+    "Stealth": 55,
+    "Swim": 24,
+    "Unarmed": 25,
+    "Willpower": 50,
+    "Customs": 68,
+    "Native Tongue": 67,
+    "Arms": 40,
+    "Streetwise": 55,
+    "Forgery": 60
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Staff",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 4,
+      "hp": 8
+    },
+    {
+      "name": "Knife",
+      "damage": "1d3",
+      "size": "S",
+      "ap": 4,
+      "hp": 4,
+      "traits": [
+        "Bleed",
+        "Impale"
+      ]
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 40
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he",
+    "age": 36,
+    "score": {
+      "want": "Narrowinkstainedhands,conversationalevasiveunderproof.Recruitingclerk/messenger.Wantscellsurviveandhimselffree.KnowsMarapublicrouteandcopiedfull oath.WarnsVaneonlyactualmessagejourney.Nohope lessfight;maytradepapersforprotection.",
+      "ought": "Limits and surrender conditions in active preparation; no automatic lie detection",
+      "tactics": "Narrowinkstainedhands,conversationalevasiveunderproof.Recruitingclerk/messenger.Wantscellsurviveandhimselffree.KnowsMarapublicrouteandcopiedfull oath.WarnsVaneonlyactualmessagejourney.Nohope lessfight;maytradepapersforprotection.",
+      "catches_lies": "No automatic lie detection"
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Narrowinkstainedhands,conversationalevasiveunderproof.Recruitingclerk/messenger.Wantscellsurviveandhimselffree.KnowsMarapublicrouteandcopiedfull oath.WarnsVaneonlyactualmessagejourney.Nohope lessfight;maytradepapersforprotection.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-b31a0ced1c1e",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-28T22:48:38"
+}

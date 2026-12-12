@@ -1,0 +1,149 @@
+{
+  "id": "myth-char-78f9e1c58a5e",
+  "name": "Odo Venn",
+  "type": "npc",
+  "status": "active",
+  "description": "Thin man in a borrowed lamp-man's coat, soft hands, ink on one cuff; the steward's man come to see the Dredger into the boat",
+  "narrative": null,
+  "characteristics": {
+    "STR": 13,
+    "CON": 16,
+    "SIZ": 13,
+    "DEX": 10,
+    "INT": 14,
+    "POW": 13,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 2,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 3,
+    "magic_points": 13,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 23,
+    "Boating": 29,
+    "Brawn": 26,
+    "Conceal": 23,
+    "Dance": 23,
+    "Deceit": 27,
+    "Drive": 23,
+    "Endurance": 32,
+    "Evade": 20,
+    "First Aid": 24,
+    "Influence": 26,
+    "Insight": 27,
+    "Locale": 28,
+    "Perception": 27,
+    "Ride": 23,
+    "Sing": 26,
+    "Stealth": 24,
+    "Swim": 29,
+    "Unarmed": 23,
+    "Willpower": 26,
+    "Customs": 68,
+    "Native Tongue": 67
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Knife",
+      "damage": "1d4+1",
+      "type": "weapon"
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Townsman (knife)": 40
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "CORE: the Ember Society steward's man, sent to see Rill bought and boated. WANTS: the Dredger delivered and himself unseen. EDGE: not Crowbill's; paid the crow's men by the head, answers to the steward. FEARS: being named to the Watch. VOICE: soft, clerkly, apologetic.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 13,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-21T21:51:53"
+}

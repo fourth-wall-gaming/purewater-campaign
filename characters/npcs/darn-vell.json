@@ -1,0 +1,142 @@
+{
+  "id": "myth-char-205dfcdad06f",
+  "name": "Darn Vell",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult male porter in Crowbill's existing six-worker pool, not an additional asset. Heavy canvas coat, iron-shod boat hook used as work tool. Unarmoured.",
+  "narrative": "Delivers Crowbill's protection terms to independent crews. Wants compliance without an expensive fight; blunt, literal threats. Reports resistance to employer rather than inventing new orders. Knows his own message, not Halla's former debt or Crown arrangements. Can withdraw if confronted; no obligation to attack.",
+  "characteristics": {
+    "STR": 13,
+    "CON": 12,
+    "SIZ": 13,
+    "DEX": 11,
+    "INT": 11,
+    "POW": 11,
+    "CHA": 10
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 11,
+    "luck_points": 2,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 24,
+    "Boating": 50,
+    "Brawn": 50,
+    "Conceal": 22,
+    "Dance": 21,
+    "Deceit": 21,
+    "Drive": 22,
+    "Endurance": 24,
+    "Evade": 22,
+    "First Aid": 22,
+    "Influence": 20,
+    "Insight": 22,
+    "Locale": 22,
+    "Perception": 22,
+    "Ride": 22,
+    "Sing": 21,
+    "Stealth": 22,
+    "Swim": 25,
+    "Unarmed": 24,
+    "Willpower": 40,
+    "Customs": 62,
+    "Native Tongue": 61,
+    "Intimidation": 50
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "he/him",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Crowbill porter, plain short working speech. Delivers protection demand literally. Wants compliant customers; avoids hopeless fight with guards, reports resistance. No knowledge of Halla's private history. Uses threat of stopped passage, no automatic physical attack.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": "myth-loc-1cc05ece2d3c",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-05T20:13:36"
+}

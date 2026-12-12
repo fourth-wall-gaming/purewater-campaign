@@ -75,6 +75,19 @@ He was asked for exactly one thing, by a man he respects, at a private reading,
 and he was not told why. He has told himself a version in which the guild's
 interest in studying the barge justified it. He is not sleeping well.
 
+**The other three of the Four**, each asked once for one thing:
+
+- **[[Tide Lord Aurelie Stane]]** of the Harbor Masters gave a *berth*: the
+  private pier below the Forge Tower where the Baron's ship lies. She is also the
+  villain of *The Drowned Trade*, after the Tourney.
+- **[[Sister Anwen Coll]]** of the Order gave a *survey*: the old map of the three
+  springs the Order sealed under the Forges, which is how Kade found the Warm Pool.
+  She was passed over for the archivist's post, and she is beginning to suspect
+  what her map was used for.
+- **[[Master Tobias Wrenn]]**, a clerk of the Prince's household, gave a *name*,
+  by putting Emeric's on the order that silenced the watch. That was the coup's
+  first step, taken before the week began. He answers to Lady Marr.
+
 **This is the payoff of the whole thread:** the obvious name is the false lead and
 the true one is a line further down a list nobody reads to the bottom.
 
@@ -92,7 +105,9 @@ unprompted, apologise for the state of the accounts, and offer you the bound
 volumes. He has no contraband, no ritual room, and no tattoo. What he has is a
 locked correspondence file with four letters in it, and a memory.
 
-He is also the contact for the courier who arrives on `d-1/night`.
+He is also the contact for the courier who arrives on `d-1/night`. He reports to
+**[[Lady Ysolde Marr]]**, the Steward of the Ember House at Caldreth, who does the
+same work for the court; he does not watch the Baron for anybody.
 
 ## Running it
 
@@ -103,9 +118,10 @@ He is also the contact for the courier who arrives on `d-1/night`.
 - **Working backwards is the correct route and the harder one.** Ask *who signed
   the false reading* and you get Calder in a day. Ask *who is in the cult* and you
   get Quist and a disaster.
-- **Breaking the Society does not stop the Baron.** He is the Movement's
-  experiment, not its servant, and nothing in that upper room is load-bearing for
-  what happens at noon on `d0`. What it buys the party is *Calder* -- and Calder
+- **Breaking the Society does not stop the Baron this week.** He leads the
+  Movement, and nothing in that upper room is load-bearing for what happens at
+  noon on `d0`. What it protects is what comes after: if he wins, it is the root
+  of his court; if he loses, it is where he rebuilds. What it buys the party is *Calder* -- and Calder
   recanting his assessment reopens the temple's alarm, which puts the Order of the
   Lake Lady officially onto the corruption three days before the Tourney.
 - **It is a horizon thread.** Sixty names, four that matter, and the GM never has

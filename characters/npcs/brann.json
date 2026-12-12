@@ -1,0 +1,140 @@
+{
+  "id": "myth-char-8edd58cc4a15",
+  "name": "Brann",
+  "type": "npc",
+  "status": "active",
+  "description": "Prince's household patrol guard; one of Captain Ward's plain-clothes men, often paired with Oswin Tarr.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 7,
+    "CON": 16,
+    "SIZ": 12,
+    "DEX": 9,
+    "INT": 17,
+    "POW": 14,
+    "CHA": 16
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 2,
+    "healing_rate": 3,
+    "initiative_bonus": 13,
+    "luck_points": 3,
+    "magic_points": 14,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 16,
+    "Boating": 23,
+    "Brawn": 19,
+    "Conceal": 23,
+    "Dance": 25,
+    "Deceit": 33,
+    "Drive": 23,
+    "Endurance": 32,
+    "Evade": 18,
+    "First Aid": 26,
+    "Influence": 32,
+    "Insight": 31,
+    "Locale": 34,
+    "Perception": 50,
+    "Ride": 23,
+    "Sing": 30,
+    "Stealth": 22,
+    "Swim": 23,
+    "Unarmed": 16,
+    "Willpower": 28,
+    "Customs": 74,
+    "Native Tongue": 73
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: forties, grey-bearded, a bad knee. CORE: an old hand who reports exactly what he saw and nothing he didn't. NATURE: quiet, dry. WANTS: to hand things to someone younger. PRESSURE: gets slower and more exact. KEY: Four. Both boats. That way.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 14,
+  "experience_rolls": 0,
+  "location": "myth-loc-1cc05ece2d3c",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-18T15:15:10"
+}

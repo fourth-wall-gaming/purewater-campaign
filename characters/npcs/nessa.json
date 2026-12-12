@@ -1,0 +1,143 @@
+{
+  "id": "myth-char-74a5e19d92ae",
+  "name": "Nessa",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman selling and repairing arms at a temporary Tourney stall outside the Lists; rolled sleeves, iron filings caught in leather apron. Ordinary merchant, no hidden plot affiliation.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 10,
+    "CON": 11,
+    "SIZ": 11,
+    "DEX": 12,
+    "INT": 13,
+    "POW": 10,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 10,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 22,
+    "Boating": 21,
+    "Brawn": 21,
+    "Conceal": 22,
+    "Dance": 24,
+    "Deceit": 25,
+    "Drive": 22,
+    "Endurance": 22,
+    "Evade": 24,
+    "First Aid": 25,
+    "Influence": 24,
+    "Insight": 23,
+    "Locale": 26,
+    "Perception": 45,
+    "Ride": 22,
+    "Sing": 22,
+    "Stealth": 25,
+    "Swim": 21,
+    "Unarmed": 22,
+    "Willpower": 45,
+    "Customs": 66,
+    "Native Tongue": 65,
+    "Commerce": 65,
+    "Craft (Metalwork)": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she/her",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Nessa, adulthuman armsmerchant. Speech short plain practical, pricing clearly without ornate paperwork or enumerated preambles. Wants sell sound goods fairly and avoid timewasters, judges equipment not customers thoughts. Shows new axes on rack and two used handaxes on counter. Quotes new handaxe2gold5silver each, battleaxe10gold, used2gold each or pair3gold. Can negotiate when customer actually bargains; does not spontaneously offer credit or assume their wealth. Does not know Halla name/debt. No unearned doom, hidden plot or scam.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 10,
+  "experience_rolls": 0,
+  "location": "myth-loc-ac24047e76f7",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-12T18:14:57"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "myth-char-tobias-wrenn",
+  "name": "Master Tobias Wrenn",
+  "type": "npc",
+  "status": "active",
+  "description": "A clerk of the Prince's household, one of the Ember Society's Four, who put Emeric's name on the order that silenced the watch; he answers to Lady Marr.",
+  "narrative": "",
+  "characteristics": {
+    "STR": 9,
+    "CON": 10,
+    "SIZ": 11,
+    "DEX": 12,
+    "INT": 15,
+    "POW": 11,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "-1d2",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 0,
+    "magic_points": 11,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 21,
+    "Boating": 19,
+    "Brawn": 20,
+    "Conceal": 23,
+    "Customs": 50,
+    "Dance": 25,
+    "Deceit": 48,
+    "Drive": 23,
+    "Endurance": 20,
+    "Evade": 24,
+    "First Aid": 27,
+    "Influence": 41,
+    "Insight": 46,
+    "Locale": 30,
+    "Native Tongue": 28,
+    "Perception": 26,
+    "Ride": 23,
+    "Sing": 24,
+    "Stealth": 27,
+    "Swim": 19,
+    "Unarmed": 21,
+    "Willpower": 22,
+    "Bureaucracy": 75,
+    "Literacy": 65,
+    "Courtesy": 58
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dagger",
+      "damage": "1d4+1",
+      "size": "S",
+      "reach": "S",
+      "ap": 6,
+      "hp": 8,
+      "ap_hp": "6/8",
+      "effects": "Bleed, Impale"
+    }
+  ],
+  "passions": {
+    "Ambition (Indispensable to the Prince)": 70,
+    "Loyalty (Lady Marr)": 55,
+    "Fear (Being found out)": 45
+  },
+  "combat_styles": {
+    "Clerk (dagger)": 20
+  },
+  "spells": null,
+  "powers": [],
+  "extras": {
+    "gender": "male",
+    "pronouns": "he/him",
+    "character_type": "Minor Character",
+    "role": "One of the Four",
+    "origin": "new for the restart (design 2026-11-26)"
+  },
+  "actor_notes": "Master Tobias Wrenn\nLOOKS: Neat, thirtyish, ink-stained second finger, always carrying something for the Prince to sign.\nCORE: The man who knows where everything is cannot be dismissed.\nNATURE: Helpful, discreet, a little too quick to say it is already in hand.\nWANTS: To be indispensable to Emeric.\nPRESSURE: Produces the paper that proves he did nothing wrong. Show him Marr will let him hang, and he looks for a new patron.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 11,
+  "experience_rolls": 0,
+  "location": "myth-loc-83a7b16936b5",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-28T12:00:00"
+}

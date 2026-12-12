@@ -30,7 +30,7 @@ it.
 - **Six days ago**: a dockhand named Emmit Rill was slow moving a barrow and had
   his jaw broken with a mailed hand in front of forty people. He is still not
   working. The complaint is number 31 in the referral book.
-- **Nobody is dead yet.** Everybody expects somebody to be. That expectation is
+- **Nobody has been killed yet.** Everybody expects somebody to be. That expectation is
   the mood of the whole city.
 
 ## The standing order
@@ -49,15 +49,20 @@ second time this month those same three have got his name onto something.
 
 They are not cultists and they did not do it for the same reason. See *[[The Governor's council]]*.
 
-The watch is not corrupt. The watch has been *ordered*, in writing, and every
-sergeant in the city knows exactly how that will read afterwards.
+The watch is corrupt, and most of it is in [[Crowbill]]'s pay. This week that makes
+no difference, because it has also been *ordered*, in writing, to do nothing, and
+every sergeant in the city knows exactly how that will read afterwards.
 
 ## What it does to the board
 
 - **The Dredgers** work the water-stairs the Knights keep commandeering. [[Marda Blackwater]] has three hundred dock labourers, a grievance, and no legal route.
   She is the powder in this.
-- **[[Crowbill]]**'s code is *no killing locals, no harming children, no touching
-  the Lady's sites*. The Knights are breaking the spirit of all three and he
+- **The boatmen** are hiring guards. Marda goes nowhere without four big men off
+  the Forges wharves, and the boat-masters keep two or three hard men on every
+  landing the Knights use. They have started standing their ground on the bottom
+  step. They are badly outmatched, and the first fight will kill some of them.
+- **[[Crowbill]]**'s code is *no killing canal folk, no harming their children,
+  no touching the Lady's water where the low water would feel it*. The Knights are breaking the spirit of all three and he
   cannot be seen to enforce a code against armoured men without starting a war he
   loses. It is costing him standing daily.
 - **The Pearl** is taking the worst of the nights and is the least able to

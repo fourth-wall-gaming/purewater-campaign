@@ -9,6 +9,8 @@ agenda: null
 place: "myth-loc-7c1e9a4d0b62"
 cast: ["myth-char-4b90c7e1d235", "myth-char-cee57a7f5de2", "myth-char-dbb5fdad535d"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+2/dusk"
 ---
 
 Fifty-two, warm, well fed, genuinely good company, and hosting. Drink,

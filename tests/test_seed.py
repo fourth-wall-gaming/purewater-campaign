@@ -63,11 +63,13 @@ def test_only_one_campaign_id_is_ever_offered():
     """Three documents once claimed three different live campaign ids, and the
     one CLAUDE.md called 'the live game' was a whole run out of date."""
     shipped = ["campaign.yaml", "README.md", "skills/purewater/SKILL.md",
-               "commands/start.md", "scripts/session-start.sh"]
+               "skills/purewater-start/SKILL.md", "scripts/session-start.sh"]
     for rel in shipped:
         f = ROOT / rel
-        if not f.exists():
-            continue
+        # No skip-if-missing. A renamed file used to drop out of this check
+        # silently, which is how a document naming a dead campaign id would
+        # survive the very test written to catch it.
+        assert f.exists(), f"{rel} is in the shipped list but not on disk"
         found = set(re.findall(r"myth-campaign-[a-z0-9-]+", f.read_text()))
         assert found <= {SEED_ID}, f"{rel} names other campaign ids: {found - {SEED_ID}}"
 
@@ -85,7 +87,7 @@ def test_the_plugin_declares_the_engine_as_a_dependency():
 def test_the_start_command_guards_against_resetting_a_live_game():
     """The worst thing this plugin could ship: a returning player types
     /purewater:start and loses their campaign."""
-    cmd = (ROOT / "commands" / "start.md").read_text()
+    cmd = (ROOT / "skills" / "purewater-start" / "SKILL.md").read_text()
     assert "session number above 0" in cmd
     assert "/mythras-gm:play" in cmd, "an in-progress game must be handed to play"
     assert "do not re-seed" in cmd.lower() or "do not import" in cmd.lower()
@@ -94,7 +96,7 @@ def test_the_start_command_guards_against_resetting_a_live_game():
 def test_the_new_player_path_briefs_before_it_asks():
     """Knowing that Passions matter changes what a player writes down, so the
     Mythras briefing has to come before character creation."""
-    cmd = (ROOT / "commands" / "start.md").read_text()
+    cmd = (ROOT / "skills" / "purewater-start" / "SKILL.md").read_text()
     assert "NEW-TO-MYTHRAS.md" in cmd
     i_brief = cmd.index("NEW-TO-MYTHRAS.md")
     i_choose = cmd.index("choosing-a-character.md")
@@ -126,7 +128,8 @@ def test_the_readme_counts_match_the_disk():
                            ("Factions", "factions/*.md"),
                            ("Agendas", "agendas/*.md"),
                            ("Beats", "beats/*.md"),
-                           ("Facts", "facts/*.md")):
+                           ("Facts", "facts/*.md"),
+                           ("Adventure templates", "adventures/*.md")):
         actual = len(glob.glob(str(ROOT / pattern)))
         m = re.search(rf"\|\s*{label}\s*\|\s*(\d+)", readme)
         assert m, f"README has no {label} row"
@@ -203,3 +206,56 @@ def test_docs_do_not_point_at_directories_the_release_lacks():
             assert "playthroughs" in para, (
                 f"{name} mentions a playthrough directory without saying it "
                 f"lives on the playthroughs branch:\n{para.strip()[:300]}")
+
+
+# --- the campaign's starting rank ----------------------------------------
+
+PCS = sorted(glob.glob(str(ROOT / "characters" / "pcs" / "*.json")))
+CAMPAIGN_RANK = 2
+
+
+def test_there_are_pre_generated_characters():
+    """Every test below iterates them."""
+    assert len(PCS) >= 4, f"found {len(PCS)} pre-gens"
+
+
+@pytest.mark.parametrize("path", PCS, ids=lambda p: Path(p).stem)
+def test_every_pre_gen_is_the_campaign_rank(path):
+    """Purewater starts at CFI Rank 2, and it was recorded four different ways.
+
+    Conall and Gardwen carried `magic_rank: 2` plus prose ("Rank 2 Mage",
+    "CFI cleric, Rank 2"). Randall carried only a hedge in prose -- "roughly
+    Rogue Rank 2 (Thief); confirm against the Rogue class-skill list if exact
+    rank matters". Magda, a Fighter, carried nothing at all, because a Fighter
+    has no magic rank and that was the only field anyone had been filling in.
+
+    So the campaign's starting rank was unstated and unqueryable: a GM rolling
+    a new character at the table had nothing to match, and the obvious default
+    is Rank 1. `extras.rank` is the class rank for every PC, caster or not.
+    `magic_rank` stays what it is -- spell access for the two casters.
+    """
+    ex = json.load(open(path)).get("extras") or {}
+    assert ex.get("rank") == CAMPAIGN_RANK, (
+        f"{Path(path).stem} has extras.rank={ex.get('rank')!r}; every PC in "
+        f"this campaign is Rank {CAMPAIGN_RANK}")
+
+
+@pytest.mark.parametrize("path", PCS, ids=lambda p: Path(p).stem)
+def test_a_caster_s_magic_rank_agrees_with_its_class_rank(path):
+    """Two fields that must not drift. A Rank 2 cleric with magic_rank 1 would
+    have access to a spell list its own sheet says it cannot reach."""
+    ex = json.load(open(path)).get("extras") or {}
+    if ex.get("magic_rank") is None:
+        pytest.skip(f"{Path(path).stem} is not a caster")
+    assert ex["magic_rank"] == ex.get("rank"), (
+        f"{Path(path).stem}: magic_rank={ex['magic_rank']} but rank={ex.get('rank')}")
+
+
+def test_the_campaign_states_its_rank_where_a_gm_will_look():
+    """A convention nobody can find is not a convention. It belongs in the
+    campaign skill's conventions list AND in the ritual that builds a
+    character, because that is the moment it is needed."""
+    conv = (ROOT / "skills" / "purewater" / "SKILL.md").read_text().lower()
+    start = (ROOT / "skills" / "purewater-start" / "SKILL.md").read_text().lower()
+    for name, text in (("the campaign skill", conv), ("purewater-start", start)):
+        assert "rank 2" in text, f"{name} never states the campaign's starting rank"

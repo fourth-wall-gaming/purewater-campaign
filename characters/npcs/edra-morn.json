@@ -1,0 +1,181 @@
+{
+  "id": "myth-char-6fe6fc2a04e3",
+  "name": "Edra Morn",
+  "type": "npc",
+  "status": "active",
+  "description": "Professional Crown foot courier. Carries a sealed route token and specific appointment/report orders, never a blank royal seal. Avoids a known ambush, seeks help when warned and surrenders documents only under actual threat.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 11,
+    "CON": 13,
+    "SIZ": 11,
+    "DEX": 14,
+    "INT": 13,
+    "POW": 13,
+    "CHA": 11
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 3,
+    "initiative_bonus": 12,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Athletics": 65,
+    "Boating": 24,
+    "Brawn": 22,
+    "Conceal": 27,
+    "Dance": 25,
+    "Deceit": 24,
+    "Drive": 27,
+    "Endurance": 60,
+    "Evade": 50,
+    "First Aid": 27,
+    "Influence": 22,
+    "Insight": 26,
+    "Locale": 26,
+    "Perception": 55,
+    "Ride": 27,
+    "Sing": 24,
+    "Stealth": 27,
+    "Swim": 24,
+    "Unarmed": 25,
+    "Willpower": 55,
+    "Customs": 66,
+    "Native Tongue": 64,
+    "Arms": 50,
+    "Bureaucracy": 55
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 2,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 2,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 2,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 2,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Broadsword",
+      "damage": "1d8",
+      "size": "M",
+      "ap": 6,
+      "hp": 12,
+      "traits": [
+        "Bleed"
+      ]
+    },
+    {
+      "name": "Round shield",
+      "damage": "1d4",
+      "size": "L",
+      "ap": 4,
+      "hp": 12,
+      "traits": [
+        "Ranged Parry",
+        "Passive Block 4 locations"
+      ]
+    },
+    {
+      "name": "Crown route wallet",
+      "quantity": 1
+    },
+    {
+      "name": "Travel food",
+      "quantity": 3
+    }
+  ],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 50
+  },
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she",
+    "score": {
+      "want": "Professional Crown foot courier. Carries a sealed route token and specific appointment/report orders, never a blank royal seal. Avoids a known ambush, seeks help when warned and surrenders documents only under actual threat.",
+      "ought": "Choose from actual information; no automatic allegiance.",
+      "tactics": "Professional Crown foot courier. Carries a sealed route token and specific appointment/report orders, never a blank royal seal. Avoids a known ambush, seeks help when warned and surrenders documents only under actual threat.",
+      "catches_lies": "No automatic detection."
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Professional Crown foot courier. Carries a sealed route token and specific appointment/report orders, never a blank royal seal. Avoids a known ambush, seeks help when warned and surrenders documents only under actual threat.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-d7201945f52a",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-29T08:06:45"
+}

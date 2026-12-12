@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-6ba48eb28b46",
+  "name": "Watch-Captain Ottilie Sarn",
+  "type": "npc",
+  "status": "active",
+  "description": "Adult human woman, fifties, tall, iron-grey hair cropped short, blue-grey Watch coat with a captain's silver at the collar; commands the City Watch from the Isle Post on High Isle.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 8,
+    "CON": 8,
+    "SIZ": 13,
+    "DEX": 10,
+    "INT": 15,
+    "POW": 4,
+    "CHA": 12
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+0",
+    "experience_modifier": 0,
+    "healing_rate": 2,
+    "initiative_bonus": 12,
+    "luck_points": 1,
+    "magic_points": 4,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 18,
+    "Boating": 16,
+    "Brawn": 21,
+    "Conceal": 14,
+    "Dance": 22,
+    "Deceit": 27,
+    "Drive": 14,
+    "Endurance": 16,
+    "Evade": 20,
+    "First Aid": 25,
+    "Influence": 60,
+    "Insight": 65,
+    "Locale": 30,
+    "Perception": 55,
+    "Ride": 14,
+    "Sing": 16,
+    "Stealth": 25,
+    "Swim": 16,
+    "Unarmed": 18,
+    "Willpower": 65,
+    "Customs": 70,
+    "Native Tongue": 67
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "pronouns": "she/her",
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: tall, fifties, cropped iron hair, captain's silver at the collar, ink on her second finger. CORE: thirty years in the Watch; obeyed the Prince's record-and-refer order and has hated herself for it daily; knows the Watch is half-bought at the edges and has never had proof she could use. WANTS: one clean case she can hang on the Watch's own book, and the Watch's name back. EDGE: owes Ward; distrusts household meddling but trusts Ward. PRESSURE: takes custody of evidence herself; will relieve a sergeant on the spot if the book gives her cause; afraid of Crowbill's reach into her posts, says so only in private. VOICE: blunt, tired, short sentences, swears like a boatman when angry, calls everyone by surname.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 4,
+  "experience_rolls": 0,
+  "location": null,
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-19T09:57:18"
+}

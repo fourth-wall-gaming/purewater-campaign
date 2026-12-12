@@ -1,0 +1,154 @@
+{
+  "id": "myth-char-87c2db0593fc",
+  "name": "Dame Avel Veyr",
+  "type": "npc",
+  "status": "active",
+  "description": "she. Blunt soldier, convivial off duty. Wants an imperial foothold and permanent command; owes followers survival and promised wages. Knows own plan, not Hrill or cistern. Attempts capture, accepts lawful custody if defeated.",
+  "narrative": null,
+  "characteristics": {
+    "STR": 14,
+    "CON": 13,
+    "SIZ": 14,
+    "DEX": 13,
+    "INT": 14,
+    "POW": 12,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 3,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 14,
+    "luck_points": 0,
+    "magic_points": 0,
+    "movement": "20 feet"
+  },
+  "skills": {
+    "Combat Skill": 70,
+    "Athletics": 45,
+    "Brawn": 55,
+    "Perception": 55,
+    "Willpower": 60,
+    "Influence": 55,
+    "Evade": 40,
+    "Endurance": 60,
+    "Boating": 30,
+    "Swim": 45,
+    "Engineering": 40,
+    "Stealth": 40,
+    "Strategy": 65,
+    "First Aid": 40
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 5,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 5,
+      "hp": 8,
+      "current_hp": 8
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 5,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 5,
+      "hp": 6,
+      "current_hp": 6
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {
+    "Arms": 70
+  },
+  "spells": {},
+  "powers": [],
+  "extras": {
+    "race": "Human",
+    "pronouns": "she",
+    "score": {
+      "want": "Secure an advocate and the promised wages for surviving Greywatch followers; defend her choice as honourable imperial service.",
+      "ought": "Keep her surrender, protect followers and answer lawful judgement; she remains responsible for choosing Greywatch.",
+      "driver": "Wants an imperial foothold and permanent command; owes followers survival and promised wages",
+      "tactics_ladder": "Demand or guard first; use force if own feasible objective requires it; retreat or surrender at serious injury or credible defeat. Never infinite resources.",
+      "catches_lies": "No automatic detection; weigh letters, relics and conduct.",
+      "knowledge_limits": "Blunt soldier, convivial off duty. Wants an imperial foothold and permanent command; owes followers survival and promised wages. Knows own plan, not Hrill or cistern. Attempts capture, accepts lawful custody if defeated.",
+      "tactics": "Writes to Caldus Vane before she acts. If shown his disavowal, choose in play whether her followers or her oath come first."
+    },
+    "background": {
+      "home": "Small family holding outside Ashwick",
+      "known_family": "Living mother and younger brother; names not yet established",
+      "limits": "No family involvement or allegiance inferred; no word from them established",
+      "source": "Elenfirsthandaccountrevealed38dusk",
+      "upbringing": "RaisedVeyrholding,trainedbyfatherinweapons/knightlyduties;familyimperialservicestoriesandrelics",
+      "adult_career": "Yearswithvariouspaidsoldiercompanies;nospecificwarorcontinuousCrowncommissionestablished",
+      "lastwinter": "Visitedhomeandspokeofrestoringoldorderandpermanentcommand"
+    },
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "Blunt veteran, convivial off duty, proud and responsible for Greywatch. She chose and financed the attack after Vane exploited her inherited imperial propaganda and promised permanent command. In lawful Hythe custody awaiting final judgement; no implausible escape. Wants followers paid and defended. May reconsider only through actual proof of Vane\u2019s abandonment; no automatic redemption or magical excuse.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 0,
+  "experience_rolls": 0,
+  "location": "myth-loc-e57029a62b7b",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-10-27T22:13:31"
+}

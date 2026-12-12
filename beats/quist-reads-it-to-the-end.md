@@ -9,6 +9,8 @@ agenda: null
 place: null
 cast: ["myth-char-1f6ab2d5c803"]
 created_at: "2026-09-13T00:00:00"
+template: "myth-template-and-then-the-dragons-came"
+offset: "+2/day"
 ---
 
 **The wall, in the person of a decent man.**

@@ -1,0 +1,141 @@
+{
+  "id": "myth-char-3d140c4c0af5",
+  "name": "Ama Pellam",
+  "type": "npc",
+  "status": "active",
+  "description": "Widow; owns Pellam's Stair, a small private landing below the Old Chainworks",
+  "narrative": null,
+  "characteristics": {
+    "STR": 13,
+    "CON": 8,
+    "SIZ": 13,
+    "DEX": 5,
+    "INT": 16,
+    "POW": 9,
+    "CHA": 13
+  },
+  "attributes": {
+    "action_points": 2,
+    "damage_modifier": "+1d2",
+    "experience_modifier": 2,
+    "healing_rate": 2,
+    "initiative_bonus": 10,
+    "luck_points": 2,
+    "magic_points": 9,
+    "movement": "6m"
+  },
+  "skills": {
+    "Athletics": 18,
+    "Boating": 21,
+    "Brawn": 26,
+    "Conceal": 14,
+    "Dance": 18,
+    "Deceit": 29,
+    "Drive": 14,
+    "Endurance": 16,
+    "Evade": 10,
+    "First Aid": 21,
+    "Influence": 26,
+    "Insight": 25,
+    "Locale": 32,
+    "Perception": 25,
+    "Ride": 14,
+    "Sing": 22,
+    "Stealth": 21,
+    "Swim": 21,
+    "Unarmed": 18,
+    "Willpower": 45,
+    "Customs": 72,
+    "Native Tongue": 69,
+    "Commerce": 50
+  },
+  "hit_locations": [
+    {
+      "name": "Right Leg",
+      "range": [
+        1,
+        3
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Left Leg",
+      "range": [
+        4,
+        6
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    },
+    {
+      "name": "Abdomen",
+      "range": [
+        7,
+        9
+      ],
+      "ap": 0,
+      "hp": 6,
+      "current_hp": 6
+    },
+    {
+      "name": "Chest",
+      "range": [
+        10,
+        12
+      ],
+      "ap": 0,
+      "hp": 7,
+      "current_hp": 7
+    },
+    {
+      "name": "Right Arm",
+      "range": [
+        13,
+        15
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Left Arm",
+      "range": [
+        16,
+        18
+      ],
+      "ap": 0,
+      "hp": 4,
+      "current_hp": 4
+    },
+    {
+      "name": "Head",
+      "range": [
+        19,
+        20
+      ],
+      "ap": 0,
+      "hp": 5,
+      "current_hp": 5
+    }
+  ],
+  "equipment": [],
+  "passions": {},
+  "combat_styles": {},
+  "spells": null,
+  "powers": null,
+  "extras": {
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+  },
+  "actor_notes": "LOOKS: sixties, broad, river-tanned forearms, a dead husband's oilskin cut down to fit. CORE: believes a landing that does not earn is a landing the city takes off you, and she has watched it happen to three neighbours. NATURE: brisk, nosy, likes being the one who knows the tide. WOUND: the bottom treads of her stair are rotten and she cannot pay the mason. WANTS: coin for the mason without signing away the stair. PRESSURE: gets louder and more legalistic, quotes the deed. KEY: Moor where you like. The stair is still mine.",
+  "fatigue": "Fresh",
+  "luck_current": 0,
+  "magic_current": 9,
+  "experience_rolls": 0,
+  "location": "myth-loc-632f42d674b6",
+  "factions": [],
+  "from_template": null,
+  "created_at": "2026-11-17T03:53:28"
+}
