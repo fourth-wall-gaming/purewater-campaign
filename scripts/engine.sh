@@ -56,7 +56,7 @@ _engine_find() {
   # 3. The installed-plugins record, when it names us. This is the only probe
   #    that asks Claude Code where it put the plugin rather than guessing, so
   #    it outranks any search. It does not cover every install mechanism --
-  #    the synced tree is absent from it entirely -- hence step 4.
+  #    the synced tree is absent from it entirely -- hence step 5.
   if [ -f "${plugins}/installed_plugins.json" ] && command -v python3 >/dev/null 2>&1; then
     local recorded
     recorded=$(python3 -c '
@@ -76,7 +76,24 @@ if best: print(best[1])
     if [ -n "$recorded" ]; then printf '%s' "$recorded"; return 0; fi
   fi
 
-  # 4. Search the trees Claude Code actually uses, most-trusted first:
+  # 4. Installed beside us under an opaque folder name. The Claude desktop app
+  #    unpacks every plugin into one directory as plugin_<id>/, outside every
+  #    tree step 5 searches, and writes no installed_plugins.json for it. The
+  #    engine is then a sibling that cannot be found by name, so identify it
+  #    by its manifest instead.
+  if [ -n "${CLAUDE_PLUGIN_ROOT:-}" ]; then
+    local sib
+    for sib in "${CLAUDE_PLUGIN_ROOT}"/../*/; do
+      sib="${sib%/}"
+      if [ -f "${sib}/${gm_rel}" ] && \
+         grep -Eq '"name"[[:space:]]*:[[:space:]]*"mythras-gm"' \
+           "${sib}/.claude-plugin/plugin.json" 2>/dev/null; then
+        ( cd "$sib" && pwd ); return 0
+      fi
+    done
+  fi
+
+  # 5. Search the trees Claude Code actually uses, most-trusted first:
   #
   #      cache/<marketplace>/<plugin>/<version>/skills/mythras-gm/...
   #      synced/<bucket>/<plugin>/skills/mythras-gm/...
@@ -114,7 +131,7 @@ if best: print(best[1])
     done
   done
 
-  # 5. Local development: --plugin-dir siblings, or a checkout next door.
+  # 6. Local development: --plugin-dir siblings, or a checkout next door.
   local cand
   local -a cands=()
   [ -n "${CLAUDE_PLUGIN_ROOT:-}" ] && cands+=("${CLAUDE_PLUGIN_ROOT}/../mythras-gm")
