@@ -17,6 +17,7 @@ campaign files through a directive on a line of its own:
     <!-- map: districts/pearl -->   the sheet, downsized, with its key
     <!-- timeline -->, <!-- agendas -->, <!-- roster -->, <!-- areas -->
     <!-- lore: lore/...md -->       a lore entry, boxed
+    <!-- include: lore/...md -->    a lore entry inlined as chapter text, its headings one level down
     <!-- roll20 -->                 a link to every sheet in one Roll20 import file (web only)
     <!-- box --> ... <!-- endbox -->
     <!-- covers: beat-a, beat-b --> renders nothing: records which beats the prose
@@ -230,6 +231,28 @@ def d_lore(data, arg):
     return box(f"**{fm.get('title', '')}**\n\n{house(body)}")
 
 
+# lore titles as the book names them, for cross-references inside included entries
+INCLUDE_TITLES = [
+    ("GM Guide: The Bones, a scenario", "The Bones"),
+    ("The Bones, the places: the Remade Grove", "The Places of the Bones"),
+    ("The Bones, the places: the Wildwood", "The Places of the Bones"),
+    ("The Bones, the places: Drakesfall", "The Places of the Bones"),
+    ("The Bones, the places: Emberhold", "The Places of the Bones"),
+    ("GM Secrets: ", "the Games Master's secret lore, "),
+]
+
+
+def d_include(data, arg):
+    _, body = frontmatter(ROOT / arg)
+    body = re.sub(r"^#\s.*\n", "", body)
+    body = re.sub(r"^<!--.*?-->\s*\n", "", body, flags=re.M)
+    body = re.sub(r"\[\[([^\]]+)\]\]", r"\1", body)
+    body = re.sub(r"^(#{2,5})(\s)", r"#\1\2", body, flags=re.M)
+    for a, b in INCLUDE_TITLES:
+        body = body.replace(a, b)
+    return house(body).strip() + "\n"
+
+
 MAP_IMAGE_SKIP = re.compile(r"^(edit-me|crop|unlabel|lines|preview|request|thornemere|ElevenLabs|edit-)", re.I)
 
 
@@ -311,7 +334,7 @@ def expand(data, text, images):
             return ""
         fn = {"statblock": d_statblock, "statblocks": d_statblocks, "sheet": d_sheet, "covers": d_covers,
               "timeline": d_timeline, "agendas": d_agendas, "roster": d_roster,
-              "areas": d_areas, "lore": d_lore, "roll20": d_roll20}.get(name)
+              "areas": d_areas, "lore": d_lore, "include": d_include, "roll20": d_roll20}.get(name)
         if not fn:
             raise SystemExit(f"unknown directive: {name}")
         return fn(data, arg)

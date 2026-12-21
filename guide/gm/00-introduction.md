@@ -20,13 +20,15 @@ Underneath, it is a story about family. Two brothers have never met. A sister ha
 
 ## How This Book Is Arranged
 
-The book has three parts and two appendices.
+The book has four parts and two appendices.
 
 **Background** tells you the secret first: what the Baron is really doing, then the city, the occupation, the three sons and the law, then the two truths under the whole campaign, which are what the Dragon Kings really were and why the di Teufels hate elves. Read it before anything else. Once you know what is in the litter, the rest of the book makes sense as you go.
 
 **People and Places in Purewater** covers each island and the buildings that matter, with maps, and then everybody in the city, grouped the way the city groups them, with how to play them and what each of them is doing this week. It includes three more strangers whose own stories run alongside the characters'.
 
 **Events and Story Structure** is the week, day by day: what happens if nobody interferes, how to run each scene when the characters are in the room, where the story bends when they push on it, and the three ways it can end. The Tourney is the hinge of a longer campaign. Two different worlds follow it, depending on whether the Baron gets what he came for, and *Afterwards* describes both, with the adventures that come next.
+
+**Beyond Purewater** is the rest of the realm: the roads out of the city, Ashwick and the March, the Lake and its far shores, Hythe and the Downs, each place described and mapped, and the adventures that happen out there. *The Bones* is the largest of them, and it is given whole, with the account of how it went the first time it was played.
 
 **The Week at a Glance** is the one-page timetable and the clocks, for use at the table. **Statistics** has a full *Mythras* stat block for every person in the book.
 

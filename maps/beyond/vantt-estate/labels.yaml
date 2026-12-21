@@ -1,0 +1,26 @@
+# The Vantt Estate, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/vantt-estate ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "The Vantt Estate", subtitle: "Games Master only", x: 0.02, y: 0.03, size: 0.0115}
+key: {x: 0.02, top: 0.2, size: 0.0047}
+
+sites:
+  - {text: "The causeway gate", x: 0.55, y: 0.12, num: ne, note: "Two stone posts and no gate"}
+  - {text: "The house", x: 0.55, y: 0.28, num: ne, note: "Two storeys round a court; the steward and housekeeper live in"}
+  - {text: "The stables", x: 0.35, y: 0.28, num: ne, note: "Stalls for forty, the Knights' horses, the farriers"}
+  - {text: "The orchards", x: 0.55, y: 0.45, num: ne, note: "The best cover on the estate"}
+  - {text: "The water-meadow", x: 0.6, y: 0.68, num: ne, note: "The Dragon Knights' camp"}
+  - {text: "The horse lines", x: 0.45, y: 0.57, num: ne, note: "The farrier's boy goes in and out unsearched"}
+  - {text: "The river frontage", x: 0.65, y: 0.9, num: ne, note: "The Company's black boats tie up here"}
+  - {text: "The tidal mill", x: 0.15, y: 0.85, num: ne, note: "The race, the sluice and the winch"}
+
+areas:
+  - {text: "The Eastern Causeway", x: 0.8, y: 0.05, size: 0.0075}
+  - {text: "The channel", x: 0.85, y: 0.95, size: 0.0075}
+
+do_not_label: []

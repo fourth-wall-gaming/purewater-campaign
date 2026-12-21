@@ -1,0 +1,30 @@
+# Hythe, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/hythe ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "Hythe", subtitle: "Games Master only", x: 0.02, y: 0.03, size: 0.0115}
+key: {x: 0.02, top: 0.2, size: 0.0047}
+
+sites:
+  - {text: "The town gate", x: 0.55, y: 0.05, num: ne, note: "Wool goes through unlooked-at"}
+  - {text: "The East Arm cargo quay", x: 0.5, y: 0.8, num: ne, note: "The Kittiwake, the Tern and the Grey Heron load here"}
+  - {text: "Fleece Lane", x: 0.45, y: 0.62, num: ne, note: "Up from the head of the quay"}
+  - {text: "Marsh's counting-house", x: 0.42, y: 0.52, num: ne, note: "The black door, the yard, the beam and the strongroom"}
+  - {text: "Fuller's Lane", x: 0.58, y: 0.55, num: ne, note: "Bales, lanolin and arguments about weight"}
+  - {text: "Tanner's Row", x: 0.7, y: 0.4, num: ne, note: "The glover with a back room"}
+  - {text: "The Salt Lantern", x: 0.8, y: 0.82, num: ne, note: "Dace Mallow's; the crow on the back doorframe"}
+  - {text: "The sail-loft", x: 0.77, y: 0.72, num: ne, note: "Its stair looks down on the Lantern's door"}
+  - {text: "The Pipe and Tabor", x: 0.4, y: 0.3, num: ne, note: "Reels on the tables on market nights"}
+  - {text: "The wool sheds and the cut", x: 0.62, y: 0.76, num: ne, note: "A punt waits behind them at midnight"}
+  - {text: "The Crown watch yard", x: 0.3, y: 0.78, num: ne, note: "Sergeant Brane; pairs on the quays once a bell"}
+  - {text: "The salt-marsh", x: 0.95, y: 0.5, num: ne, note: "Duck at first light"}
+
+areas:
+  - {text: "The east arm", x: 0.25, y: 0.95, size: 0.0075}
+  - {text: "The drove-road", x: 0.6, y: 0.02, size: 0.0075}
+
+do_not_label: []

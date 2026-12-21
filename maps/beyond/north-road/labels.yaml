@@ -1,0 +1,31 @@
+# The North Road, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/north-road ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "The North Road", subtitle: "Games Master only", x: 0.735, y: 0.03, size: 0.0115}
+key: {x: 0.8, top: 0.2, size: 0.0047}
+
+sites:
+  - {text: "The Ford", x: 0.45, y: 0.92, num: ne, note: "An hour from Caravan Square; the queue in Tourney week"}
+  - {text: "The lodgings", x: 0.4, y: 0.965, num: ne, note: "The last night's inn before the Ford"}
+  - {text: "Aldo Fenn's landing", x: 0.62, y: 0.83, num: ne, note: "A fisherman's landing in the reeds; the reeve's men ride past it"}
+  - {text: "The charcoal coppice", x: 0.55, y: 0.7, num: ne, note: "Burners' paths, a kiln and a lean-to; strangers lose the way"}
+  - {text: "Ashwick", x: 0.45, y: 0.4, num: ne, note: "The last place the King's writ means anything"}
+  - {text: "The Veyr holding", x: 0.38, y: 0.48, num: ne, note: "Elen and Tavin Veyr; the counterfoil in the kitchen cash-box"}
+  - {text: "Reedgate", x: 0.55, y: 0.33, num: ne, note: "The tollhouse where the Unbroken Crown meets"}
+  - {text: "The old Crown quarry", x: 0.28, y: 0.47, num: ne, note: "The ramp, the camp and the arsenal door"}
+  - {text: "Rusk's depot", x: 0.33, y: 0.4, num: ne, note: "The walled compound of the old border estates"}
+  - {text: "The oath-men's post", x: 0.45, y: 0.3, num: ne, note: "Four of Vane's men and a horn"}
+  - {text: "The ford track", x: 0.35, y: 0.1, num: ne, note: "West to Hollin Ford and the Remade Grove"}
+
+areas:
+  - {text: "The Sacred Lake", x: 0.85, y: 0.55, size: 0.0075}
+  - {text: "The March", x: 0.25, y: 0.25, size: 0.0075}
+  - {text: "The Scorched Hills", x: 0.45, y: 0.06, size: 0.0075}
+  - {text: "The Ash", x: 0.25, y: 0.9, size: 0.0075}
+
+do_not_label: []

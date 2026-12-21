@@ -1,0 +1,21 @@
+Draw a regional map of THE SOUTHERN HALF OF A LONG NARROW SACRED LAKE, as one sheet, landscape 16:9. Attach the Purewater city map as the reference for style only. Leave plain parchment in the bottom-right corner for the title and key.
+
+THE SHEET, north up, about a hundred and fifty miles of lake, drawn so that the lake fills the middle of the sheet as a long, narrow, winding water running from the bottom centre to the top:
+- At the BOTTOM centre, the lake's outflow to the sea at a short strait, with a tiny cluster of islands, towers and bridges: a city, drawn very small.
+- Just north of the city, a SCATTER of a dozen small irregular ISLANDS. One to the north-east of the city is a ragged ruin of drowned buildings, drawn as broken walls standing out of the water.
+- In the lake's middle reaches, about halfway up, one long low ISLAND, uninhabited.
+- The lake's EASTERN SHORE in the lower third: a long low line of reed-beds and alder carr, and behind it soft rolling downs.
+- About a third of the way up, a long narrow ARM of the lake leaves the east shore and runs off north-east to the right edge of the sheet, narrowing like a river through reed country; at its far end, just inside the right edge, a grey stone TOWN with a harbour; a little below the town, a tiny timber staithe in the reeds.
+- Up the lake from the arm's mouth: a landing on the east shore with a farmhouse; then, half a finger further north, a small ISLET with a shingle beach and shoals off it; then a NARROWS where the lake pinches to a channel with reef patches; off the narrows to the east, a maze of INNER CHANNELS through reed islands leading to a small settlement of houses on banks and floating stages; and on the outer eastern shore nearby, a small stone SIGNAL TOWER on a headland with a quay below it.
+- On the lake's WEST shore, about two-thirds of the way up, where a vast forest comes down to the water at the top-left: RUINS and a straight causeway running out into the lake.
+- The WEST shore in the lower half: hedged farmland and a road running north, with a ford near the city and a market town further up.
+- Across the TOP of the sheet, the dark edge of a great ancient FOREST.
+- A few lake-boats under sail, drawn tiny.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing a stretch of country at the scale of a county map, to sit in the same atlas as the realm map:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. Grey wash for water. No colour at all: no blue, no green, no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down map, flat and archival. No perspective, no 3D, no cast shadows, no glow, no vignette, no painterly fantasy-atlas styling. Small pictorial symbols are allowed for towns, buildings, trees and hills, drawn tiny and in plan where possible, as old survey maps draw them.
+- Water with stippling and contour hatching that follows every shoreline in rings fading out from the coast. Reed-beds as clumps of small vertical strokes. Rivers as fine wavering lines thickening downstream.
+- Woods as massed small tree-crowns; open downland as soft hachured swells; burned or bare hills as short broken hatching; marsh as tufts and broken pools. Roads as fine double lines, tracks and paths as dashed or dotted lines. Fields as faint ruled strips.
+- A thin ruled double border round the sheet, a small compass rose with north at the top, a plain scale bar with no numbers, and one empty decorative title cartouche.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even in the cartouche or on the scale bar. They will be added afterwards.

@@ -1,0 +1,25 @@
+Draw a county map of THE NORTH ROAD, the farmland and woods along the west shore of a long lake, from a river ford near a city to the edge of bare burned hills, as one sheet, landscape 16:9. Attach the Purewater city map as the reference for style only.
+
+THE SHEET, north up, covering about twenty-five miles north to south:
+- The LAKE runs up the RIGHT edge of the sheet, its western shore ragged with reed-beds and small inlets, grey wash and contour hatching.
+- At the BOTTOM edge, a broad river crossing the sheet from the left and flowing into the lake at the bottom right; a gravel FORD where a road crosses it, with a toll hut and a trampled apron of ground on the north bank.
+- A ROAD (double line) runs from the ford north up the middle of the sheet, between hedged fields drawn as faint ruled strips, with field gates. A long low INN with a yard stands beside it a little south of the ford, near the bottom edge.
+- On the lake shore a little north of the ford, a tiny fisherman's landing in the reeds: a hut, two punts, a smoke-rack.
+- Between the shore and the road, north of the landing, a square block of COPPICE woodland (dense small scribble with narrow winding paths through it) with a small kiln and lean-to near its middle.
+- About two-thirds of the way up, where the road crosses a smaller river, a compact walled MARKET TOWN with a square, a small fort at its north gate and a meadow outside its west gate.
+- Two miles south-west of the town, a lone FARMSTEAD (house, barn, orchard, a low wall round it).
+- West of the town, on an estate road, a small WALLED COMPOUND with a gatehouse.
+- North-east of the town, about three miles, on a back road, a small stone TOLLHOUSE with a walled yard and an orchard behind it.
+- West of the farmstead, in a hillside, an old QUARRY with a switchback ramp into it.
+- North of the town the road climbs into hills; a mile out, a tiny roadside hut with a pole beside it.
+- At the TOP of the sheet, BARE BURNED HILLS (short broken hatching, no trees), and the road disappearing into them.
+- Along the top-left, the dark edge of a great forest; a narrow track leaves the road westward into the border woods toward it, near the top.
+- Scattered small woods and copses everywhere else.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing a stretch of country at the scale of a county map, to sit in the same atlas as the realm map:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. Grey wash for water. No colour at all: no blue, no green, no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down map, flat and archival. No perspective, no 3D, no cast shadows, no glow, no vignette, no painterly fantasy-atlas styling. Small pictorial symbols are allowed for towns, buildings, trees and hills, drawn tiny and in plan where possible, as old survey maps draw them.
+- Water with stippling and contour hatching that follows every shoreline in rings fading out from the coast. Reed-beds as clumps of small vertical strokes. Rivers as fine wavering lines thickening downstream.
+- Woods as massed small tree-crowns; open downland as soft hachured swells; burned or bare hills as short broken hatching; marsh as tufts and broken pools. Roads as fine double lines, tracks and paths as dashed or dotted lines. Fields as faint ruled strips.
+- A thin ruled double border round the sheet, a small compass rose with north at the top, a plain scale bar with no numbers, and one empty decorative title cartouche.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even in the cartouche or on the scale bar. They will be added afterwards.

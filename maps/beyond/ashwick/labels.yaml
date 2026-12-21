@@ -1,0 +1,27 @@
+# Ashwick, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/ashwick ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "Ashwick", subtitle: "Games Master only", x: 0.735, y: 0.03, size: 0.0115}
+key: {x: 0.8, top: 0.2, size: 0.0047}
+
+sites:
+  - {text: "The Crown post", x: 0.5, y: 0.16, num: ne, note: "Sergeant Lysa Bell and five soldiers"}
+  - {text: "The market square", x: 0.5, y: 0.45, num: ne, note: "Bread, pies, wool, leather and cart repairs"}
+  - {text: "The Hart and Lantern", x: 0.55, y: 0.32, num: ne, note: "Common room on the street, bunks upstairs"}
+  - {text: "The muster green", x: 0.42, y: 0.18, num: ne, note: "Spear-trainers, a dummy and the Lady's shrine"}
+  - {text: "Rellan Voss's stall", x: 0.44, y: 0.5, num: ne, note: "Arrows, feathers, strung bows"}
+  - {text: "Vara Flint's forge", x: 0.32, y: 0.45, num: ne, note: "Shoes the post's horses and the Companies'"}
+  - {text: "The west meadow", x: 0.12, y: 0.4, num: ne, note: "The town's archery butts"}
+  - {text: "The livery yard", x: 0.18, y: 0.48, num: ne, note: "Horses for hire; Mara Fen's cart"}
+  - {text: "The west-road causeway", x: 0.04, y: 0.55, num: ne, note: "Raised road between ditches; hedge gap and field gate"}
+
+areas:
+  - {text: "The Ash", x: 0.5, y: 0.92, size: 0.0075}
+  - {text: "To Emberhold", x: 0.5, y: 0.03, size: 0.0075}
+
+do_not_label: []

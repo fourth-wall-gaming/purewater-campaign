@@ -1,0 +1,23 @@
+Draw a regional map of THE DOWNS, open sheep country east of a long lake, rising to mountain foothills, as one sheet, landscape 16:9. Attach the Purewater city map as the reference for style only. Leave plain parchment in the bottom-left corner for the title and key.
+
+THE SHEET, north up, about eighty miles across:
+- Down the LEFT edge, the LAKE, its eastern shore a long ragged line of reed-beds and alder carr; near the bottom-left, a tiny reed inlet with a small hut in it.
+- From the middle of the left edge, a long narrow ARM of the lake runs off north-east, narrowing like a river through reed country, to a grey stone TOWN with a harbour near the TOP-middle of the sheet. Partway down the arm, a tiny timber staithe in the reeds with a hut.
+- Between the lake and the town, the DOWNS: long smooth swells of open turf, drawn as soft hachured hills, no walls, no hedges, flocks of sheep as tiny dots, lone thorn trees.
+- Along the tops of the downs, a broad green DROVE-ROAD (dashed double line) running from near the inlet in the bottom-left north and north-east to the town. On hilltops along it, small round stone huts (bothies). About halfway along, a small VILLAGE strung along the road, with a sunken lane looping round its east side.
+- From the town, a cart ROAD runs south across the downs to a crossroads VILLAGE with a trough near the middle-right of the sheet, and on south off the bottom edge toward a wool town.
+- From the crossroads, an upland road runs EAST into rising foothills to a walled HOSPICE round a courtyard.
+- South-west of the hospice, on an old upland road, a long BRIDGE over a stony stream, with a gap in its deck.
+- North of the hospice, along the foot of the mountains, an old ROAD climbs to a narrow ROCK SHELF across a cliff face above a ravine (draw the cliff in dense hatching).
+- Down a RAVINE east of the shelf, a small stone HOUSE with a garden.
+- North of the shelf along a ridge lane, an old QUARRY basin with sheds and carts in it.
+- Down the whole RIGHT edge, the foothills and then the first rows of hatched MOUNTAIN peaks.
+- Just outside the town, on a spur road, a small bridge over a ditch at a hedge bend, and a charcoal kiln in a wood a little east of it.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing a stretch of country at the scale of a county map, to sit in the same atlas as the realm map:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. Grey wash for water. No colour at all: no blue, no green, no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down map, flat and archival. No perspective, no 3D, no cast shadows, no glow, no vignette, no painterly fantasy-atlas styling. Small pictorial symbols are allowed for towns, buildings, trees and hills, drawn tiny and in plan where possible, as old survey maps draw them.
+- Water with stippling and contour hatching that follows every shoreline in rings fading out from the coast. Reed-beds as clumps of small vertical strokes. Rivers as fine wavering lines thickening downstream.
+- Woods as massed small tree-crowns; open downland as soft hachured swells; burned or bare hills as short broken hatching; marsh as tufts and broken pools. Roads as fine double lines, tracks and paths as dashed or dotted lines. Fields as faint ruled strips.
+- A thin ruled double border round the sheet, a small compass rose with north at the top, a plain scale bar with no numbers, and one empty decorative title cartouche.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even in the cartouche or on the scale bar. They will be added afterwards.

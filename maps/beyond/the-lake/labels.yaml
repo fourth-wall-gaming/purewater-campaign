@@ -1,0 +1,33 @@
+# The Lake, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/the-lake ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "The Lake", subtitle: "Games Master only", x: 0.78, y: 0.8, size: 0.0115}
+key: {x: 0.78, top: 0.45, size: 0.0047}
+
+sites:
+  - {text: "The Northern Isles", x: 0.48, y: 0.86, num: ne, note: "Villas, gardens and shunned isles"}
+  - {text: "Lost Isle", x: 0.55, y: 0.82, num: ne, note: "The Grey Rains; the Mermaid's Court beneath"}
+  - {text: "The Lady's Isle", x: 0.5, y: 0.5, num: ne, note: "The Order's; nobody lands"}
+  - {text: "The eastern shore", x: 0.58, y: 0.75, num: ne, note: "Reeds and alder carr; Randall's inlet"}
+  - {text: "The east arm", x: 0.75, y: 0.62, num: ne, note: "To Hythe; Sedge Staithe in the reeds"}
+  - {text: "Bell Reed", x: 0.57, y: 0.58, num: ne, note: "Nera Quill's landing; the sagging stage"}
+  - {text: "White Shingle", x: 0.52, y: 0.4, num: ne, note: "Garr Hew's harpoon beach"}
+  - {text: "The Reedback Shallows", x: 0.56, y: 0.38, num: ne, note: "Where the reedback grazes"}
+  - {text: "Narrow Water", x: 0.5, y: 0.26, num: ne, note: "Ilyen's channel and fish-weir"}
+  - {text: "Listening Reeds", x: 0.6, y: 0.22, num: ne, note: "Selith's records above the flood line"}
+  - {text: "Greywatch", x: 0.66, y: 0.27, num: ne, note: "The Crown's signal tower"}
+
+areas:
+  - {text: "Purewater", x: 0.5, y: 0.96, size: 0.0075}
+  - {text: "Hythe", x: 0.93, y: 0.55, size: 0.0075}
+  - {text: "Drakesfall", x: 0.3, y: 0.3, size: 0.0075}
+  - {text: "The Wildwood", x: 0.4, y: 0.06, size: 0.0075}
+  - {text: "The Downs", x: 0.75, y: 0.75, size: 0.0075}
+  - {text: "The March", x: 0.25, y: 0.55, size: 0.0075}
+
+do_not_label: []

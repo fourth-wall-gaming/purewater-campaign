@@ -1,0 +1,21 @@
+Draw the plan of THE VANTT ESTATE, a rich merchant's country house and farm on rising ground above a marsh beside a lake channel, with a mercenary company's tents pitched in its water-meadow, as one survey sheet, landscape 16:9, with a faint grid of twenty-foot squares. Attach the Purewater city map as the reference for style only. Leave plain parchment in the top-left corner for the title and key.
+
+THE SITE, north up, about a third of a mile across:
+- Across the TOP of the sheet, a stone CAUSEWAY road on a bank, running left to right across marsh (tufts and pools).
+- From the causeway, a lane runs down between two stone gateposts with no gate to the HOUSE: a good two-storey stone house built round a small paved court, with a garden on its east side.
+- West of the house, a large STABLE block round a yard, with a farrier's forge in the yard.
+- South of the house, ORCHARDS of apple and pear in rows on a slope.
+- Below the orchards, filling the bottom half of the sheet, a broad WATER-MEADOW of grass running down to a CHANNEL of water along the bottom edge. On the meadow, a military CAMP: two dozen round and square PAVILIONS, a long line of picketed HORSES along the meadow's upper edge, cook fires, armourers' racks and a covered litter.
+- On the channel, a timber LANDING with two long dark boats tied up.
+- At the bottom-left, where the channel runs in, a timber MILL over a fast mill-race, a wet timber footbridge crossing the race, a sluice with a winch, a loading channel with two grain lighters, and a small grain store beside a bank towpath.
+- Four gates in all: the causeway lane, an orchard gate, a gate to the mill lane, and a gate into the meadow. No wall round the estate, only hedges.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing one site in the country at the scale of an estate survey:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. No colour: no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down PLAN, as if seen from directly overhead. NOT isometric, NOT perspective, NOT a bird's-eye view. No cast shadows, no 3D, no glow, no vignette.
+- Trees as round stippled crowns in plan, each one drawn, with a dot for the trunk; thickets and bracken as dense small scribble; grass as sparse fine ticks; bare burned ground as short broken hatching; rock as hard black outlines with fine cross-hatching; scree as scattered small angular stones.
+- Masonry as solid black poché. Paths and tracks as pairs of fine dashed lines. Slopes and banks as short hachures pointing downhill.
+- Water exactly as the city map draws it: grey wash with stipple and contour hatching along the edges; reeds as small vertical strokes in clumps.
+- A faint grid over the whole plan, for play, fine enough not to fight the drawing. A scale bar in FEET. A small compass rose with north up.
+- A thin ruled double border round the sheet, and an empty plain title panel in one corner.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even on the scale bar or title panel. They will be added afterwards.

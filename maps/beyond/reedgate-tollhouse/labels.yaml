@@ -1,0 +1,26 @@
+# Reedgate Tollhouse, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/reedgate-tollhouse ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "Reedgate Tollhouse", subtitle: "Games Master only", x: 0.735, y: 0.8, size: 0.0115}
+key: {x: 0.735, bottom: 0.25, size: 0.0047}
+
+sites:
+  - {text: "The road door", x: 0.55, y: 0.62, num: ne, note: "Faces the road; the windows see sixty feet"}
+  - {text: "The hall", x: 0.55, y: 0.5, num: ne, note: "The trestle with the invitations and oath sheets"}
+  - {text: "The travelling box", x: 0.63, y: 0.48, num: ne, note: "Locked: forty-five silver and Vane's seal"}
+  - {text: "The back door", x: 0.55, y: 0.38, num: ne, note: "Into the yard"}
+  - {text: "The yard", x: 0.55, y: 0.28, num: ne, note: "Two straw shelters and a water barrel"}
+  - {text: "The yard wall", x: 0.62, y: 0.2, num: ne, note: "Five feet, easy to climb"}
+  - {text: "The orchard path", x: 0.58, y: 0.06, num: ne, note: "North through the orchard; cover to twenty feet"}
+  - {text: "The road bend", x: 0.17, y: 0.55, num: ne, note: "Ditch and thorn bank; a field path sixty feet before it"}
+
+areas:
+  - {text: "The road to Ashwick", x: 0.4, y: 0.92, size: 0.0075}
+  - {text: "A quarter mile south", x: 0.17, y: 0.2, size: 0.0075}
+
+do_not_label: []
