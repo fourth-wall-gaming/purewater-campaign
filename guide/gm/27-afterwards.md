@@ -82,6 +82,8 @@ The adventure falls into three acts:
 
 **Gabriel pays the price.** Laying Thuban to rest gives Gardwen her brother and takes away his father. He goes north anyway, because it is what Thuban wants.
 
+The four places of the adventure, the Remade Grove, the Wildwood, Drakesfall and Emberhold, are mapped and keyed in the next chapter, *The Places of the Bones*.
+
 ## The Drowned Trade
 
 *The Drowned Trade* is the other adventure that follows the Tourney, in either world. People are being taken out of the low water and sold to Severin Kade, who is trying to make Ash Lords in a night with fire worked in the Lady's own sacred water. The seller is Tide Lord Aurelie Stane, one of the Ember Society's Four, and the receipts carry Lady Marr's ember mark.
