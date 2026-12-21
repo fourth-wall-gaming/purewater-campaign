@@ -44,10 +44,10 @@ which is correct.
 
 | Contents | Count |
 |---|---|
-| Lore entries | 55 |
+| Lore entries | 59 |
 | Characters | 334 (playable: Conall Bjornlasch, Gardwen, Magda, Randall; Halla, Hrill and Nimras are Non-Player Characters with threads of their own) |
 | Creature templates | 4 |
-| Locations | 120 |
+| Locations | 123 |
 | Factions | 23 |
 | Journal events | 1 |
 | Agendas | 30 |

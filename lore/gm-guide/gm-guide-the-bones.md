@@ -24,7 +24,9 @@ the villain's own house, and a funeral that might kill the person it was meant
 to save. Every obstacle in it has a quiet way past and a loud one, and the dice
 will choose between them more often than the players do.
 
-Read *What the Dragons Were* and *Elves and the di Teufels* first.
+Read *What the Dragons Were* and *Elves and the di Teufels* first. The places are laid
+out in four companion entries, *The Bones, the places*: the Remade Grove, the Wildwood,
+Drakesfall and Emberhold, each keyed to its maps.
 
 ## The truth
 
@@ -326,6 +328,8 @@ which works there too.
 
 ### Place: the Remade Grove
 
+*Plan and key: The Bones, the places: the Remade Grove.*
+
 Half a day west of the road, in the border woods where the farmland gives out. Ten
 years ago there was a steading here, a longhouse and a byre and a garden, and eight
 people died in it. Now there is a ring of birch and rowan grown far too tall for ten
@@ -376,6 +380,8 @@ alive is better: she knows the passes, the patrols and the castellan.
 
 ### Place: Drakesfall
 
+*Plan and key: The Bones, the places: Drakesfall.*
+
 A day's ride from Emberhold, on the Lake's north-west shore where the March meets
 the Wildwood: broken walls of black stone, and a causeway of rock that was melted
 and ran like wax, running straight out into the water and down under it. Nobody
@@ -401,6 +407,8 @@ from the worst of the party against the patrol's Perception (45) each night.
 riders are light horse with short bows. They shoot at the horses first.
 
 ## The Wildwood
+
+*Plan and key: The Bones, the places: the Wildwood.*
 
 The wild elves of the Deep Glades are the only power in the world that has torn
 demons out of men at the scale of an army, and they did it once. The Movement fears
@@ -490,6 +498,8 @@ By the end of the act they should have the bones or know where they are, know wh
 will say the words, and know how long they have before the Baron is home.
 
 ### Place: Emberhold
+
+*Plan and key: The Bones, the places: Emberhold.*
 
 A keep of black stone on a crag above a burned valley, with one tall tower. The
 valley below is grass and black stumps, and at its floor, under the crag, a tarn of

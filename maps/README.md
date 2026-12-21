@@ -25,9 +25,14 @@ Mermaid's Court and the Catacombs never are).
 overlay on this map and the requests for redrawing it. It is never shown to
 players; see `secrets/catacombs/README.md`.
 
+**GM only:** `secrets/the-bones/` holds the six sheets of *The Bones*: the Remade
+Grove, the Wildwood route map, Drakesfall, and Emberhold's valley, keep, and tower
+and Lowgate, each a lettered JPEG with its `prompt.txt` and `labels.yaml`; see
+`secrets/the-bones/README.md`. Their keys are the place entries in `lore/gm-guide/`.
+
 **Layout.** `districts/` holds the eight district sheets, `buildings/` the floor
 plans of key buildings (one folder each, with a shared `_style-plan.txt`),
-`realm/` the map of the kingdom, `secrets/` the GM-only sheets (the Catacombs), and
+`realm/` the map of the kingdom, `secrets/` the GM-only sheets (the Catacombs and the Bones), and
 `encounters/` encounter maps (the DragonBarge). `sheet.py SHEET ...` takes the
 folder relative to `maps/`, e.g. `districts/lullwater` or `buildings/the-lists`.
 
