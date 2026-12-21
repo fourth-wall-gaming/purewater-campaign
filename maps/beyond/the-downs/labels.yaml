@@ -1,0 +1,34 @@
+# The Downs, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/the-downs ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "The Downs", subtitle: "Games Master only", x: 0.02, y: 0.8, size: 0.0115}
+key: {x: 0.8, top: 0.05, size: 0.0047}
+
+sites:
+  - {text: "The reed inlet", x: 0.06, y: 0.88, num: ne, note: "The fowler's hide and the eel-woman's lines"}
+  - {text: "The carr", x: 0.1, y: 0.8, num: ne, note: "Mud, water-meadows, then open downs"}
+  - {text: "The drove-road", x: 0.22, y: 0.62, num: ne, note: "A thousand years of sheep; four days to Hythe"}
+  - {text: "Hob's Knap", x: 0.15, y: 0.72, num: ne, note: "The first bothy north of the shore"}
+  - {text: "Hollin's End", x: 0.28, y: 0.48, num: ne, note: "The alehouse notice and the sunken lane"}
+  - {text: "Hythe", x: 0.45, y: 0.15, num: ne, note: "See its own sheet"}
+  - {text: "The Downs road south", x: 0.5, y: 0.4, num: ne, note: "Carts to Wool Gate and Wendlow"}
+  - {text: "The culvert", x: 0.52, y: 0.2, num: ne, note: "Parapet, ditch, hedge gaps and the old kiln"}
+  - {text: "Sedge Staithe", x: 0.25, y: 0.32, num: ne, note: "Tar-shed and ferry-house in the reeds"}
+  - {text: "Wool Gate", x: 0.55, y: 0.58, num: ne, note: "Crossroads, trough and a roof for the night"}
+  - {text: "Ashen Span", x: 0.66, y: 0.8, num: ne, note: "The rotten deck over the stony shallows"}
+  - {text: "Three Hearths", x: 0.72, y: 0.58, num: ne, note: "Mother Anwen's hospice"}
+  - {text: "Wind Stair", x: 0.8, y: 0.35, num: ne, note: "The shelf above the ravine"}
+  - {text: "Alder Hame", x: 0.86, y: 0.42, num: ne, note: "Serevan Ashleaf's teaching house"}
+  - {text: "White Cairn", x: 0.78, y: 0.18, num: ne, note: "Vaust's quarry camp"}
+
+areas:
+  - {text: "The Sacred Lake", x: 0.04, y: 0.45, size: 0.0075}
+  - {text: "The east arm", x: 0.2, y: 0.25, size: 0.0075}
+  - {text: "The Greyspine", x: 0.95, y: 0.5, size: 0.0075}
+
+do_not_label: []

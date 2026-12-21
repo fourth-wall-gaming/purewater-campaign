@@ -1,0 +1,25 @@
+Draw the plan of HYTHE, a grey-stone wool town at the head of a narrow arm of a lake, as one survey sheet, landscape 16:9, with a faint grid of twenty-foot squares. Attach the Purewater city map as the reference for style only. Leave plain parchment in the top-left corner for the title and key.
+
+THE TOWN, north up, about half a mile across:
+- The WATER of the lake's arm fills the bottom of the sheet, a harbour full of small sailing boats drawn tiny; the arm runs off to the bottom-left.
+- Along the water, a long timber-and-stone CARGO QUAY, eighty feet of it piled with bales, with timber staging on piles beneath it, boats moored alongside, a carpenter's shed, and at its far EAST end a TAVERN with its own water-steps going down into the harbour and a low water-door in its cellar wall.
+- Facing the tavern across the quay, a tall SAIL-LOFT with an outside stair to an upper landing.
+- Behind the quay, a row of big WOOL SHEDS, with a narrow CUT of water running behind them.
+- Near the quay, a small WATCH YARD with a muster room and bunkroom.
+- Running up the hill from the head of the quay, a narrow LANE between warehouses; on it a tall timber-fronted HOUSE with a YARD beside it: in the yard a big weighing-beam with stacked weights, a small office, a privy in the far corner, a gate to the lane. Inside the house, show a front office with a long counter and a desk, and behind it a small thick-walled STRONGROOM with one strongbox in its middle.
+- A main street running downhill from the upper town to the water, lined with houses, a cart in it.
+- A row of leather-workers' houses with a DRYING-YARD behind them and a low back wall.
+- Up behind a row of chandlers' shops, a DRINKING HOUSE with long trestle tables.
+- At the TOP of the sheet, a town GATE where a green drove-road comes down off open downs.
+- Slate-roofed houses packed along the streets as solid blocks; no canals; the streets are streets.
+- At the right edge, beyond the town, the edge of a reedy salt-marsh.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing one site in the country at the scale of an estate survey:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. No colour: no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down PLAN, as if seen from directly overhead. NOT isometric, NOT perspective, NOT a bird's-eye view. No cast shadows, no 3D, no glow, no vignette.
+- Trees as round stippled crowns in plan, each one drawn, with a dot for the trunk; thickets and bracken as dense small scribble; grass as sparse fine ticks; bare burned ground as short broken hatching; rock as hard black outlines with fine cross-hatching; scree as scattered small angular stones.
+- Masonry as solid black poché. Paths and tracks as pairs of fine dashed lines. Slopes and banks as short hachures pointing downhill.
+- Water exactly as the city map draws it: grey wash with stipple and contour hatching along the edges; reeds as small vertical strokes in clumps.
+- A faint grid over the whole plan, for play, fine enough not to fight the drawing. A scale bar in FEET. A small compass rose with north up.
+- A thin ruled double border round the sheet, and an empty plain title panel in one corner.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even on the scale bar or title panel. They will be added afterwards.

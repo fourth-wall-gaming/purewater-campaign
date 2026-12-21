@@ -1,0 +1,21 @@
+Draw the plan of GREYWATCH, a small Crown signal tower on a rocky lake shore, as one survey sheet, landscape 16:9, with a faint grid of ten-foot squares. Attach the Purewater city map as the reference for style only. Leave plain parchment in the top-right corner for the title and key.
+
+THE SITE, north up, about a quarter of a mile along the shore:
+- The LAKE fills the LEFT side of the sheet, grey wash with contour hatching; the shore runs north-south down the middle-left, rocky.
+- On a rocky rise above the shore, a round stone SIGNAL TOWER about thirty feet across with a barred ground door, standing in a walled YARD forty by fifty feet with a gate on its east side to an inland track.
+- Below the yard to the west, forty feet down, a stone QUAY thirty feet across at the water with chest-high stone bollards, and a STAIR two abreast climbing from the quay to the yard, with a rail along its outer edge and one visible gap in the rail.
+- Sixty feet north of the quay, a stone drainage ARCH at the waterline, with a narrow three-foot LEDGE above the water, a small hatch, and a dashed line for a dry service stair running up into the tower.
+- About three hundred and fifty yards north of the quay, behind a rocky HEADLAND, a small pocket BEACH of shingle; from it a dry GULLY through scrub climbs inland to a rocky rise overlooking the yard.
+- The inland TRACK leaves the yard gate eastwards and bends round a large BOULDER thirty paces beyond the gate.
+- At the bottom of the sheet, about fifteen minutes' row south of the quay, a sheltered COVE with a sixty-foot beach and a small locker, with a footpath running up from it toward the tower.
+- Scrub and thornbushes over the land; no trees taller than a man.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing one site in the country at the scale of an estate survey:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. No colour: no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down PLAN, as if seen from directly overhead. NOT isometric, NOT perspective, NOT a bird's-eye view. No cast shadows, no 3D, no glow, no vignette.
+- Trees as round stippled crowns in plan, each one drawn, with a dot for the trunk; thickets and bracken as dense small scribble; grass as sparse fine ticks; bare burned ground as short broken hatching; rock as hard black outlines with fine cross-hatching; scree as scattered small angular stones.
+- Masonry as solid black poché. Paths and tracks as pairs of fine dashed lines. Slopes and banks as short hachures pointing downhill.
+- Water exactly as the city map draws it: grey wash with stipple and contour hatching along the edges; reeds as small vertical strokes in clumps.
+- A faint grid over the whole plan, for play, fine enough not to fight the drawing. A scale bar in FEET. A small compass rose with north up.
+- A thin ruled double border round the sheet, and an empty plain title panel in one corner.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even on the scale bar or title panel. They will be added afterwards.

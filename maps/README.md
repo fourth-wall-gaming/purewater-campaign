@@ -30,14 +30,19 @@ Grove, the Wildwood route map, Drakesfall, and Emberhold's valley, keep, and tow
 and Lowgate, each a lettered JPEG with its `prompt.txt` and `labels.yaml`; see
 `secrets/the-bones/README.md`. Their keys are the place entries in `lore/gm-guide/`.
 
+**GM only:** `beyond/` holds the nine sheets of the Games Master's Guide's *Beyond
+Purewater* part: three regional maps (the North Road, the Lake, the Downs) and six
+plans (Ashwick, Reedgate tollhouse, the Vantt estate, Lost Isle, Greywatch, Hythe).
+They are prompted and waiting for their images; see `beyond/README.md`.
+
 **Layout.** `districts/` holds the eight district sheets, `buildings/` the floor
 plans of key buildings (one folder each, with a shared `_style-plan.txt`),
 `realm/` the map of the kingdom, `secrets/` the GM-only sheets (the Catacombs and the Bones), and
 `encounters/` encounter maps (the DragonBarge). `sheet.py SHEET ...` takes the
 folder relative to `maps/`, e.g. `districts/lullwater` or `buildings/the-lists`.
 
-Not yet drawn: the outlying isles (Lost Isle, the Singer's Rest, Northlight) and
-the country beyond the city (the Vantt Estate, the Ford and the Ashwick Road).
+Not yet drawn: the Singer's Rest and Northlight. The rest of the country beyond the
+city is prompted in `beyond/` and waiting for its images.
 
 ## What the marks mean
 

@@ -1,0 +1,20 @@
+Draw the plan of LOST ISLE, a half-drowned island of ruined buildings in a still lake, as one survey sheet, landscape 16:9, with a faint grid of ten-foot squares. Attach the Purewater city map as the reference for style only. Leave plain parchment in the bottom-left corner for the title and key.
+
+THE ISLE, north up, about four hundred feet across, the lake all round it in grey wash with contour hatching:
+- A ragged irregular island of RUINS: roofless stone houses and broken walls standing up out of shallow water, their floors under the water, weed (fine scribble) filling the rooms. Draw the walls as solid black poché with broken ends; the water inside the rooms as darker wash.
+- One straight drowned STREET running into the middle of the isle from the west, a channel of open water between rows of ruined house-fronts, wide enough for a boat; its paving visible faintly under the water.
+- Near the middle, one round TOWER still standing whole, with a spiral stair inside its wall.
+- East of the tower, a square drowned COURTYARD completely choked with dense waterweed.
+- North of the courtyard, a ruined HALL with a broad STAIR going down from its floor into the water and on below it (treads fading into dark water).
+- Drawn dashed, beneath the hall, the outline of an underground CHAMBER below the waterline, reached from the foot of that stair.
+- Around the outer edges, a scatter of fallen stones and a few half-sunken boats.
+
+STYLE -- the same cartographer as the attached map of Purewater, now drawing one site in the country at the scale of an estate survey:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. No colour: no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down PLAN, as if seen from directly overhead. NOT isometric, NOT perspective, NOT a bird's-eye view. No cast shadows, no 3D, no glow, no vignette.
+- Trees as round stippled crowns in plan, each one drawn, with a dot for the trunk; thickets and bracken as dense small scribble; grass as sparse fine ticks; bare burned ground as short broken hatching; rock as hard black outlines with fine cross-hatching; scree as scattered small angular stones.
+- Masonry as solid black poché. Paths and tracks as pairs of fine dashed lines. Slopes and banks as short hachures pointing downhill.
+- Water exactly as the city map draws it: grey wash with stipple and contour hatching along the edges; reeds as small vertical strokes in clumps.
+- A faint grid over the whole plan, for play, fine enough not to fight the drawing. A scale bar in FEET. A small compass rose with north up.
+- A thin ruled double border round the sheet, and an empty plain title panel in one corner.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even on the scale bar or title panel. They will be added afterwards.

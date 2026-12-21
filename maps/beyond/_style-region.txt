@@ -1,0 +1,7 @@
+STYLE -- the same cartographer as the attached map of Purewater, now drawing a stretch of country at the scale of a county map, to sit in the same atlas as the realm map:
+- Black and cool grey pen-and-ink on aged off-white parchment with soft mottled staining. Grey wash for water. No colour at all: no blue, no green, no sepia, no brown, no warm tan. Black on bone.
+- Strict top-down map, flat and archival. No perspective, no 3D, no cast shadows, no glow, no vignette, no painterly fantasy-atlas styling. Small pictorial symbols are allowed for towns, buildings, trees and hills, drawn tiny and in plan where possible, as old survey maps draw them.
+- Water with stippling and contour hatching that follows every shoreline in rings fading out from the coast. Reed-beds as clumps of small vertical strokes. Rivers as fine wavering lines thickening downstream.
+- Woods as massed small tree-crowns; open downland as soft hachured swells; burned or bare hills as short broken hatching; marsh as tufts and broken pools. Roads as fine double lines, tracks and paths as dashed or dotted lines. Fields as faint ruled strips.
+- A thin ruled double border round the sheet, a small compass rose with north at the top, a plain scale bar with no numbers, and one empty decorative title cartouche.
+- NO LETTERING ANYWHERE. No names, no numbers, no labels, no text of any kind, not even in the cartouche or on the scale bar. They will be added afterwards.

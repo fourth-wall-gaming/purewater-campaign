@@ -1,0 +1,23 @@
+# Lost Isle, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/lost-isle ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "Lost Isle", subtitle: "The Grey Rains -- Games Master only", x: 0.02, y: 0.8, size: 0.0115}
+key: {x: 0.8, top: 0.05, size: 0.0047}
+
+sites:
+  - {text: "The outer ruins", x: 0.25, y: 0.4, num: ne, note: "Lost in them at night"}
+  - {text: "The drowned street", x: 0.35, y: 0.5, num: ne, note: "The only boat channel to the middle"}
+  - {text: "The tower", x: 0.5, y: 0.45, num: ne, note: "Dry above the second floor; sees the whole of the isles"}
+  - {text: "The weed garden", x: 0.62, y: 0.48, num: ne, note: "Always cold; what binders come for"}
+  - {text: "The flooded stair", x: 0.58, y: 0.3, num: ne, note: "Down into the water and on below"}
+  - {text: "The air chamber", x: 0.62, y: 0.22, num: ne, note: "Where Thessa Under-Reed receives visitors"}
+
+areas:
+  - {text: "The Sacred Lake", x: 0.15, y: 0.15, size: 0.0075}
+
+do_not_label: []

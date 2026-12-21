@@ -1,0 +1,24 @@
+# Greywatch, GM sheet. Format as maps/buildings/temple-isle/labels.yaml.
+# Run with maps/sheet.py beyond/greywatch ...
+# Canon: its chapter in guide/gm/ (Beyond Purewater); numbers match the chapter's key, in order.
+# Positions are first guesses from prompt.txt; move them to the drawing before export.
+
+source: raw_image.png
+crop: {x: 0, y: 0, w: 3840, h: 2160}
+
+title: {text: "Greywatch", subtitle: "Games Master only", x: 0.735, y: 0.03, size: 0.0115}
+key: {x: 0.8, top: 0.2, size: 0.0047}
+
+sites:
+  - {text: "The beacon tower", x: 0.55, y: 0.45, num: ne, note: "Barred door; beacon wood and oil on the roof"}
+  - {text: "The yard", x: 0.6, y: 0.45, num: ne, note: "Forty by fifty feet; gate to the track"}
+  - {text: "The rock quay", x: 0.35, y: 0.5, num: ne, note: "Bollards; a forty-foot stair with a gap in the rail"}
+  - {text: "The cistern arch", x: 0.36, y: 0.4, num: ne, note: "The ledge, the hatch and the dry stair into the tower"}
+  - {text: "The north shingle", x: 0.32, y: 0.12, num: ne, note: "Hidden by the headland; a gully to the rise"}
+  - {text: "The boulder bend", x: 0.72, y: 0.45, num: ne, note: "Breaks sight from the yard; one abreast"}
+  - {text: "Flint Cove", x: 0.33, y: 0.9, num: ne, note: "Fifteen minutes' row south; the locker"}
+
+areas:
+  - {text: "The Sacred Lake", x: 0.12, y: 0.5, size: 0.0075}
+
+do_not_label: []

@@ -82,7 +82,7 @@ The adventure falls into three acts:
 
 **Gabriel pays the price.** Laying Thuban to rest gives Gardwen her brother and takes away his father. He goes north anyway, because it is what Thuban wants.
 
-The four places of the adventure, the Remade Grove, the Wildwood, Drakesfall and Emberhold, are mapped and keyed in the next chapter, *The Places of the Bones*.
+The four places of the adventure, the Remade Grove, the Wildwood, Drakesfall and Emberhold, are in *Beyond Purewater*: the adventure in *The Bones*, and the places, mapped and keyed, in *The Places of the Bones*.
 
 ## The Drowned Trade
 
