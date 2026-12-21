@@ -8,13 +8,11 @@ Each stat block links to a Roll20 sheet for that character, in the JSON the Roll
 
 <!-- roll20 -->
 
-## Principal Non-Player Characters
+## Non-Player Characters
 
-<!-- statblocks: major -->
+The cast is grouped by where each person's loyalty lies: the di Teufels and the people who serve them, the Movement, the city's authorities, and the city's own people, faction by faction. Within a group the principals come first.
 
-## Supporting Non-Player Characters
-
-<!-- statblocks: minor -->
+<!-- cast: principal -->
 
 ## Troops and Creatures
 

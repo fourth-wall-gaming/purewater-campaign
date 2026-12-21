@@ -61,14 +61,6 @@ The Baron's ship lies at its private pier below the Forge Tower. It is a large v
 
 <!-- map: encounters/dragonbarge-map.png -->
 
-## The Vantt Estate
-
-Two miles east of the walls by the Causeway road, where the ground rises out of the marsh, stand Councillor Alderic Vantt's good stone house, his orchards, stables for forty, and eight acres of water-meadow running down to the channel. **The Dragon Knights are camped in the meadow**: twenty-five men, their horses, farriers and armourers, the pavilions and the tourney gear. Tat Atarer runs the camp. The Baron sleeps aboard his ship, comes out perhaps once a day, and dines in the house on the eve of the Tourney.
-
-The estate is a rich man's farm with tents on it. It has no walls, four gates, a lane, a river frontage and a great deal of dark. Local labour goes in and out all day with bread, beer, fodder and laundry, and a farrier's boy from the village is in the horse lines constantly without anybody searching him. Twenty-five bored mercenaries three days from a tournament, drinking Vantt's beer, are far looser than the six aboard the ship. The champion's spare kit is here, and so is the litter that carried something covered from the borderlands. Vantt's household did not ask for any of this and is frightened of it. It is the soft target, and a clever party will work that out.
-
-There is no sheet for the estate; describe it from these paragraphs.
-
 ## Beneath the City
 
 Under the Hill quarter, and under a great deal more of the city than anybody official would like to know, run old burial galleries and older water-pools, dry, cold and chalk-white, with three centuries of the respectable dead stacked in them. Smugglers use them as hidden roads. The houses of the Pearl use them for questioning people, because nobody official goes down there and sound does not carry up. To be *taken to the catacombs* is to be in serious trouble. The untouched pools at the bottom have developed strange properties, and some believe they connect to waters older than the city.

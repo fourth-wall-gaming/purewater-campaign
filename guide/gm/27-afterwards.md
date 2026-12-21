@@ -72,13 +72,7 @@ Magda's dream told her to lay the dragon warrior to rest, and she has understood
 - **If the Baron won,** laying Thuban to rest frees the Prince, and the whole plan falls with him. It is a counter-coup with the kingdom on it. The Baron is at court in Caldreth, and Emberhold is held by a castellan and Ash Lords. It also takes away the heir the King loves. Ostmar will fight the people trying to free his nephew, and the characters must make a strong King believe that the son he is proud of is a dead man on a leash.
 - **If the Baron lost,** it is a race. He rides home behind them with everything he has left, and he wants the locket.
 
-The adventure falls into three acts:
-
-1. **The road north.** Ashwick and Sergeant Lysa Bell's post; Dame Hesra Kell's bounty riders; Vane's oath companies; the Scorched Hills.
-2. **Emberhold.** The keep, the tower, the box of bones, and the first di Teufel's library.
-3. **The water.** Standing where the Sixth Wing stood, saying it was wrong, and the rite, read and spoken by Gabriel in the old court tongue Thuban taught him. The Baron's people arrive first, or last.
-
-**Allies:** Temerach, who knows the border; Thuban himself, after the Breakout; Gabriel; and the wild elves, who still hold the knowledge that broke the Kings. Drakesfall is a day's ride from the keep.
+The adventure asks three questions, one an act: can they cross the March, how do they get into the Baron's house, and can Thuban be laid to rest without losing Gabriel? Their allies are Temerach, who knows the border; Thuban himself, after the Breakout; Gabriel; and the wild elves at Drakesfall, who still hold the knowledge that broke the Kings.
 
 **Gabriel pays the price.** Laying Thuban to rest gives Gardwen her brother and takes away his father. He goes north anyway, because it is what Thuban wants.
 

@@ -51,7 +51,7 @@ If Gardwen is not there, somebody else may recognise the boy anyway: Sana, who n
 
 <!-- covers: alderic-vantt-jokes-about-his-cellar -->
 
-That evening the Baron dines with his host at the Vantt Estate, two miles east of the walls. Alderic Vantt is fifty-two, warm, well fed and good company: there is drink, there are chairs, somebody's coat is taken and your name is remembered aloud. He steers a conversation the way a man closes a door, so smoothly you only notice afterwards that you are in the corridor. The Baron's money runs through his accounts, and he has not told anybody, even at home, how frightened he is.
+That evening the Baron dines with his host at the Vantt Estate, two miles east of the walls (see *Round the City*). Alderic Vantt is fifty-two, warm, well fed and good company: there is drink, there are chairs, somebody's coat is taken and your name is remembered aloud. He steers a conversation the way a man closes a door, so smoothly you only notice afterwards that you are in the corridor. The Baron's money runs through his accounts, and he has not told anybody, even at home, how frightened he is.
 
 **His tell is two self-deprecating jokes in a row.** A character who notices it (Insight, Hard) can push there, and he will talk about his debts before he talks about anything else.
 

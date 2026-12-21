@@ -14,6 +14,8 @@ campaign files through a directive on a line of its own:
     <!-- statblock: blau -->        a Non-Player Character, TDM layout, with heading and description
     <!-- sheet: randall -->         the stat tables alone (for the Players' Guide)
     <!-- statblocks: major|minor|pcs|creatures|templates|kept -->
+    <!-- cast: principal|wider -->  the current or the kept Non-Player Characters, in the
+                                    groups guide/cast-groups.yaml gives them
     <!-- map: districts/pearl -->   the sheet, downsized, with its key
     <!-- timeline -->, <!-- agendas -->, <!-- roster -->, <!-- areas -->
     <!-- lore: lore/...md -->       a lore entry, boxed
@@ -183,6 +185,33 @@ def d_statblocks(data, arg):
     return "\n".join(d_statblock(data, p) for p in picked)
 
 
+def cast_pool(data, pool):
+    """The sheets a cast group list must cover: the current cast, or the kept one."""
+    if pool == "principal":
+        return {k for k, s in data["sheets"].items() if s["_kind"] == "npcs" and not kept(s)}
+    return {k for k, s in data["sheets"].items() if kept(s)}
+
+
+def d_cast(data, arg):
+    pool = arg.strip()
+    groups = yaml.safe_load((ROOT / "guide" / "cast-groups.yaml").read_text())[pool]
+    listed = [slug for g in groups for slug in g["cast"]]
+    want = cast_pool(data, pool)
+    twice = sorted({s for s in listed if listed.count(s) > 1})
+    if twice or set(listed) != want:
+        raise SystemExit(f"cast-groups.yaml ({pool}): listed twice {twice}, "
+                         f"missing {sorted(want - set(listed))}, unknown {sorted(set(listed) - want)}")
+    out, section = [], None
+    for g in groups:
+        if g.get("section") and g["section"] != section:
+            section = g["section"]
+            out.append(f"## {section}\n")
+        out.append(f"### {g['title']}\n\n{house(g.get('note') or '')}\n")
+        names = sorted(g["cast"], key=lambda s: layout_of(data["sheets"][s]) != "major")
+        out.append("\n".join(d_statblock(data, s) for s in names))
+    return "\n".join(out)
+
+
 def _need(data, n):
     if isinstance(n, dict):
         (k, v), = n.items()
@@ -332,7 +361,7 @@ def expand(data, text, images):
             return d_map(data, arg, images)
         if name == "part":
             return ""
-        fn = {"statblock": d_statblock, "statblocks": d_statblocks, "sheet": d_sheet, "covers": d_covers,
+        fn = {"statblock": d_statblock, "statblocks": d_statblocks, "cast": d_cast, "sheet": d_sheet, "covers": d_covers,
               "timeline": d_timeline, "agendas": d_agendas, "roster": d_roster,
               "areas": d_areas, "lore": d_lore, "include": d_include, "roll20": d_roll20}.get(name)
         if not fn:
