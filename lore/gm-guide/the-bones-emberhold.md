@@ -3,7 +3,7 @@ id: "myth-lore-the-bones-emberhold"
 title: "The Bones, the places: Emberhold"
 category: "gm-guide"
 visibility: "gm"
-summary: "GM only. Emberhold as an encounter location, laid out the way it was played in Gardwen's game: the burned valley and the black tarn, the alder and the drowned grove's stump, the drowned road under the crag to the well and the Lowgate, the outer ward, the upper ward and the keep, the Ember Tower and the cage, the library, and the Lowgate where the rite is said. Keyed to three map sheets: secrets/the-bones/emberhold-valley, emberhold-keep and emberhold-tower-and-lowgate."
+summary: "GM only. Emberhold as an encounter location: the burned valley and the black tarn, the alder and the drowned grove's stump, the drowned road under the crag to the well and the Lowgate, the outer ward, the upper ward and the keep, the Ember Tower and the cage, the library, and the Lowgate where the rite is said. Keyed to three map sheets: secrets/the-bones/emberhold-valley, emberhold-keep and emberhold-tower-and-lowgate."
 created_at: "2026-12-20T00:00:00"
 ---
 
@@ -339,39 +339,3 @@ way.
 | The tower | wait for the door guards to be drawn off | through them, then fight up a stair with no rail |
 | The cage | Pike's key, or picks | lever the hinges, and the whole tower hears it |
 | The Lowgate | from the water, where nobody on the wall can see the landing | down the stair from the keep, past whoever holds it |
-
-## In Gardwen's game
-
-The party left the horses in the gully and came down the slope in the mist, swinging
-wide to the north to come at the crag from behind. A sentry saw something move by the
-alder; the sergeant looked straight at Gardwen and called it otters. Gardwen saw the
-stump and its spark of green, and left it, because it could not be carried yet.
-
-The Rooted took them into the drowned road and Magda, in mail, panicked and drowned in
-the culvert. Gardwen breathed water going back for her, and Thuban dragged them both to
-the bottom of the well. Magda's coughing went up the shaft and set off the hounds.
-Thuban killed the man leaning over the well-head with a sling stone, and the garrison
-thought he had fallen. They hung in the air under the arch while a groom came down the
-rope with a lantern. Thuban climbed the rope and killed the second well guard.
-
-Tobin Hale saw it from the stable door. Gardwen befuddled Old Garr, and then Tobin, who
-ran and was caught halfway down the stable aisle. As the Baron's outriders rode up the
-switchback, Gardwen put a Flame Strike into the fodder lean-to. Holm brought the drill men
-to the fire, and the party crossed the empty upper ward, killed the tower guards, fought
-up the stair with Spiritual Hammer clearing the turn, and Commanded the top guard to open
-the door.
-
-The cage would not pick. Thuban and Magda levered it off its top hinge with a crossbow
-stirrup, and Gardwen turned the men on the stair by promising to burn them. From the top
-room, with the bones in Thuban's arms, she named the hour. The Rooted came up out of the
-tarn and tore the Wantings out of Holm at the gatehouse fire, Dame Ulla Sorne and the
-Grey Ash Lord in the ward, and the fire-bound riders at the head of the Baron's column on
-the tarn road.
-
-Going back to the well with the box, the party was seen by Tobin again. Gardwen read
-him with Know Alignment and let him be. He sent Castellan Pike up the tower. They went
-down the well, up the drowned road to the Lowgate landing, and frightened the six
-crossbowmen into unchaining the grille. Magda said the burial for Hel on the shelf while
-three men-at-arms came down the stair; Ruhi took the first man's legs a yard short of
-the ring. Gabriel let Thuban go. The Baron came down the stair unhurried, and the party
-went out through the grille into the tarn, and he watched the water close.

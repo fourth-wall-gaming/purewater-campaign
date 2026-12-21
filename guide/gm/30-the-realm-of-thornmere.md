@@ -2,7 +2,7 @@
 
 # The Realm of Thornmere
 
-Everything so far has happened inside one city in one week. This part of the book is for what lies outside it: the roads the characters ride out on, the towns at the end of them, the Lake and its far shores, and the adventures that happen there. *The Bones* is the largest of them, and it was played to the end in Gardwen's game. Randall's run to Hythe was played as well. The rest were prepared for other characters (Hrill, Nimras), who are Non-Player Characters in this book, and they are given here as adventures with their places, their people and their dangers, ready for whoever goes that way.
+Everything so far has happened inside one city in one week. This part of the book is for what lies outside it: the roads the characters ride out on, the towns at the end of them, the Lake and its far shores, and the adventures that happen there. *The Bones* is the largest of them, and the road that every ending of the Tourney points toward. The others are smaller and can be played before it, after it or instead of it, by any characters who go that way.
 
 Each chapter takes one region. It describes every place there that the campaign has used, with its map where there is one, and then the adventures that happen there. Places are keyed to their maps by number.
 
@@ -18,7 +18,7 @@ What the players' version leaves out is who holds what. North of Ashwick the Kin
 
 ## How long things take
 
-The realm map is drawn at about twenty miles to the inch and is not exact. Use these times, which are the ones the campaign has played, and do not let a journey shrink because the story wants it to.
+The realm map is drawn at about twenty miles to the inch and is not exact. Use these times, and do not let a journey shrink because the story wants it to.
 
 | From | To | By | Time |
 |---|---|---|---|
@@ -41,7 +41,7 @@ The realm map is drawn at about twenty miles to the inch and is not exact. Use t
 | Three Hearths | Wind Stair | north into the foothills | a day |
 | Purewater | Caldreth | the King's Road | nine days; four by sea |
 
-Table: Travel in Thornmere, as played
+Table: Travel in Thornmere
 
 ## Who keeps the roads
 

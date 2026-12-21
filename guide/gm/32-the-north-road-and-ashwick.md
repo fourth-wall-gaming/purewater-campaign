@@ -4,7 +4,7 @@
 
 The north road is the only way through the March that a cart can use. From the Ford it runs up the Lake's west shore through hedged farmland for a day to **Ashwick**, a wool and market town on the river Ash under the low hills of the Wolds, and from Ashwick it climbs into the Scorched Hills toward Emberhold. Ashwick is the last place where the King's writ means anything. North of it the posts belong to Caldus Vane's oath-men and the road to Dame Hesra Kell.
 
-Everything in this chapter lies within half a day of Ashwick. *The Bones* starts here (see *The Bones*), two prepared adventures are set here, and Gardwen's party came through on day 2 with the Baron's hounds a night behind them.
+Everything in this chapter lies within half a day of Ashwick. *The Bones* starts here (see *The Bones*), and two smaller adventures are set here.
 
 ## Place: the road north
 
@@ -14,9 +14,9 @@ The sheet *The North Road* shows the country from the Ford to the edge of the Sc
 
 **2. The lodgings.** See *Round the City*.
 
-**3. Aldo Fenn's reed landing.** On the Lake shore a little north of the Ford, a fisherman's landing in the reeds: a hut, two punts and a smoke-rack, kept by Aldo Fenn and his boy Pip. The Reedgate reeve's men ride the shore track past it. In Gardwen's game the temple boat put her party ashore here at dawn on day 1, two of the reeve's men found them, and one of them got the word *witch* out before Gardwen befuddled him.
+**3. Aldo Fenn's reed landing.** On the Lake shore a little north of the Ford, a fisherman's landing in the reeds: a hut, two punts and a smoke-rack, kept by Aldo Fenn and his boy Pip. The Reedgate reeve's men ride the shore track past it. It is the obvious place for a boat out of the city to put people ashore quietly, and the first place the reeve's men look.
 
-**4. The charcoal coppice.** Between the shore and the road, a square mile of hazel and ash cut for charcoal, with burners' paths running through it to the kilns. A stranger loses the path in it within an hour. An abandoned kiln with a lean-to stands near its middle, with two ways out thirty feet apart: a narrow path north through open coppice and a deer path east. Gardwen's party spent a cold night here with hounds on the line behind them, and came out above the Ashwick fort in the morning.
+**4. The charcoal coppice.** Between the shore and the road, a square mile of hazel and ash cut for charcoal, with burners' paths running through it to the kilns. A stranger loses the path in it within an hour. An abandoned kiln with a lean-to stands near its middle, with two ways out thirty feet apart: a narrow path north through open coppice and a deer path east. A party that knows the burners' paths can lose hounds in it and come out above the Ashwick fort.
 
 **5. Ashwick.** See below.
 
@@ -38,7 +38,7 @@ Ashwick sits where the north road crosses the Ash, a compact grey-stone town of 
 
 The sheet *Ashwick* is a plan of the town. Numbers in this section are on it.
 
-**1. The Crown post.** A small walled post just inside the north gate, beside the road: a gatehouse, a barrack room, a stable and a yard. **Sergeant Lysa Bell** (she/her) keeps it with five soldiers, and can bring two of them anywhere while three must stay. She is direct, practical and fair; she investigates real threats and not opinions, and an evidenced report gets a real answer. She knows nothing about the Lake's upper reaches. In *The Bones*, the commander here burned Temerach's letter, asked nothing and gave Gardwen's party five King's horses.
+**1. The Crown post.** A small walled post just inside the north gate, beside the road: a gatehouse, a barrack room, a stable and a yard. **Sergeant Lysa Bell** (she/her) keeps it with five soldiers, and can bring two of them anywhere while three must stay. She is direct, practical and fair; she investigates real threats and not opinions, and an evidenced report gets a real answer. She knows nothing about the Lake's upper reaches. A letter from a Crown officer of Temerach's standing will get a party horses here and no questions.
 
 **2. The market square.** The road widens into a cobbled square with a stone cross, a covered market hall on posts and stalls round the edge: bread, hot pies, wool, provisions, leatherwork and cart repairs. On market days it is packed from dawn to noon.
 
@@ -88,7 +88,7 @@ West of Ashwick on the estate road stands a walled compound that used to serve t
 
 ## Adventure: The Unbroken Crown
 
-*Prepared for Hrill. A small dark investigation with one fight in it, for characters with a reason to care what the Crown's veterans are being sworn to.*
+*A small dark investigation with one fight in it, for characters with a reason to care what the Crown's veterans are being sworn to.*
 
 **The truth.** **Ser Caldus Vane** (he/him), forty-eight, a former knight with a clipped way of speaking and a damaged left ear, is the Movement's provincial organiser in the March. Cassian Bree chose him and gave him the political half of the work: recruitment, money, and veterans for "higher service". At Reedgate he runs a cell of four, the Unbroken Crown. Its outer face is veterans' fellowship and the promise of order. Its inner oath renounces human kings, swears obedience to the Dragon Kings, and accepts that other humans will be subjects; it is signed in blood. Vane knows that restoration and the old funerary relics matter. He does not know about the bindings, the casters or the Baron's own work. He wants a sworn nucleus, and he wants the full oath sheet that one recruit took away destroyed before his next initiation.
 
@@ -106,7 +106,7 @@ West of Ashwick on the estate road stands a walled compound that used to serve t
 
 ## Adventure: The Ashwick Papers
 
-*Prepared for Nimras, as the second of three adventures in* The Midnight Exchange. *An infiltration of a walled depot, with magic and a theft at its centre.*
+*The second of three adventures in* The Midnight Exchange. *An infiltration of a walled depot, with magic and a theft at its centre, for characters who live by their wits and their spells.*
 
 **The truth.** Rusk means to sell a demonstration: proof that an officer's body can carry a bound military spirit, made with an anchor from the old empire. The anchor is the **Ash Register**, a small brass reliquary holding the name-tablet of a dead imperial oath-keeper and the estate survey showing where the rest of that oath-keeper's remains were put. The seizure receipts with it name the forest families who were robbed of their dead. A binder named **Malrec Dain** (he/him) wants a patron and a laboratory and has partial estate papers and one working apparatus. Rusk's buyers are a small circle of restorationists. Rusk wants an estate and a place among the people who used to treat him as a servant, and he will order an abduction, or kill a witness who knows enough, if he has the means.
 

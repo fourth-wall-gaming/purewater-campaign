@@ -13,7 +13,7 @@ sites:
   - {text: "The Northern Isles", x: 0.48, y: 0.86, num: ne, note: "Villas, gardens and shunned isles"}
   - {text: "Lost Isle", x: 0.55, y: 0.82, num: ne, note: "The Grey Rains; the Mermaid's Court beneath"}
   - {text: "The Lady's Isle", x: 0.5, y: 0.5, num: ne, note: "The Order's; nobody lands"}
-  - {text: "The eastern shore", x: 0.58, y: 0.75, num: ne, note: "Reeds and alder carr; Randall's inlet"}
+  - {text: "The eastern shore", x: 0.58, y: 0.75, num: ne, note: "Reeds and alder carr; the fowler's hide in its inlet"}
   - {text: "The east arm", x: 0.75, y: 0.62, num: ne, note: "To Hythe; Sedge Staithe in the reeds"}
   - {text: "Bell Reed", x: 0.57, y: 0.58, num: ne, note: "Nera Quill's landing; the sagging stage"}
   - {text: "White Shingle", x: 0.52, y: 0.4, num: ne, note: "Garr Hew's harpoon beach"}
