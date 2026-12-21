@@ -143,8 +143,7 @@
   "extras": {
     "gender": "female",
     "heritage": "Half-merfolk (secret)",
-    "class": "Information broker (Rogue-flavored)",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (broker / wary ally)",
     "role": "Proprietor of The Siren's Call -- part high-end pleasure house, part information market. Hidden half-merfolk who built an information empire to protect waterfolk living secretly among humans.",
     "tells": "Faint scales at the hairline, slightly webbed fingers, water-reflecting eyes; can hold her breath unnaturally long (Swim 90).",
@@ -152,7 +151,8 @@
     "magic_tradition": "Folk Magic (water-themed) -- light innate gift from her merfolk blood, NOT a trained arcane caster. Suggested spells: Witch Sight, Mystic Vision (water), Calm Water, Breathe (self).",
     "disposition": "Cautious with new arrivals; conflicted between profit and protecting water magic from the Baron's corruption.",
     "source": "GM-authored from source lore (The Information Broker)",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "career": "Information broker (Rogue-flavored)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

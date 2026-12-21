@@ -156,9 +156,9 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Rogue/Thief",
+    "class": "Rogue",
     "tattoo": "small crow on the back of the right hand",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (crime lord / reluctant ally)",
     "role": "Leader of Purewater's criminal underworld -- canal smuggling, gambling dens, protection rackets. Wiry and unremarkable, blends into any crowd.",
     "code": "Keeps his code: no killing canal folk (Lullwater and Shoals), no harming their children, nothing done to the Lady's water that low-born people would feel is wrong. High-born places are fair game within that limit; everyone else is on the menu.",
@@ -166,7 +166,18 @@
     "arc": "Initially opportunistic about the Baron's arrival; grows alarmed as the Dragon Knights wreck the established equilibrium -- may become a reluctant ally.",
     "magic_tradition": null,
     "source": "GM-authored from source lore (Criminal Underground Leader)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "class_note": "Rogue/Thief",
+    "rank": 2,
+    "rank_title": "Thief",
+    "abilities": [
+      "Climb Walls -- unburdened and in light armour or less, climbing is one grade easier and ignores the armour penalty to movement",
+      "Hide in Shadows -- in shadow, Perception to spot them is one grade harder",
+      "Sneak Attack -- from outside the victim's field of vision with a small or medium weapon (or ranged within 30 feet): Choose Location free; to head, chest or abdomen, Bypass Armor and Maximize Damage need no critical; +1d2 melee damage",
+      "Subterfuge -- Lockpicking, Mechanisms and Sleight one grade easier",
+      "Sharp Eyed -- Perception for sight is one grade easier",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

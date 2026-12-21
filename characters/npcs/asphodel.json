@@ -142,15 +142,15 @@
   "spells": null,
   "extras": {
     "gender": "female",
-    "class": "Courtesan (noncombatant)",
     "house": "The Promise of Heaven (Pearl) -- the brothel where [[randall]] was raised",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (Randall's confidante / informant)",
     "role": "A working girl at the Promise of Heaven and Randall's lifelong friend -- trusted 'as brother and sister'. His best information source on the Pearl Quay; relays the girls' intelligence on the Baron's manor (and introduces Mariarta to brief him).",
     "magic_tradition": null,
     "correction_note": "Recast from an earlier mistaken 'Rogue/Thief in Randall's crew' kit. Per the novelization she is a courtesan at the Promise of Heaven, not a thief; social/empathic skills, not stealth/sleight.",
     "source": "Novelization (And then the Dragons Came, ch. 8 & 13) -- canonical named character",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "career": "Courtesan (noncombatant)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

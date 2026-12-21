@@ -3,8 +3,8 @@
   "name": "Oren Vey",
   "type": "npc",
   "status": "active",
-  "description": "Established independent master of divination, illusion and old texts, resident at the House of Small Windows on High Isle. Private library and patronage support a pursuit of a vanished magician\u2019s dispersed library. Has limited professional exchanges with Hesper; does not know Hesper\u2019s private allegiance. No Crown office.",
-  "narrative": "Established independent master of divination, illusion and old texts, resident at the House of Small Windows on High Isle. Private library and patronage support a pursuit of a vanished magician\u2019s dispersed library. Has limited professional exchanges with Hesper; does not know Hesper\u2019s private allegiance. No Crown office.",
+  "description": "Established independent master of divination, illusion and old texts, resident at the House of Small Windows on High Isle. Private library and patronage support a pursuit of a vanished magician’s dispersed library. Has limited professional exchanges with Hesper; does not know Hesper’s private allegiance. No Crown office.",
+  "narrative": "Established independent master of divination, illusion and old texts, resident at the House of Small Windows on High Isle. Private library and patronage support a pursuit of a vanished magician’s dispersed library. Has limited professional exchanges with Hesper; does not know Hesper’s private allegiance. No Crown office.",
   "characteristics": {
     "STR": 8,
     "CON": 11,
@@ -209,7 +209,7 @@
     },
     "score": {
       "want": "Have visiting scholars entrust rare material to his care.",
-      "ought": "Return another person\u2019s property when asked, even if he could preserve it better.",
+      "ought": "Return another person’s property when asked, even if he could preserve it better.",
       "driver": "Fear that the most important work of his life will leave his reach.",
       "stated_reason": "Good scholarship needs dry rooms and responsible custodians.",
       "focus": "prevention",
@@ -227,7 +227,15 @@
     },
     "pronouns": "he/him",
     "gender": "male",
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier",
+      "Mental Strength II -- Mental Strength twice a day",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "actor_notes": "LOOKS: elderly man in a pale grey coat, ink at a cuff, silver-mounted spectacles. CORE: a hospitable collector who believes access to knowledge depends on someone keeping it safe. NATURE: sociable with scholars, patient with questions, pleased by an exact observation. WOUND: discoveries which were lost because he could not obtain them in time. WANTS: useful exchanges without losing custody of what he already has. PRESSURE: formality replaces warmth; he protects his own property and retreats before risking his life. KEY: register is cultivated and conversational; he does not enumerate or issue military commands.",
   "fatigue": "Fresh",

@@ -167,11 +167,16 @@
     "gender": "male",
     "class": "Fighter",
     "real_name": "Gabriel (birth name; 'Cailan' is the Baron's title for him)",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (tragic antagonist)",
     "role": "Baron Hanzo's tournament champion; Gardwen's younger brother, kidnapped as a child ~10 years ago and possessed by the bound spirit Thuban Eta.",
     "possession": "Shares his mind with [[thuban-eta]]. Eyes shift human<->reptilian under full possession; experiences moments of clarity between possessions; fragmented dual consciousness.",
     "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Spear) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Spear) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "Skirmishing -- ranged attack while running (not sprinting), capped by Athletics",
+      "Weapon Specialization (Shortbow) -- a further specialization",
       "Ancient dragon-knight fighting techniques (from Thuban's memories)",
       "Unnatural precision with bow and spear",
       "Minor fire abilities (channeled through the binding)"
@@ -180,7 +185,10 @@
     "vulnerability": "Weakening or removing the binding locket / Thuban's remains can free him; appeals to his true identity ('Gabriel') can surface clarity.",
     "magic_tradition": "None of his own; fire is the Baron's grafted gift via the binding.",
     "source": "GM-authored from source lore (Key Supporting Characters)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "specialization": "Spear",
+    "rank": 2,
+    "rank_title": "Fighter"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

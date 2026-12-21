@@ -168,10 +168,9 @@
   "extras": {
     "gender": "male",
     "age": "~22",
-    "class": "Noble / Governor (would-be reformer)",
     "title": "Prince Emeric, Governor of Purewater",
     "relationship": "Nephew of [[King Ostmar]] of Thornmere; sent to govern Purewater as his first royal posting.",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (official authority / honest-but-naive)",
     "role": "The capital's appointed ruler of Purewater -- young, intelligent, idealistic, and entirely out of his depth. Steered by the Harbor Masters and merchant princes, read effortlessly by [[marisette]] and [[ravella]], and charmed by [[hanzo-di-teufel]], who exploits his royal cover. A genuine opportunity for the party if they can reach him -- and a liability, since the truth could get him killed.",
     "strengths_weaknesses": "Strong: statecraft, law, history, courtesy, oratory, honest judgment (book-smart). Weak: Streetwise 20, Deceit 35, Insight 48 -- he cannot read a con or a courtier's lie, and the city's players know it.",
@@ -183,7 +182,8 @@
     ],
     "magic_tradition": null,
     "source": "GM-authored per direction (local prince-governor; the Purewater analog of Zorastor's Prince Kadith)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "career": "Noble / Governor (would-be reformer)"
   },
   "fatigue": "Fresh",
   "luck_current": 3,

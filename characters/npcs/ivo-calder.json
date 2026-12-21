@@ -152,7 +152,15 @@
   },
   "extras": {
     "gender": "male",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "class": "Magic-User",
+    "rank": 1,
+    "rank_title": "Journeyman",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Weapon Precision -- Damage Modifier from STR+DEX with small weapons, capped by the weapon's die"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 3,

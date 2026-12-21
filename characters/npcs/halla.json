@@ -216,7 +216,7 @@
   ],
   "extras": {
     "race": "dwarf",
-    "class": "fighter",
+    "class": "Fighter",
     "rank": 2,
     "rank_title": "Fighter",
     "pronouns": "he/him",
@@ -288,7 +288,16 @@
       "refusal_conduct": "Remote citadel: an appeal would take weeks. Young Halla argued and refused point blank; he now believes he could have handled the challenge better.",
       "referees_offered": "Purewater employers; player named Marga, likely established Marda Blackwater but exact identity to confirm when contacting, not automatically treated as a new person."
     },
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class_note": "fighter",
+    "specialization": "Battleaxe",
+    "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Battleaxe) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Battleaxe) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "Forceful Strike -- take one grade harder on the next melee attack to raise Damage Modifier two grades",
+      "Sweeping Strike -- one melee attack roll against two targets in reach, once a Round"
+    ]
   },
   "actor_notes": "Halla -- Non-Player Character in this game (he was a player character in the s1 runs).\nLOOKS: A broad dwarf in worn chain, a battleaxe on his back and a round shield slung, canal-water on his boots.\nCORE: An honest soldier who was called a thief by his own commander, and has spent the years since making sure nobody can say it again.\nNATURE: Kind, plain, slow to anger and very hard to move once he has decided. Keeps his word to the letter, including to people he dislikes.\nWOUND: The false accusation that drove him out of his citadel. The inquiry cleared him, and almost nobody heard.\nWANTS: To owe nothing to anybody. He owes Crowbill for the silver planted in his sister Dagna's yard, and he has entered the Single Combat to win the purse that pays it off.\nPRESSURE: Puts himself between the danger and whoever cannot defend themselves, and stays there.\nPLAY HIM: through what he does, in few words. His thread is the agenda 'Owe nothing to anyone'.",
   "fatigue": "Fresh",

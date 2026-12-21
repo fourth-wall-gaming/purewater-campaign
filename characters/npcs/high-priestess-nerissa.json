@@ -15,7 +15,7 @@
     "CHA": 16
   },
   "attributes": {
-    "action_points": 3,
+    "action_points": 4,
     "damage_modifier": "+0",
     "experience_modifier": 1,
     "healing_rate": 2,
@@ -28,17 +28,17 @@
     "Athletics": 42,
     "Boating": 55,
     "Brawn": 35,
-    "Channel": 92,
+    "Channel": 110,
     "Customs": 75,
     "Deceit": 40,
-    "Devotion": 92,
+    "Devotion": 110,
     "Endurance": 58,
     "Evade": 48,
     "Folk Magic (Casting)": 60,
     "Influence": 78,
     "Insight": 80,
     "Locale": 65,
-    "Lore (Theology, Lake Lady)": 88,
+    "Lore (Theology, Lake Lady)": 110,
     "Lore (Water spirits)": 80,
     "Native Tongue": 72,
     "Oratory": 78,
@@ -47,7 +47,7 @@
     "Sing": 68,
     "Swim": 75,
     "Unarmed": 35,
-    "Willpower": 85
+    "Willpower": 90
   },
   "hit_locations": [
     {
@@ -150,7 +150,6 @@
       "Cure Serious Wounds",
       "Detect Evil",
       "Detect Magic",
-      "Dry",
       "Heal",
       "Hold Person",
       "Light",
@@ -168,7 +167,7 @@
     "gender": "female",
     "class": "Cleric",
     "deity": "The Lake Lady",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (patron / quest-giver)",
     "role": "High Priestess at the Temple of the Lake Lady. Middle-aged, silver-streaked dark hair, blue-green robes that ripple like water when she moves.",
     "constraint": "Bound by temple law: cannot directly intervene unless sacred sites are threatened -- she needs the PCs as agents. Provides spiritual support, ritual knowledge, and water-magic countermeasures. Tracking rising corruption since the Baron's arrival.",
@@ -177,7 +176,18 @@
     "magic_rank": 4,
     "spell_access": "CFI cleric, Rank 4: access to every cleric spell of that Rank or below. \"memorized\" is what is currently prayed for, not what she can have.",
     "magic": "The rites, her sensing of the Lady's waters, and the doctrine that the Order has never had possession magic are all one power: magic/powers/the-rites-of-the-lady. Read it before playing her doing anything magical.",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "rank": 4,
+    "rank_title": "High Priest",
+    "abilities": [
+      "Spellcaster -- Divine spells of their Rank or below, cast with Channel; armour does not hinder",
+      "Starting Spells -- may pray for any cleric spell of their Rank or below when memorizing",
+      "Turn Undead -- drive undead away by faith",
+      "Mental Strength I -- once a day, Willpower against mind-affecting magic two grades easier; disbelieve illusions one grade easier",
+      "Mental Strength II -- Mental Strength twice a day",
+      "Mental Strength III -- Mental Strength three times a day",
+      "Extra Turning -- Turn twice as often between rests"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

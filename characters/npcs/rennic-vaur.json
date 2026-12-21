@@ -3,7 +3,7 @@
   "name": "Rennic Vaur",
   "type": "npc",
   "status": "active",
-  "description": "Nimras\u2019s former teacher and experienced mage hunter. Retained an entrusted binding manuscript beyond its loan to help disable a living-caster hunt. Affectionate, practical, independent. Selected Glass Hounds setup supersedes the rejected survey purpose.",
+  "description": "Nimras’s former teacher and experienced mage hunter. Retained an entrusted binding manuscript beyond its loan to help disable a living-caster hunt. Affectionate, practical, independent. Selected Glass Hounds setup supersedes the rejected survey purpose.",
   "narrative": "Former teacher of Nimras and experienced mage hunter. Retained the fellowship manuscript beyond his loan to assist Kest in disabling hunting constructs; motive does not excuse breach. No water-survey purpose, possession or compulsory betrayal.",
   "characteristics": {
     "STR": 10,
@@ -116,7 +116,7 @@
     "Weathered travelling coat",
     "Staff",
     "Satchel (manuscript returned to fellowship)",
-    "Kest\u2019s appeal letter"
+    "Kest’s appeal letter"
   ],
   "passions": {},
   "combat_styles": {},
@@ -195,7 +195,7 @@
     "score": {
       "want": "Stop the conversion of salvage constructs into mage hunters",
       "ought": "Return the fellowship manuscript when recalled",
-      "driver": "Make his experience useful beyond other people\u2019s errands",
+      "driver": "Make his experience useful beyond other people’s errands",
       "stated_reason": "Stop the conversion of salvage constructs into mage hunters",
       "focus": "promotion",
       "tactics": [
@@ -211,7 +211,14 @@
     },
     "pronouns": "he/him",
     "gender": "male",
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "actor_notes": "LOOKS: lean middle-aged traveller, close-cropped grey hair, repaired coat. CORE: practical affectionate teacher who acts before asking permission. WANTS: help Kest stop dangerous conversion, then settle fellowship obligations. PRESSURE: terse, seeks real exits. KEY: plain irreverent answers, no riddles or water-survey explanations.",
   "fatigue": "Fresh",

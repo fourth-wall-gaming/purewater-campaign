@@ -34,7 +34,7 @@
     "Customs": 62,
     "Deceit": 80,
     "Influence": 80,
-    "Insight": 85,
+    "Insight": 90,
     "Locale": 55,
     "Native Tongue": 70,
     "Perception": 78,
@@ -157,7 +157,6 @@
     "arcane": [
       "Charm Person",
       "Chill",
-      "Command",
       "Darkness",
       "Detect Magic",
       "Dispel Magic",
@@ -173,17 +172,16 @@
       "Shield",
       "Sleep",
       "Slow",
-      "Witchsight",
       "Wizard Sight"
     ]
   },
   "extras": {
     "gender": "neither",
-    "class": "Magic-User (sorcerer); secret agent",
+    "class": "Magic-User",
     "renamed_from": "Lythande -- a Thieves' World / Sanctuary throwback (a Blue Star adept) in the Zorastor draft. Renamed Hesper and fully reconceived: no brow-star, no borrowed order (the 'Order of the Blue Star' was itself a Thieves' World holdover and is now the King's Assay), no fatal personal secret. Now a deep-cover agent of an original benevolent order, the Quiet Hand.",
     "order": "[[The Quiet Hand]] -- a secret, centuries-old fellowship that works unseen for the good of the world. Hesper is its one 'finger' in Purewater. NOT [[The King's Assay]] (the Crown inspectorate that warranted Conall) -- the two are unrelated.",
     "cover": "Marisette's cold, dangerous mage-enforcer in the Pearl. The menace is a deliberate costume; the listening post beside Marisette is the real prize.",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (secret patron / wild card who reads as a threat)",
     "role": "Publicly: [[marisette]]'s arcane enforcer, who felled [[conall]] and [[randall]] with a word and dragged them to the catacombs over Emmeralda's carving. Truly: a Quiet Hand agent who took control of a dangerous night to get the truth and secure the soul-knife, and who has been watching [[hanzo-di-teufel]] for years.",
     "manner": "Quiet, watchful, unsettling -- by design. Speaks little; means all of it; cannot be bought or frightened. Behind the stillness, an old patient kindness that never shows.",
@@ -191,7 +189,17 @@
     "magic_tradition": "Arcane Casting (CFI Magic-User), master tier -- Arcane Casting 100, Invocation 92, Willpower 95. Favors knowing and moving unseen: scrying, sending, disguise, compulsion, sleep/stun by command word, mist and cold, wards -- force is the last tool reached for.",
     "source": "Novelization (And then the Dragons Came) -- the star-marked mage at Marisette's side; fully reconceived per GM direction as an agent of the new benevolent espionage order, the Quiet Hand.",
     "pronouns": "they/them",
-    "gender_note": "Hesper is not a man and not a woman. This is a fact about Hesper, not a secret being kept, and it is not a disguise, a curse, or a reveal waiting to happen. Deliberately NOT the Lythande device it replaced: there is no hidden sex to be uncovered and no plot hangs on it. Purewater does not know and has never asked; Marisette has employed them twenty years and could not tell you."
+    "gender_note": "Hesper is not a man and not a woman. This is a fact about Hesper, not a secret being kept, and it is not a disguise, a curse, or a reveal waiting to happen. Deliberately NOT the Lythande device it replaced: there is no hidden sex to be uncovered and no plot hangs on it. Purewater does not know and has never asked; Marisette has employed them twenty years and could not tell you.",
+    "class_note": "Magic-User (sorcerer); secret agent",
+    "rank": 3,
+    "rank_title": "Adept Mage",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Ranged Touch (Hold Person) -- a chosen Touch spell reaches 30 feet, memorized one Rank higher",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

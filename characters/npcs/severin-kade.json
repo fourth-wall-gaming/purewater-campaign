@@ -36,7 +36,7 @@
     "Evade": 40,
     "First Aid": 29,
     "Influence": 24,
-    "Insight": 60,
+    "Insight": 70,
     "Locale": 34,
     "Perception": 55,
     "Ride": 29,
@@ -44,12 +44,12 @@
     "Stealth": 29,
     "Swim": 21,
     "Unarmed": 22,
-    "Willpower": 80,
+    "Willpower": 90,
     "Customs": 74,
     "Native Tongue": 69,
-    "Lore (Draconic)": 75,
-    "Arcane Casting": 80,
-    "Arcane Knowledge": 75
+    "Lore (Draconic)": 90,
+    "Arcane Casting": 90,
+    "Arcane Knowledge": 90
   },
   "hit_locations": [
     {
@@ -165,7 +165,17 @@
   },
   "powers": null,
   "extras": {
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class": "Magic-User",
+    "rank": 3,
+    "rank_title": "Adept Mage",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "actor_notes": "LOOKS: thirties, burn-scarred hands, ruined fine cuffs. CORE: a fire-binder who believes the age of dragons can be made to come back and that the deaths are the cost of method. NATURE: polite, curious, utterly without pity. WANTS: one surviving vessel. PRESSURE: fights with fire workings in the gallery; flees by the outflow if the working is lost. Prepare his CFI spells before any fight. VOICE: soft capital accent, precise, explains.",
   "fatigue": "Fresh",

@@ -12,7 +12,7 @@
     "DEX": 13,
     "INT": 17,
     "POW": 17,
-    "CHA": 16
+    "CHA": 17
   },
   "attributes": {
     "action_points": 3,
@@ -38,7 +38,7 @@
     "Drive": 30,
     "First Aid": 30,
     "Influence": 92,
-    "Insight": 84,
+    "Insight": 90,
     "Locale": 34,
     "Native Tongue": 73,
     "Perception": 74,
@@ -47,7 +47,7 @@
     "Stealth": 50,
     "Swim": 24,
     "Unarmed": 46,
-    "Arcane Casting": 88,
+    "Arcane Casting": 90,
     "Arcane Knowledge": 80
   },
   "hit_locations": [
@@ -171,7 +171,10 @@
       "Mage Lock",
       "Read Magic",
       "Shield",
-      "Sleep"
+      "Sleep",
+      "Lightning Bolt",
+      "Wall of Fire/Circle of Fire",
+      "Charm Monster"
     ]
   },
   "extras": {
@@ -179,8 +182,8 @@
     "culture": "Civilized",
     "frame": "Heavy",
     "class": "Magic-User",
-    "class_note": "Arcane sorcerer / fire demonologist; high-rank master caster (effectively Rank 3-4 Mage given his 18-spell breadth incl. Lightning Bolt, Wall of Fire, Charm Monster, Hold Person).",
-    "game_system": "Classic Fantasy",
+    "class_note": "Arcane sorcerer and fire demonologist; Rank 3 Adept Mage (Willpower 94, Influence 92, Arcane Casting 90, Insight 90). His power over people is charm and talk (CHA 17, Deceit 93, Influence 92), and over spirits The Binding and Spirit Walk (see powers).",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (primary antagonist)",
     "role": "Main villain -- Baron of the borderlands and head of the Awake the Dragon Movement, answerable to nobody; fire magic, demonology, spirit-binding possession rituals, Spirit Walk; ultimate aim: depose the King and rule Thornmere as a man.",
     "magic_tradition": "Arcane Magic",
@@ -190,7 +193,16 @@
     "lore_items": "Demonologist's soul-knife bearing the sigil of Aun, the Dragon (binds spirits to victims' flesh) -- per setting lore; not on the Roll20 weapon list",
     "sheet_cleanup_note": "On the Roll20 sheet Arcane Casting & Arcane Knowledge were left at 0 (unusable for the villain sorcerer) -- supplied working values (Casting 88, Knowledge 80); GM adjust as desired. Excluded as artifacts: a stray 'Animism' tradition (rank 1) and the 0-value 'Trance'/'false' professional skills. No weapons were entered on the sheet.",
     "source": "Roll20 Classic Fantasy character sheet (And then the Dragons Came campaign)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "rank": 3,
+    "rank_title": "Adept Mage",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier",
+      "Mental Strength II -- Mental Strength twice a day",
+      "Characteristic Increase (CHA) -- +1 to a Characteristic, within racial maximum"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 6,

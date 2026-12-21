@@ -182,7 +182,7 @@
     "Know a thing before acting on it": 55
   },
   "combat_styles": {
-    "Fighter (all weapons, all shields)": 82
+    "Investigator (rapier, buckler, short bow)": 82
   },
   "spells": {
     "arcane": [
@@ -195,7 +195,7 @@
       "Glamour",
       "Illusion",
       "Invisibility",
-      "Invisibility, 10 ft. Radius",
+      "Invisibility, 10 ft. radius",
       "Knock",
       "Light",
       "Locate Object",
@@ -203,8 +203,7 @@
       "Magic Mouth",
       "Mirror Image",
       "Protection",
-      "Read Magic",
-      "Witchsight"
+      "Read Magic"
     ]
   },
   "extras": {
@@ -212,8 +211,8 @@
     "frame": "Medium",
     "class": "Magic-User",
     "rank": 2,
-    "class_note": "Flat Magic-User (Rank 2 Mage; 6 mage class skills at 70%+, Arcane Casting 73, 26 arcane spells) per operator. He retains strong martial training (combat style Fighter 82, all weapons/shields) but is classed as a straight Magic-User, not a multiclass. Mage caveat: cannot cast arcane spells while wearing armor or using a shield.",
-    "game_system": "Classic Fantasy",
+    "class_note": "Fighter / Magic-User: Rank 2 Mage (Arcane Casting 73, Arcane Knowledge 72) and Rank 1 Warrior through his Assay investigator's training (Investigator style 82, specialised in the rapier). Classes are not exclusive in this campaign.",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character",
     "magic_tradition": "Arcane Magic",
     "magic_rank": 2,
@@ -281,7 +280,22 @@
       }
     },
     "assay_marks": "Warrant (sealed, renewed yearly); thumb-ring of assay silver struck with his own mark; and his steel punch. Losing the punch would be a professional catastrophe -- with it, anything can be licensed, and the Register will back it until the fraud is found.",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "rank_title": "Mage",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Rapier) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Weapon Precision -- Damage Modifier from STR+DEX with small weapons, capped by the weapon's die"
+    ],
+    "specialization": "Rapier",
+    "second_class": {
+      "class": "Fighter",
+      "rank": 1,
+      "rank_title": "Warrior"
+    }
   },
   "fatigue": "Fresh",
   "luck_current": 3,

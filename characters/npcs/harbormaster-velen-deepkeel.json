@@ -151,14 +151,14 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Administrator (former sailor)",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (faction leader)",
     "role": "Harbormaster and head of the Harbor Masters -- stern, weathered older man, forty years in service, meticulous and traditional, resistant to corruption at least in his public persona.",
     "faction": "Harbor Masters -- strong ties to the Governor, council, and wealthy merchants; uneasy arrangement with Crowbill (officially oppose, secretly facilitate smuggling for a price); contemptuous of the Dredgers; cautiously watching the Baron, seeing both threat and opportunity.",
     "magic_tradition": null,
     "source": "GM-authored from source lore (purewater-organizations.md, The Harbor Masters)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "career": "Administrator (former sailor)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

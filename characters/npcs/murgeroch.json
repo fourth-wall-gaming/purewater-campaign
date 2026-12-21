@@ -175,14 +175,23 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Fighter (squire)",
-    "game_system": "Classic Fantasy",
+    "class": "Fighter",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (Temerach's squire / go-between)",
     "role": "Squire to [[temerach-nebulo]], the Lakelady's Javelin. Carries her messages, screens her meetings, tends her horse and gear, and watches the road for ambush. The discreet, competent face the party usually deals with before reaching Temerach herself.",
     "manner": "Steady, loyal, professional; quick enough to laugh at Conall's antics but disciplined enough to catch himself.",
     "magic_tradition": null,
     "source": "Novelization (And then the Dragons Came) -- 'Murgeroch, her squire'.",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "class_note": "Fighter (squire)",
+    "specialization": "Longsword",
+    "rank": 1,
+    "rank_title": "Warrior",
+    "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Longsword) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Mounted Combat -- combat skills not capped by Ride, no penalty to a mounted charge, ignore the first penalty grade on Ride in combat"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

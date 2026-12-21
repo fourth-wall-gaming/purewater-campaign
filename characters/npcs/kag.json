@@ -16,7 +16,7 @@
     "CHA": 5
   },
   "attributes": {
-    "action_points": 4,
+    "action_points": 3,
     "damage_modifier": "+1d6",
     "experience_modifier": -1,
     "healing_rate": 3,
@@ -192,17 +192,18 @@
     "culture": "Civilized (raised among humans)",
     "class": "Rogue",
     "rank": 2,
-    "title": "Thief",
     "game_system": "Classic Fantasy Imperative",
     "guild": "Crowbill's -- sworn, dues paid, a cut of every sanctioned job",
     "abilities": [
-      "Climb Walls -- ignore 1 grade on Athletics to climb, unburdened and in light armor or less",
-      "Hide in Shadows -- in shadow, Perception rolls to spot her are 1 grade harder",
-      "Sneak Attack -- from outside the victim's field of vision: Choose Location free, +1d2 at Rank 2, and Bypass Armor / Maximize Damage need no critical",
+      "Climb Walls -- unburdened and in light armour or less, climbing is one grade easier and ignores the armour penalty to movement",
+      "Hide in Shadows -- in shadow, Perception to spot them is one grade harder",
+      "Sneak Attack -- from outside the victim's field of vision with a small or medium weapon (or ranged within 30 feet): Choose Location free; to head, chest or abdomen, Bypass Armor and Maximize Damage need no critical; +1d2 melee damage",
       "Subterfuge -- Lockpicking, Mechanisms and Sleight one grade easier",
-      "GREAT HEARING (Rank 1, chosen) -- all Perception rolls that pertain to hearing are one Difficulty Grade easier",
+      "Great Hearing -- Perception for hearing is one grade easier",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck",
       "Darkvision (half-orc) -- 60 ft; dim light reads as bright, darkness as dim",
       "Literate -- raised among humans, so she reads and writes Common"
-    ]
+    ],
+    "rank_title": "Thief"
   }
 }

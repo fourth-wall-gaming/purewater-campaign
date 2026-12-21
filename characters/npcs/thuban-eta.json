@@ -15,7 +15,7 @@
     "CHA": 15
   },
   "attributes": {
-    "action_points": 3,
+    "action_points": 4,
     "damage_modifier": "+1d2",
     "experience_modifier": 1,
     "healing_rate": 3,
@@ -34,10 +34,10 @@
     "Perception": 80,
     "Native Tongue (ancient)": 70,
     "Lore (Dragon Kings era)": 98,
-    "Lore (Strategy & Tactics)": 95,
+    "Lore (Strategy & Tactics)": 110,
     "Lore (Draconic ritual)": 80,
-    "Unarmed": 96,
-    "Ride": 80,
+    "Unarmed": 110,
+    "Ride": 90,
     "Oratory": 75,
     "Customs (ancient codes)": 85
   },
@@ -132,9 +132,9 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Spirit (former Fighter / war-leader)",
+    "class": "Fighter",
     "entity_type": "bound spirit",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (bound spirit / potential ally)",
     "role": "Ancient dragon-knight spirit and tactical genius, betrayed and slain ages past, forcibly bound by Baron Hanzo's ritual into the body of Cailan/Gabriel.",
     "mechanics": "Has no body of his own; expresses STR/CON/SIZ/DEX through his host [[cailan]]. His own potent stats are INT 18, POW 18, Willpower 95 -- the will the Baron must overpower to maintain control. Use his Lore/Tactics/Willpower in social and ritual scenes; use Cailan's locations/combat in physical ones.",
@@ -143,7 +143,22 @@
     "magic_tradition": "Ancient draconic / martial spirit -- not a spellcaster in the modern traditions.",
     "source": "GM-authored from source lore (The Bound Spirit)",
     "pronouns": "he/him",
-    "stat_note": "A bound spirit. He fights through his host's body (see Cailan) and uses the host's hit locations and armour; his own sheet is for Spirit Combat and for the moments he is spoken to."
+    "stat_note": "A bound spirit. He fights through his host's body (see Cailan) and uses the host's hit locations and armour; his own sheet is for Spirit Combat and for the moments he is spoken to.",
+    "class_note": "Spirit (former Fighter / war-leader)",
+    "specialization": "Spear",
+    "rank": 4,
+    "rank_title": "Champion",
+    "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Spear) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Spear) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "High Master (Spear) -- melee: riposte after a successful Parry, weapon a size larger to parry; ranged: Marksman within Close Range",
+      "Grand Master (Spear) -- melee: a further step of Damage Modifier; ranged: reload a further point faster",
+      "Forceful Strike -- take one grade harder on the next melee attack to raise Damage Modifier two grades",
+      "Sweeping Strike -- one melee attack roll against two targets in reach, once a Round",
+      "Greater Sweeping Strike -- Sweeping Strike against every enemy in reach, once a Round",
+      "Greater Brute Strength -- Brute Strength twice a day, the first use costing no Fatigue"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

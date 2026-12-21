@@ -15,7 +15,7 @@
     "CHA": 12
   },
   "attributes": {
-    "action_points": 2,
+    "action_points": 3,
     "damage_modifier": "+1d4",
     "experience_modifier": 0,
     "healing_rate": 2,
@@ -197,7 +197,7 @@
     "species": "Elf",
     "culture": "Civilized",
     "class": "Fighter",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character",
     "epithet": "the Lakelady's Javelin",
     "organization": "Swords of the Lake (elite knightly order); Crown intelligence service, sent from Caldreth",
@@ -209,7 +209,19 @@
     "source": "Roll20 Classic Fantasy character sheet (And then the Dragons Came campaign)",
     "power_note": "Intentionally high-powered elite NPC knight; skills restored to the original sheet values per operator. The only removed material is magic (see data_cleanup_note).",
     "gender": "female",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "specialization": "Longbow",
+    "rank": 3,
+    "rank_title": "Hero",
+    "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Longbow) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Longbow) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "High Master (Longbow) -- melee: riposte after a successful Parry, weapon a size larger to parry; ranged: Marksman within Close Range",
+      "Skirmishing -- ranged attack while running (not sprinting), capped by Athletics",
+      "Weapon Specialization (Longsword) -- a further specialization",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 3,

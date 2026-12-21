@@ -205,18 +205,18 @@
     "culture": "Civilized",
     "frame": "Medium",
     "gender": "male",
-    "class": "Rogue (Thief)",
+    "class": "Rogue",
     "rank": 2,
-    "class_note": "Defining Thief skill set: combat style Thief 75, Deceit 75, Stealth 72, Sleight 71, Lockpicking 69, Thieves' Cant 69, Athletics 70. ~5 rogue class skills at 70%+ -> roughly Rogue Rank 2 (Thief); confirm against the Rogue class-skill list if exact rank matters.",
-    "game_system": "Classic Fantasy",
+    "class_note": "Rank 2 Thief: Rogue class skills at 70%+ include Combat Skill 75, Deceit 75, Stealth 72, Sleight 71 and Athletics 70. Not sworn to a thieves' guild, so no Read Languages.",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character",
     "magic_tradition": null,
     "abilities": [
-      "Artful Dodger -- 1 extra Action Point (parry/evade); may use Evade to dodge a melee attack without falling prone (only fall prone on a failure)",
-      "Backstab -- may use 'Kill Silently' with surprise",
-      "Climb Walls -- ignore 1 grade of difficulty on Athletics to climb",
-      "Hide in Shadows -- Perception rolls to spot him are one grade harder",
-      "Read Languages"
+      "Climb Walls -- unburdened and in light armour or less, climbing is one grade easier and ignores the armour penalty to movement",
+      "Hide in Shadows -- in shadow, Perception to spot them is one grade harder",
+      "Sneak Attack -- from outside the victim's field of vision with a small or medium weapon (or ranged within 30 feet): Choose Location free; to head, chest or abdomen, Bypass Armor and Maximize Damage need no critical; +1d2 melee damage",
+      "Subterfuge -- Lockpicking, Mechanisms and Sleight one grade easier",
+      "Artful Dodger -- unburdened and in light armour or less, Evade a melee attack without going prone; prone against a ranged attack only on a failure"
     ],
     "twin": "Conall (identical twin brother); both secretly sons of Baron Hanzo; uncanny resemblance to the Baron's son Santo",
     "gear": [
@@ -237,7 +237,8 @@
       "armor_penalty": -3
     },
     "source": "Roll20 Classic Fantasy character sheet (And then the Dragons Came campaign)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "rank_title": "Thief"
   },
   "fatigue": "Fresh",
   "luck_current": 2,
