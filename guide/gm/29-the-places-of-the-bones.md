@@ -7,7 +7,7 @@ through four places, and this chapter gives each one as an encounter location: w
 there and when, the quiet way and the loud way, and a map with every number keyed.
 They are laid out the way they were played the first time, in Gardwen's game, and each
 ends with what happened there. The scenario itself (the Baron's ride home, the forces,
-the acts and the rite) is in the campaign's *GM Guide: The Bones, a scenario*.
+the acts and the rite) is in the campaign's scenario guide for *The Bones*.
 
 All six maps are for the Games Master only.
 
