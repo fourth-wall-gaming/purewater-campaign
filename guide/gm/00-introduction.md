@@ -28,7 +28,7 @@ The book has four parts and two appendices.
 
 **Events and Story Structure** is the week, day by day: what happens if nobody interferes, how to run each scene when the characters are in the room, where the story bends when they push on it, and the three ways it can end. The Tourney is the hinge of a longer campaign. Two different worlds follow it, depending on whether the Baron gets what he came for, and *Afterwards* describes both, with the adventures that come next.
 
-**Beyond Purewater** is the rest of the realm: the roads out of the city, Ashwick and the March, the Lake and its far shores, Hythe and the Downs, each place described and mapped, and the adventures that happen out there. *The Bones* is the largest of them, and it is given whole, with the account of how it went the first time it was played.
+**Beyond Purewater** is the rest of the realm: the roads out of the city, Ashwick and the March, the Lake and its far shores, Hythe and the Downs, each place described and mapped, and the adventures that happen out there. *The Bones* is the largest of them, and it is given whole.
 
 **The Week at a Glance** is the one-page timetable and the clocks, for use at the table. **Statistics** has a full *Mythras* stat block for every person in the book.
 

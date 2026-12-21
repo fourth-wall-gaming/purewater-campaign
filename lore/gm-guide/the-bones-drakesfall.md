@@ -3,7 +3,7 @@ id: "myth-lore-the-bones-drakesfall"
 title: "The Bones, the places: Drakesfall"
 category: "gm-guide"
 visibility: "gm"
-summary: "GM only. Drakesfall as an encounter location, laid out the way it was played in Gardwen's game: the long grey shore, the poured black walls, the fused causeway running down under the Lake, the reed-beds that do not move with the wind, and where Gleinanion sings and the Rooted stand up. Keyed to the map sheet secrets/the-bones/drakesfall."
+summary: "GM only. Drakesfall as an encounter location: the long grey shore, the poured black walls, the fused causeway running down under the Lake, the reed-beds that do not move with the wind, and where Gleinanion sings and the Rooted stand up. Keyed to the map sheet secrets/the-bones/drakesfall."
 created_at: "2026-12-20T00:00:00"
 ---
 
@@ -111,13 +111,3 @@ and falls when it is used, and leaves a pale green ring on the skin.
 
 The veil on the thread starts that same night. The Baron walks, finds fog where the boy
 was, and knows it for what it is.
-
-## In Gardwen's game
-
-The party came out of the trees in the late afternoon of day 4. Gleinanion sang from
-the causeway's end until dark, and the Rooted stood up out of the reeds. The eldest
-touched Gardwen's temple, called her *little grove*, and named its price. Gardwen asked
-her brother. Gabriel agreed to go if she came too, and Gardwen offered both of them;
-Gleinanion made her ask what *finish* meant first. They took the shoots. That night the
-Baron's walk met the veil, and he stopped hunting and rode for home without sleeping,
-which put his column on the Emberhold road at dawn on day 5 instead of at night.

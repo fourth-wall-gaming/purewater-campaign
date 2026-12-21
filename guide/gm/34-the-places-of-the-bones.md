@@ -2,7 +2,7 @@
 
 # The Places of the Bones
 
-*The Bones* runs through four places: the Remade Grove, the Wildwood, Drakesfall and Emberhold. Each is given here as an encounter location, with who is there and when, the quiet way and the loud way, and its map with every number keyed. They are laid out the way they were played the first time, in Gardwen's game, and each ends with what happened there.
+*The Bones* runs through four places: the Remade Grove, the Wildwood, Drakesfall and Emberhold. Each is given here as an encounter location, with who is there and when, the quiet way and the loud way, and its map with every number keyed.
 
 All six maps are for the Games Master only.
 
@@ -26,7 +26,7 @@ All six maps are for the Games Master only.
 
 ### Adventure: The Unbound Dead
 
-*Prepared for Nimras, as the third of three adventures in* The Midnight Exchange *(the second is* The Ashwick Papers*, in* The North Road and Ashwick*). A contested expedition to a ruined chapel, ending in a release of the dead or a binding stopped half-made.*
+*The third of three adventures in* The Midnight Exchange *(the second is* The Ashwick Papers*, in* The North Road and Ashwick*). A contested expedition to a ruined chapel, ending in a release of the dead or a binding stopped half-made.*
 
 Near Drakesfall, inside a stone boundary at the forest's edge, stands the ruin of an estate chapel from the old empire. Its courtyard is sixty by forty feet, with a broken west wall, an intact south door and a stair to the roof. Inside, a twenty-foot descent leads to a crypt with two exits, where stone piers break every line of sight. The remains of the oath-keeper named in the Ash Register lie here.
 

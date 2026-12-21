@@ -32,7 +32,7 @@ The sheet *The Downs* (see *Hythe and the Downs Road*) covers this country too. 
 
 ## Adventure: The Road Beyond the Banners
 
-*Prepared for Hrill. A road to repair, a hospice to keep open, and a knight offering order for a price; it can be won by work and talk as well as by a fight.*
+*A road to repair, a hospice to keep open, and a knight offering order for a price; it can be won by work and talk as well as by a fight.*
 
 **The truth.** **Sir Aldren Vaust** (he/him) is a tall weathered knight in neatly mended mail and a plain red cloak, energetic and courteous, who believes order belongs to whoever has the nerve to impose it. Royal employers discarded him once. He holds a genuine repair licence for the road from the Wendlow reeve, and he offers the hill households something real: grain and a safer road. What he wants for it is exclusive control of Wind Stair, binding service pledges from the local people, and the removal of Serevan's teaching house from the pass. He also means to carry one stolen imperial funerary standard, in the chest on his wagon, to a restorationist collector beyond Hythe. The standard is not a weapon and no rite is planned for it here. His licence gives him no right to evict anybody or press anybody into service.
 

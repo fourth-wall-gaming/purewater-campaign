@@ -17,7 +17,7 @@ runs whether or not a player is there: the Baron rides home at +2/dawn, Corwin c
 +4/night, and the Baron is home at +5/night unless somebody slows him.
 
 - **The plan:** *GM Guide: The Bones, a scenario* (truth, price, forces, the Wildwood, three acts,
-  the rite, endings, Gardwen's game).
+  the rite, endings, running it).
 - **The places:** *The Bones, the places*, four entries (the Remade Grove, the Wildwood,
   Drakesfall, Emberhold), each keyed to its GM map sheets in `maps/secrets/the-bones/`.
 - **The Breakout** is the world it is written for. After the Quiet Room or the Burning, Thuban is

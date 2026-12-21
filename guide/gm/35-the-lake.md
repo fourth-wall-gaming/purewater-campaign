@@ -15,7 +15,7 @@ The sheet *The Lake* shows it from the Northern Isles to the middle reaches, wit
 - **Court retreats.** Several islets belong to court families as island villas, most of them minor houses or faded names, shuttered most of the year. A few have lights in the windows in summer.
 - **The shunned isles.** One, a scrap of rock just off the Tournament Ground, is said to be haunted. Another was claimed long ago by some water-power and is no longer quite part of the mortal city. A third sank within living memory and shows only rooftops and a drowned bell at low water. Boatmen know which channels not to take after dark.
 
-A narrow channel runs between the north shore of High Isle and the nearest of the isles. The big houses on the Hill have private water-stairs down to it with lanterns at their heads, and lacquered pleasure-boats tied at the stairs for going out to supper. In Tourney week the Company's day boats pull past on their way to the Vantt and back. Randall stole a supper-boat from one of these stairs at second bell on day 1 and rowed north through the gap between the watches.
+A narrow channel runs between the north shore of High Isle and the nearest of the isles. The big houses on the Hill have private water-stairs down to it with lanterns at their heads, and lacquered pleasure-boats tied at the stairs for going out to supper. In Tourney week the Company's day boats pull past on their way to the Vantt and back. At the change of the watch, about second bell, there is a gap of a quarter of an hour when no Company boat is on the water, and a supper-boat taken from a stair can be out among the isles before anyone misses it.
 
 ## Place: Lost Isle, the Grey Rains
 
@@ -37,7 +37,7 @@ The sheet *Lost Isle* is its plan. Numbers in this section are on it.
 
 **Who is there.** **The Mermaid's Court** keeps chambers beneath the Grey Rains: a hidden society of water-mages, humans, half-merfolk and the water-touched, with a Deep Council of seven and a leader called the Nacre whom few have met. They hate the Baron's fire and mean to take the city back one generation at a time. **Thessa Under-Reed**, a merfolk envoy of the Deep Council, receives visitors in the air chamber; entry needs an invitation or an earned way. She carries narrow mandates and cannot make treaties. She wants lasting surface promises about discharge, dredging and protected passages. **Orun Shell-of-Night**, an elder of the Council, opposes taking sacred things from drowned sites and giving away old routes, because he remembers surface bargains that failed. See *A City Built on Water* and the faction entry for the Court.
 
-**What it is for.** A place to hide a boat nobody will ever look for, a place to meet the Court, and a place where spirit-binders come for what lives in the weed. Randall set the stolen supper-boat adrift toward it on the morning of day 2, and it was never seen again.
+**What it is for.** A place to hide a boat nobody will ever look for, a place to meet the Court, and a place where spirit-binders come for what lives in the weed.
 
 ## Place: the Lady's Isle
 
@@ -45,7 +45,7 @@ The sheet *Lost Isle* is its plan. Numbers in this section are on it.
 
 ## Place: the eastern shore
 
-**4.** An hour's row north-east of the city, the Lake's eastern shore is a long low line of reed-beds and alder carr with no lights along it. The Downs rise behind it. See *Hythe and the Downs Road*, where Randall's journey begins in a reed inlet on this shore.
+**4.** An hour's row north-east of the city, the Lake's eastern shore is a long low line of reed-beds and alder carr with no lights along it. The Downs rise behind it. See *Hythe and the Downs Road*, which begins in a reed inlet on this shore.
 
 ## Place: the east arm
 
@@ -99,7 +99,7 @@ The sheet *Lost Isle* is its plan. Numbers in this section are on it.
 
 ## Adventure: The Long Shore
 
-*Prepared for Hrill. Exploration, risk on cold water, and a hunt to stop or settle. It can end without anybody being killed.*
+*Exploration, risk on cold water, and a hunt to stop or settle, for characters who want to see what lies up the Lake. It can end without anybody being killed.*
 
 **The truth.** Storms have narrowed the dependable supply landings on the upper Lake. A migrating reedback grazes the shallows, and its movements show safe seasonal passages that nobody has charted. **Garr Hew** wants its horn plates, which would fetch sixty silver and a name; he is jovial until he is contradicted, and he will endanger another boat to keep a hunt alive but wants to live. He has an eighteen-silver purse, a twenty-four-foot hunt boat, a crew of three (**Berrin Holt**, a practical bow hand; **Ula Marrick**, who rigs the harpoons; and her nervous younger brother **Dorr**), and two heavy harpoons. **Ilyen** protects the fishing and the enclave at Listening Reeds; outsiders and harpoons have made them distrustful. **Edda Vale** wants her supplies delivered and her crew and boat home.
 
@@ -115,7 +115,7 @@ The wider stake is Listening Reeds. Its records of the old empire's shore strong
 
 ## Adventure: The Crown's Last Light
 
-*Prepared for Hrill, to follow* The Long Shore *at Listening Reeds. A rescue, then a siege, with the Movement's first foothold on the Lake at stake.*
+*To follow* The Long Shore *at Listening Reeds, or to run on its own. A rescue, then a siege, with the Movement's first foothold on the Lake at stake.*
 
 **The truth.** **Dame Avel Veyr** (see *The North Road and Ashwick*) has spent her savings and recruited five paid soldiers to take Greywatch: its signal, its landing and its thirty days' stores, as a base for the old empire's return. Ser Caldus Vane recruited her into the Unbroken Crown and encouraged her; she chose the target, the money and the men. She will use lethal force against armed resistance and take prisoners as labour and leverage. Her five are **Enna Rusk** (crossbow), **Corl Hen**, **Venn Tal**, **Essa Gant** and **Jerr Low** (spear and shield), ordinary paid soldiers who surrender under half strength. She has a twenty-four-foot ladder, rope, a hand-axe, two pitch pots and twenty-four silver.
 

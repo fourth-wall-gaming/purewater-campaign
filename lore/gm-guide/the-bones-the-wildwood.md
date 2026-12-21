@@ -3,7 +3,7 @@ id: "myth-lore-the-bones-the-wildwood"
 title: "The Bones, the places: the Wildwood"
 category: "gm-guide"
 visibility: "gm"
-summary: "GM only. The country of The Bones between the Crown road and the deep wood, as a chain of sites with travel times from Gardwen's game: Hollin Ford, the Ashbrook clearing and Hennith's price, the Remade Grove, the old paths to Drakesfall, the night ride to the Emberhold rim, Warmwater ford, and the edge of the deep wood where the Rooted take people in. Keyed to the map sheet secrets/the-bones/wildwood."
+summary: "GM only. The country of The Bones between the Crown road and the deep wood, as a chain of sites with travel times: Hollin Ford, the Ashbrook clearing and Hennith's price, the Remade Grove, the old paths to Drakesfall, the night ride to the Emberhold rim, Warmwater ford, and the edge of the deep wood where the Rooted take people in. Keyed to the map sheet secrets/the-bones/wildwood."
 created_at: "2026-12-20T00:00:00"
 ---
 
@@ -41,12 +41,11 @@ Wildwood* in *GM Guide: The Bones, a scenario*. Drakesfall has its own entry.
 | the ridge-road fork | the Remade Grove | the March road, west | a day and a half |
 | the Remade Grove | the edge of the deep wood | Gleinanion's way, north | an afternoon and an evening |
 
-Table: The routes of the Bones, as played
+Table: The routes of the Bones
 
 The Crown road is three days from Ashwick to Emberhold for a party riding straight. A
 party that goes by the Grove and Drakesfall spends a day and a half more and arrives at
-the rim with the Baron's column in sight below, which is what happened in Gardwen's
-game. Every detour costs that lead (see *Timeline* in the main guide).
+the rim with the Baron's column in sight below. Every detour costs that lead (see *Timeline* in the main guide).
 
 ## The lie of it
 
@@ -57,8 +56,9 @@ in every village.
 
 **2. The oath-men's post.** A mile north of the fort: a hut, a pole with a red rag, a
 horn, and four of Caldus Vane's sworn men. The horn signals are one long blast for an
-elf and two for riders. In Gardwen's game the characters took this post and kept the
-horn, and the young oath-man they spared carries the story of who burned the barge.
+elf and two for riders.
+A party that takes the post and keeps the horn can read the March's signals for the
+rest of the act.
 
 **3. Hollin Ford.** A brown stream crosses the ford track in the border woods, with
 empty elf holdings on the far bank, a goat pen, and hazel thick above the crossing on
@@ -149,14 +149,3 @@ follow it.
 
 **The loud way** is the Crown road and the ford tracks, fast, past the oath-men's posts
 and Kell's riders. See *Act I* in the main guide for bluffing the posts and the bounty.
-
-## In Gardwen's game
-
-The party camped under the oak above Hollin Ford on the night of day 2, where Gardwen
-walked to the tarn and then to Gleinanion. He met them at the ford at noon on day 3.
-They fetched Hennith's eight bows from Ashbrook and held the Grove that dusk. On day 4
-they went by the old paths to Drakesfall, then rode all night and lay on the Emberhold
-rim at dawn on day 5 with the Baron's column on the road below. On day 6 Ide's patrol at
-Warmwater ford met them; Gardwen's sling broke Ide's skull and she kept her alive. They
-reached the Grove on day 7, and at dawn on day 8 the Rooted took Gardwen and Gabriel in
-at the edge of the deep wood for a year and a day.

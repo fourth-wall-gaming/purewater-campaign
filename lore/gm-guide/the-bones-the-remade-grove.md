@@ -3,7 +3,7 @@ id: "myth-lore-the-bones-the-remade-grove"
 title: "The Bones, the places: the Remade Grove"
 category: "gm-guide"
 visibility: "gm"
-summary: "GM only. The Remade Grove as an encounter location, laid out the way it was played in Gardwen's game: the ring of eight rowans on the steading's walls, the owl post, the byre wall, the meadow and the stream Kell comes up, the cart track to Hollin Ford and the marl pit. Keyed to the map sheet secrets/the-bones/remade-grove."
+summary: "GM only. The Remade Grove as an encounter location: the ring of eight rowans on the steading's walls, the owl post, the byre wall, the meadow and the stream Kell comes up, the cart track to Hollin Ford and the marl pit. Keyed to the map sheet secrets/the-bones/remade-grove."
 created_at: "2026-12-20T00:00:00"
 ---
 
@@ -41,8 +41,7 @@ about two hundred yards across. The ground falls gently from the ring south and 
 the stream.
 
 **1. The rowans.** Eight rowans stand in an oval about ninety feet long and thirty
-wide, exactly where the walls of the longhouse stood. Gardwen has never counted them
-until the night her spirit walks here. To Spirit Sight they are a ring of white and
+wide, exactly where the walls of the longhouse stood. To Spirit Sight they are a ring of white and
 green light. Their leaves move in a wind nobody can feel and make a sound like many
 people talking softly in the next room.
 
@@ -58,7 +57,7 @@ stones cannot be seen from outside the ring.
 **4. The owl post.** One grey oak doorpost still stands, near the middle of the ring,
 grown into the trunk of a rowan. Gardwen's father carved an owl at the top of it, wings
 half open, and the wood has weathered silver. It is a post a large woman can crouch
-behind with a pole, which is what Magda did.
+behind with a pole.
 
 **5. The byre wall.** At the north edge of the ring, the footing of the old byre is a
 knee-high wall of grey fieldstone, buried in birch saplings and bramble. From behind it
@@ -90,9 +89,8 @@ the family cart came home from Hollin Ford, and ends at the gap in the birches. 
 the only way a cart can reach the Grove.
 
 **12. The marl pit.** A few hundred yards along the cart track, a black mouth in the
-bracken where Gardwen's father dug lime. It is deep enough to hide eleven bodies and a
-hound. It is also close enough to the track that a charcoal-burner will find them by
-midday.
+bracken where Gardwen's father dug lime. It is deep enough to hide a dozen bodies, and
+close enough to the track that a charcoal-burner will find them by the next midday.
 
 **13. The hill track.** Off the sheet to the north, a mile away, a track runs along the
 hill from the Crown road side into the hills. Kell's riders come off it and swing wide
@@ -147,20 +145,3 @@ the open, and should not.
 Kell's riders charge the flanks the moment they are shot from them. The hounds go for
 the ring. Anybody who runs goes either back over the stream or north up the hill track,
 and either way they are carrying word to Reedgate unless somebody rides them down.
-
-## In Gardwen's game
-
-Gardwen walked to Gleinanion on the night of day 2, told him the Warden was coming, and
-chose to fight for the Grove. Hennith of Ashbrook brought eight bows on the condition
-that nobody who saw them rode home. Four lay in the hazel and four in the alders.
-Thuban knelt in the birches at the east of the ring with an Ashbrook longbow. Magda
-crouched behind the owl post. Gleinanion stood alone and in plain view on the
-hearthstones as bait. Gardwen knelt behind the byre wall.
-
-Kell came up the stream with ten riders and two hounds at sunset. Spiritual Hammer took
-her knee from forty paces, then her pony's footing, then her helm; the bows broke both
-flank charges; one rider escaped north up the hill track and his pony broke its leg in a
-badger sett, and he was killed there. Hennith's people killed every wounded rider.
-Befuddled against the byre wall, Kell told Gardwen everything, and Gardwen killed her.
-The bodies went into the marl pit. A charcoal-burner found them at midday on day 4.
-The full account is in *GM Guide: The Bones, a scenario*, under *In Gardwen's game*.
