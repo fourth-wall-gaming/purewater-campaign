@@ -1,0 +1,441 @@
+# Which group each Non-Player Character is shown under in the Games Master's Guide.
+# `principal`: the current cast, in Statistics. `wider`: the kept cast, in The Wider Cast.
+# Every sheet in each pool must appear exactly once; the build fails otherwise.
+
+principal:
+  - title: "The House of di Teufel"
+    note: "The Baron, his son, his lieutenant, the champion and the spirit in him, and the man who keeps the boy."
+    cast:
+      - hanzo-di-teufel
+      - santo-di-teufel
+      - blau
+      - cailan
+      - thuban-eta
+      - orrin-sculle
+  - title: "The Dragon Knights and the March"
+    note: "The Baron's sword-arm: the mercenary company in the city and the Baron's officers on the road north."
+    cast:
+      - tat-atarer
+      - captain-rafe-corwin
+      - dame-hesra-kell
+  - title: "Emberhold"
+    note: "The Baron's household at his seat: its castellan, its librarian and the three Ash Lords."
+    cast:
+      - castellan-gerold-pike
+      - magister-hollin-vey
+      - ser-bertran-holm
+      - dame-ulla-sorne
+      - the-grey-ash-lord
+  - title: "The Ember Society"
+    note: "The Movement's polite face: its Steward at court, its secretary and historian in Purewater, and the Four, each asked for one thing, with Tide Lord Stane's knife."
+    cast:
+      - lady-ysolde-marr
+      - cassian-bree
+      - master-edric-thale
+      - master-tobias-wrenn
+      - sister-anwen-coll
+      - tide-lord-aurelie-stane
+      - ilse-quarle
+  - title: "The Governor and the Council"
+    note: "Prince Emeric and the three councillors who carried the standing order."
+    cast:
+      - prince-emeric
+      - alderic-vantt
+      - hesketh-pyle
+      - maro-quist
+  - title: "The Crown and the Swords of the Lake"
+    note: "The King's spymaster in Purewater, the people who work for her, and her master at court."
+    cast:
+      - temerach-nebulo
+      - murgeroch
+      - corvin
+      - aldous-fenwick
+  - title: "The Order of the Lake Lady"
+    note: "The temple on Temple Isle."
+    cast:
+      - high-priestess-nerissa
+      - lilura-deepcurrent
+      - sana
+  - title: "The Harbour, the Guilds and the Watch"
+    note: "The people who keep the water working, and the one sergeant who keeps a book of it."
+    cast:
+      - harbormaster-velen-deepkeel
+      - guildmaster-torval-bluehand
+      - ivo-calder
+      - marda-blackwater
+      - abel-weir
+  - title: "The Pearl"
+    note: "The madame, her enforcer and the houses of the pleasure island."
+    cast:
+      - marisette
+      - hesper
+      - constantine
+      - emmeralda
+      - ila
+      - ravella
+      - asphodel
+      - mariarta
+  - title: "Crowbill and the Lullwater"
+    note: "The underworld, its thieves and its rivals, and the old man in the Moist Oyster who remembers."
+    cast:
+      - crowbill
+      - kag
+      - kerrin-brown-coat
+      - sinnit
+      - nus
+      - thorne
+  - title: "Elves"
+    note: "The elves of the city, the keeper of the Remade Grove and the wild elves of the Deep Glades."
+    cast:
+      - gleinanion-othal
+      - the-wild-elves-of-the-deep-glades
+      - corran-feyle
+      - talarin-reedwake
+
+wider:
+  - section: "In the city"
+    title: "Halla, Hrill and Nimras"
+    note: "Non-Player Characters with threads of their own, described in *Three More Strangers*."
+    cast:
+      - halla
+      - hrill-helmdance
+      - nimras
+  - section: "In the city"
+    title: "The Baron's people"
+    note: "Dragon Knights on duty about the city, and the household guard on the DragonBarge."
+    cast:
+      - blau-s-guard-spear
+      - blau-s-guard-sword
+      - dragon-knight-at-the-copper-oar
+      - dragon-knight-at-the-inspection-cover
+      - dragon-knight-beside-the-mooring-ring
+      - dragon-knight-boat-sergeant
+      - dragon-knight-in-the-way
+      - dragon-knight-provisioning-corporal
+      - dragon-knight-provisioning-escort-man
+      - dragon-knight-provisioning-escort-woman
+      - dragon-knight-the-door
+      - dragonbarge-gangplank-sentry
+      - sergeant-jory-vale
+  - section: "In the city"
+    title: "The Prince's household"
+    note: "Captain Ward's guard, in livery and in plain clothes, and the household's surgeon."
+    cast:
+      - brann
+      - captain-elian-ward
+      - corran-vey
+      - dunn-hale
+      - guardsman-tomas-brey
+      - guardsman-wil-asker
+      - jessa-fen
+      - master-corvin-asper
+      - orren-pike
+      - osk-brennard
+      - oswin-tarr
+      - sergeant-hob-garran
+      - tamsin-reeve
+      - tobin-ashe
+      - ward-escort-bow-guard
+      - ward-escort-port-oarsman
+      - ward-escort-starboard-oarsman
+      - ward-escort-stern-guard
+  - section: "In the city"
+    title: "The City Watch"
+    note: "Captain Sarn's constables and sergeants at the Isle, Seaward and High Isle posts."
+    cast:
+      - constable-bram-pell
+      - constable-daw
+      - constable-jessa-abery
+      - constable-mullen
+      - constable-rook
+      - high-isle-watch-duty-officer
+      - ilse-varrow
+      - pell-quarry
+      - rower-abel-crane
+      - rower-dun-teague
+      - sergeant-drell
+      - sergeant-ebbe
+      - sergeant-hobb-carrow
+      - watch-captain-ottilie-sarn
+  - section: "In the city"
+    title: "The Order of the Lake Lady"
+    note: "Sisters of the temple and its school."
+    cast:
+      - mistress-corliss-the-school
+      - sister-warden-maelis-corr
+      - sister-wenna-lisk
+  - section: "In the city"
+    title: "The Pearl"
+    note: "Door-keepers and workers of the pleasure houses."
+    cast:
+      - beck
+      - sten
+      - tess
+  - section: "In the city"
+    title: "Crowbill's people"
+    note: "His porters, his chandlery blades, his watchers and his knife."
+    cast:
+      - abb-tolley
+      - big-hennick
+      - big-orrin
+      - bram-nettle
+      - cobb-larrow
+      - crowbill-s-runner
+      - cutter-rook
+      - dace
+      - darn-vell
+      - fat-tolly
+      - garret-sump
+      - gib-sorrel
+      - hanno-brisk
+      - harl-kesk
+      - ludo-grane
+      - lusk
+      - mott-fane
+      - odo-fenn
+      - pike-nose
+      - pip-tarrant
+      - rafe-duggan
+      - sallow
+      - sim-hollis
+      - sorrel
+      - sorrel-mott
+      - tull-fenner
+      - wat-cullen
+      - wat-pellow
+      - wick-arden
+  - section: "In the city"
+    title: "Severin Kade and the taking crews"
+    note: "The fire-mage of *The Drowned Trade*, his apprentices, the crews who take people off the stairs, and the people they took."
+    cast:
+      - ansel-brack
+      - corm-ashby
+      - hesk-marrow
+      - hollow-man-billhook
+      - hollow-man-sandy
+      - hollow-man-the-digger
+      - ilan-voss
+      - jesper-lowe
+      - jory-pike
+      - mags-tiller
+      - marl-seddon
+      - moss-varley
+      - ox-tarrant
+      - pim
+      - quick-annet
+      - quill-barrow
+      - severin-kade
+      - sim-reddle
+      - tobin-pell
+      - wat-gurney
+      - wren-tully
+  - section: "In the city"
+    title: "Mages and scholars"
+    note: "The city's independent masters, and the fellowship that trained Nimras."
+    cast:
+      - avel-sorn
+      - beren-holt
+      - caldris
+      - lady-ilyra-voss
+      - mistress-ysabet-rill
+      - nessa-rill
+      - oren-vey
+      - rennic-vaur
+      - sivren-kest
+  - section: "In the city"
+    title: "Recovery crews and the glass hounds"
+    note: "Captain Mara Senn's company, the brokers who hire it, and the hounds."
+    cast:
+      - bess-arl
+      - captain-mara-senn
+      - glass-hound-1
+      - glass-hound-2
+      - glass-hound-3
+      - glass-hound-4
+      - iven-toll
+      - jory-fen
+      - leth-varro
+      - nel-aster
+      - neral-brinehand
+      - pell-dask
+  - section: "In the city"
+    title: "The Tourney"
+    note: "Entrants, officials and the crowd's thieves at the Lists."
+    cast:
+      - garran-holt
+      - herald-house-clerk
+      - household-archer-at-the-long-butts
+      - irena
+      - joss-fen
+      - nessa
+      - pell-nettles
+      - rusk
+      - stand-builder-at-the-lists
+      - tournament-healer
+      - veya-dorn
+  - section: "In the city"
+    title: "Boats, trades and the waterfront"
+    note: "Boatmen, brokers, craftsfolk, lamp-men and lodging-keepers: the working city."
+    cast:
+      - ama-pellam
+      - bera-lowkeel
+      - bera-s-lead-boatman
+      - bessa-dorn
+      - brenna-tull
+      - dagna
+      - davin-kett
+      - dena-reed
+      - doria-flint
+      - edra-venn
+      - elna-pike
+      - ewan-sorle
+      - gedd-harrow
+      - gil-the-lamp-man
+      - grissel-nye
+      - hedda-rook
+      - jem-tallow
+      - jerrik
+      - lamp-man-corvin-slade
+      - merrit
+      - mother-hask
+      - nella-venn
+      - neri-pell
+      - odo-venn
+      - olt
+      - orren-pike-2
+      - ossa-kyne
+      - pip-fell
+      - sella-marr
+      - tamsin-fell
+      - teo-marl
+      - teren-hale
+      - tobin-marr
+      - tovin-beck
+      - warehouse-intruder
+  - section: "In the city"
+    title: "The Lullwater and the Shoals"
+    note: "Ferrymen, fish-gutters, washerwomen and the quay children."
+    cast:
+      - adra-tern
+      - aldo-moller
+      - emmit-rill
+      - gannet-shay
+      - lark-haddow
+      - ma-marl
+      - ned-corrie
+      - orla-tally
+      - orsa-bell
+      - pell
+      - pell-sedge
+      - perrin-cale
+      - sefa-doyle
+  - section: "Beyond Purewater"
+    title: "Round the city"
+    note: "See *Round the City*."
+    cast:
+      - vantt-mill-landing-watchman
+  - section: "Beyond Purewater"
+    title: "The North Road and Ashwick"
+    note: "The Crown post, Dame Avel Veyr's household and buyers, Rusk's venture, Vane's recruits, the Reedgate company and Joric Vane's robbers. See *The North Road and Ashwick*."
+    cast:
+      - benno-reed
+      - bera-holt
+      - captain-oth-bren
+      - dain-sedge
+      - dame-avel-veyr
+      - davren-vetch
+      - edra-morn
+      - elen-veyr
+      - harl-dene
+      - ivo-gell
+      - jo-ren
+      - joric-vane
+      - kell-rook
+      - kett-orr
+      - mara-fen
+      - mattias-rusk
+      - merrit-dane
+      - mina-krail
+      - moss-pell
+      - orrin-fell
+      - othin-pell
+      - pella-wren
+      - rellan-voss
+      - ruan-cale
+      - rusk-depot-retainer-1
+      - rusk-depot-retainer-2
+      - rusk-depot-retainer-3
+      - rusk-depot-retainer-4
+      - sella-marr-2
+      - ser-caldus-vane
+      - sergeant-brann-tarrow
+      - sergeant-lysa-bell
+      - tamsin-hale
+      - tavin-veyr
+      - tovin-rell
+      - vara-flint
+      - willa-ash
+  - section: "Beyond Purewater"
+    title: "The Lake"
+    note: "Greywatch's keepers and Veyr's soldiers, Captain Pike's crew, the Listening Reeds, Garr Hew's hunt, the Velvet Hold and the Marek party. See *The Lake*."
+    cast:
+      - arlo-fen
+      - balin-tuck
+      - berrin-holt
+      - bess-tarr
+      - captain-surn-pike
+      - corl-hen
+      - corporal-dera-venn
+      - derrit-sahl
+      - dorr-marrick
+      - enna-rusk
+      - essa-gant
+      - fenn-rook
+      - garr-hew
+      - halwen-tarr
+      - hobb-marrin
+      - ilyen
+      - istra-den
+      - jerr-low
+      - kessa-rane
+      - leth-aren
+      - mar-lusk
+      - mila-quern
+      - nedo-harrow
+      - nera-quill
+      - noll-beck
+      - olt-marek
+      - perrin-moss
+      - reedback-of-the-northern-shallows
+      - ressa-dain
+      - rovan-hest
+      - selith-an
+      - seressa-venn
+      - siv-orr
+      - toll-reed
+      - tovin-reed
+      - ula-marrick
+      - vela-sorn
+      - venn-tal
+  - section: "Beyond Purewater"
+    title: "Hythe"
+    note: "See *Hythe and the Downs Road*."
+    cast:
+      - edda-vale
+      - reeve-elric-marden
+  - section: "Beyond Purewater"
+    title: "The Downs and the Greyspine foothills"
+    note: "Sir Aldren Vaust's company and the people of the old road. See *The Downs and the Greyspine Foothills*."
+    cast:
+      - fenn-ash
+      - harl-teven
+      - ina-kett
+      - joss-veller
+      - len-rook
+      - maelin-voss
+      - merrit-caul
+      - mother-anwen
+      - oda-vennick
+      - serevan-ashleaf
+      - sergeant-cessa-dorn
+      - sir-aldren-vaust

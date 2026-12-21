@@ -100,8 +100,4 @@ The Merchant's Quarter, also called the South Quarter, is where the Triumph Brid
 
 <!-- map: districts/merchants -->
 
-## The Realm Beyond
-
-Purewater is one city in a larger kingdom. King Ostmar rules from Caldreth, far away. He is decisive and strong, and long disappointed in his nephew. His court is full of men who have been the Baron's friends for thirty years, and the Ember House made most of those friendships. The Baron's seat, **Emberhold**, a keep of black stone and one tall tower above a burned valley, is four days' hard riding north by Ashwick and the Scorched Hills, and Thuban's bones lie in that tower. Drakesfall, where the Dragon Kings were broken, is a day's ride beyond it. Every ending of this scenario points there.
-
-<!-- map: realm/the-realm-of-thornmere.jpg -->
+The roads out of the city, the towns at the end of them and the Lake's far shores are in *Beyond Purewater*.

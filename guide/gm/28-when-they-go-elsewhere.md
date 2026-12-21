@@ -47,7 +47,7 @@ The Baron's plan is not touched at all. A party that kills Santo and thinks the 
 
 ## "We go after the camp."
 
-Good. The Vantt Estate is the soft target. It has no walls, local labour comes and goes all day, twenty-five bored men drink a councillor's beer, the champion's spare kit is there, and so is the litter. Characters who work the camp can learn the company's mood, find Tat Atarer and start him counting the cost, see the Baron's routine from outside, or steal the Knights' horses and make them a laughing stock. They cannot reach the champion or the locket, because both are on the ship.
+Good. The Vantt Estate is the soft target. It has no walls, local labour comes and goes all day, twenty-five bored men drink a councillor's beer, the champion's spare kit is there, and so is the litter. Characters who work the camp can learn the company's mood, find Tat Atarer and start him counting the cost, see the Baron's routine from outside, or steal the Knights' horses and make them a laughing stock. They cannot reach the champion or the locket, because both are on the ship. The estate is mapped and keyed in *Round the City*.
 
 ## "We never go near the Pearl."
 
