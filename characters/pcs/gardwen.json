@@ -186,7 +186,7 @@
     "frame": "Lithe",
     "class": "Cleric",
     "rank": 2,
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character",
     "magic_tradition": "Divine Magic",
     "magic_rank": 2,
@@ -195,6 +195,10 @@
       "Piety": 87
     },
     "abilities": [
+      "Spellcaster -- Divine spells of their Rank or below, cast with Channel; armour does not hinder",
+      "Starting Spells -- may pray for any cleric spell of their Rank or below when memorizing",
+      "Turn Undead -- drive undead away by faith",
+      "Mental Strength I -- once a day, Willpower against mind-affecting magic two grades easier; disbelieve illusions one grade easier",
       "The Wild Line, Woodwise -- see powers"
     ],
     "animal_companion": "Ruhi -- befriended female wolf",
@@ -214,7 +218,8 @@
     "source_class": "Druid (Classic Fantasy class; mapped to Cleric in CFI's four core classes -- divine caster)",
     "spell_access": "CFI cleric, Rank 2: access to every cleric spell of that Rank or below. \"memorized\" is what is currently prayed for, not what she can have.",
     "gender": "female",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "rank_title": "Cleric"
   },
   "fatigue": "Fresh",
   "luck_current": 3,

@@ -177,7 +177,7 @@
   "extras": {
     "gender": "male",
     "culture": "Civilized (Purewater)",
-    "class": "Rogue (Thief)",
+    "class": "Rogue",
     "class_rank": {
       "Rogue": {
         "rank": 1,
@@ -185,19 +185,23 @@
       }
     },
     "class_note": "Competent Rank-1 street thief; a notch below Randall (Sleight 65, Lockpicking 62, Stealth 68, combat 65). Lookout / fence / partner-in-crime.",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting NPC",
     "role": "Purewater street thief; friend and occasional partner of Randall.",
     "relationship": "Friend of Randall (one of his named associates -- 'Nus, Asphodel, Mariarta' in Randall's notes); grew up working the Purewater alleys together.",
     "abilities": [
-      "Climb Walls (ignore 1 grade of Athletics difficulty to climb)",
-      "Hide in Shadows (Perception to spot is 1 grade harder)",
-      "Read Languages"
+      "Climb Walls -- unburdened and in light armour or less, climbing is one grade easier and ignores the armour penalty to movement",
+      "Hide in Shadows -- in shadow, Perception to spot them is one grade harder",
+      "Sneak Attack -- from outside the victim's field of vision with a small or medium weapon (or ranged within 30 feet): Choose Location free; to head, chest or abdomen, Bypass Armor and Maximize Damage need no critical",
+      "Subterfuge -- Lockpicking, Mechanisms and Sleight one grade easier",
+      "Artful Dodger -- unburdened and in light armour or less, Evade a melee attack without going prone; prone against a ranged attack only on a failure"
     ],
     "magic_tradition": null,
     "authored_note": "New NPC -- no Roll20 sheet existed. Entirely GM-authored from the brief ('a thief called Nus, friend of Randall') and Randall's notes; tune freely.",
     "source": "Authored for the And then the Dragons Came campaign (friend of Randall)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "rank": 1,
+    "rank_title": "Burglar"
   },
   "fatigue": "Fresh",
   "luck_current": 3,

@@ -176,12 +176,16 @@
     "frame": "Light",
     "class": "Fighter",
     "rank": 2,
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character",
     "deity": "Hel (goddess of death)",
     "magic_tradition": null,
     "abilities": [
-      "Artful Dodger (CFI) -- unburdened and in light armor or less, Evade a melee attack without going prone; prone against a ranged attack only on a failure",
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Quarterstaff) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Quarterstaff) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "Forceful Strike -- take one grade harder on the next melee attack to raise Damage Modifier two grades",
+      "Brute Strength -- once a day Brawn is one grade easier for one Action, then lose a level of Fatigue",
       "Berserk, Hel's Mark -- see powers"
     ],
     "armor": "Ringmail on all 7 locations (AP 3, ENC 2 each); armor penalty -3",
@@ -200,7 +204,9 @@
     ],
     "source_class": "Berserker (Classic Fantasy class; maps to Fighter in CFI's four core classes)",
     "gender": "female",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "specialization": "Quarterstaff",
+    "rank_title": "Fighter"
   },
   "fatigue": "Fresh",
   "luck_current": 3,

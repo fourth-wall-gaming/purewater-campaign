@@ -140,15 +140,15 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Storyteller / former Order of the Lake (Cleric-trained)",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (mentor / lore source)",
     "role": "Elderly storyteller at The Moist Oyster; secretly a former member of the Order of the Lake and survivor of the early Dragon Knight raids.",
     "tells": "Appears frail, but has penetrating blue eyes too vibrant for his age; his cane doubles as a disguised weapon; maintains an extensive contact network.",
     "value": "Recognizes the Baron's rituals as attempts to recreate ancient draconic transformations; knows vulnerabilities in possession rituals; provides crucial historical context (Dragon Kings era).",
     "magic_tradition": "Lapsed Order of the Lake initiate -- retains deep ritual/water lore and Willpower; light blessings at most, no active battle magic.",
     "source": "GM-authored from source lore (The Storyteller)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "career": "Storyteller / former Order of the Lake (Cleric-trained)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

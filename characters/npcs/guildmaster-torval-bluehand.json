@@ -15,7 +15,7 @@
     "CHA": 13
   },
   "attributes": {
-    "action_points": 3,
+    "action_points": 2,
     "damage_modifier": "+1d2",
     "experience_modifier": 1,
     "healing_rate": 3,
@@ -150,15 +150,23 @@
   "spells": null,
   "extras": {
     "gender": "male",
-    "class": "Magic-User (enchanter / artificer)",
+    "class": "Magic-User",
     "tells": "hands permanently blue-tinged from decades of watercraft enchantments",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (faction leader)",
     "role": "Guildmaster of the Guild of Watercrafters -- middle-aged, practical, forward-thinking, more interested in innovation than tradition.",
     "magic_tradition": "Arcane Casting (CFI Magic-User), specialized in water enchantment / artifice -- enchants boats, locks, pumps and watercraft rather than slinging combat spells. Suggested spells: Animate (water), Repair, Reinforce, Strength (of materials), Float.",
     "faction": "Watercrafters Guild -- allied with the Order of the Lake Lady; their enchantments keep the canal-city running.",
     "source": "GM-authored from source lore (purewater-organizations.md, Guild of Watercrafters)",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "class_note": "Magic-User (enchanter / artificer)",
+    "rank": 1,
+    "rank_title": "Journeyman",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier"
+    ]
   },
   "fatigue": "Fresh",
   "luck_current": 2,

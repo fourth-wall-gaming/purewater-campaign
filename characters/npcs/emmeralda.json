@@ -145,15 +145,15 @@
   "extras": {
     "gender": "female",
     "species": "Elf",
-    "class": "Courtesan (noncombatant)",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (victim / potential ally)",
     "role": "Elven courtesan at The Sylph's Embrace, and the object of Santo di Teufel's stolen-scroll working on the first night: cut open and tainted if it fails, carrying a seated passion spirit (a Wanting of Imbra) if it takes.",
     "possession": "If the working takes, a passion spirit, a Wanting of Imbra, is seated in her: she is willing, bright and wrong, wants to go to the barge, and keeps asking for the window to be opened. If it fails, the wound is tainted by whatever answered the invitation. Either way the thing can surge: brief unnatural strength (treat as STR 16 for one action, claws 1d3) and frightening presence, then she collapses, distraught.",
     "significance": "Living evidence of Santo's crime, and a witness who can swear over still water if she is ever herself. Drawing a seated spirit out of her needs the binding school, Exorcism or a powerful Dispel Magic. Santo's seat is weak (Intensity = his POW/3, no anchors), so an ordinary priest's Exorcism can break it.",
     "magic_tradition": "None of her own; the demon-taint is an affliction, not a learned tradition.",
     "source": "GM-authored from source lore (The Partially Possessed Courtesan)",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "career": "Courtesan (noncombatant)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

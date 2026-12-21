@@ -15,7 +15,7 @@
     "CHA": 15
   },
   "attributes": {
-    "action_points": 3,
+    "action_points": 2,
     "damage_modifier": "+0",
     "experience_modifier": 2,
     "healing_rate": 2,
@@ -149,7 +149,15 @@
       "physical": "More comfortable over charts than dressed for a court",
       "secret": "Private lost-route research is not automatically disclosed"
     },
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class": "Magic-User",
+    "rank": 1,
+    "rank_title": "Journeyman",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier"
+    ]
   },
   "actor_notes": "LOOKS:tall lean man with unruly greying hair, worn embroidered waistcoat and rolled sleeves, chalk on his trousers. CORE:discovery is worth organising the world around, even when others insist on discussing the boat hire. NATURE:expansive, curious, warm with people who can do useful things, easily absorbed in possibilities. WOUND:expeditions have left expensive gaps between promises and results. WANTS:reliable field collaborators and access to recoveries without surrendering his whole project. PRESSURE:proposes a larger plan before noticing practical constraints; can accept a clear refusal. KEY:enthusiastic concrete possibilities, ordinary humour, no mystic riddles.",
   "fatigue": "Fresh",

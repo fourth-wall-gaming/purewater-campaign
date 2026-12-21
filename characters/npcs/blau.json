@@ -15,7 +15,7 @@
     "CHA": 11
   },
   "attributes": {
-    "action_points": 2,
+    "action_points": 3,
     "damage_modifier": "+1d2",
     "experience_modifier": 0,
     "healing_rate": 2,
@@ -172,14 +172,20 @@
       "Commander Vask (his title/name among the Dragon Knights; same character)"
     ],
     "appearance": "Albino -- white hair, pale skin, red eyes; raspy voice; burn scars covering much of his thin frame (rumored beneath his gloves); unnaturally strong",
-    "class": "Rogue (enforcer / assassin) doubling as the Dragon Knights' day-to-day commander",
+    "class": "Rogue",
     "class_note": "Competent enforcer/assassin a notch below Tat Atarer per operator: combat style 82 (vs Tat's 97), resistances 60-75 (vs Tat's 80), with assassin's Stealth 82 as his edge. Pure physical killer -- no magic. +1d2 damage modifier from Unnatural Strength. Stats kept light per operator ('competent, just below Tat') despite his commander role.",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Major Character (antagonist)",
     "role": "Lieutenant and enforcer of the Dragon Knights, known to the ranks as Commander Vask; runs day-to-day operations AND handles Baron Hanzo's 'dirty work'; cold, calculating, cruel, ruthlessly efficient.",
     "identity_note": "RECONCILED per operator: 'Vask is Blau.' The two source docs describe one albino, burn-scarred officer under two names -- setting-exhaustive's lieutenant/enforcer Blau and organizations.md's day-to-day commander Vask. Merged into this single sheet (commander-vask.json removed). Tat Atarer remains the mercenary captain of record; Blau/Vask is his operational second and the Baron's hand. The 'utterly loyal' reputation (organizations.md) is his public face over the secret break-away plan (setting-exhaustive).",
     "secret": "Quietly studying the Baron's operation, techniques and connections, planning to break away and rise on his own -- belying his public reputation for total loyalty.",
     "abilities": [
+      "Climb Walls -- unburdened and in light armour or less, climbing is one grade easier and ignores the armour penalty to movement",
+      "Hide in Shadows -- in shadow, Perception to spot them is one grade harder",
+      "Sneak Attack -- from outside the victim's field of vision with a small or medium weapon (or ranged within 30 feet): Choose Location free; to head, chest or abdomen, Bypass Armor and Maximize Damage need no critical; +1d2 melee damage",
+      "Subterfuge -- Lockpicking, Mechanisms and Sleight one grade easier",
+      "Weapon Precision -- Damage Modifier from STR+DEX with small weapons, capped at double the weapon's die",
+      "Defensive Reflexes -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck",
       "Unnatural Strength (thin frame, freakishly strong -- treat Brawn/grapple as one step stronger)",
       "Albino (red eyes; may be light-sensitive)",
       "Burn scars / possibly subjected to the Baron's experimental procedures"
@@ -187,7 +193,9 @@
     "magic_tradition": null,
     "authored_note": "IMPORTANT: Blau's Roll20 sheet was a BLANK placeholder (only baseline characteristics, all 11s/SIZ 13, and default attributes). This kit is GM-AUTHORED from the setting lore, calibrated 'competent, just below Tat', and is a PURE physical enforcer -- no magic (the earlier fire-magic draft was removed per operator). Tune freely.",
     "source": "Roll20 (blank sheet) + And then the Dragons Came setting lore",
-    "pronouns": "he/him"
+    "pronouns": "he/him",
+    "rank": 2,
+    "rank_title": "Rogue"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

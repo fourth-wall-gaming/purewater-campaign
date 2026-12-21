@@ -142,15 +142,15 @@
   "spells": null,
   "extras": {
     "gender": "female",
-    "class": "Madame (power broker, noncombatant)",
     "renamed_from": "Myrtis -- a Thieves' World / Sanctuary throwback (madame of the Aphrodisia House) carried over in the Zorastor draft; renamed Marisette for Purewater. Her house was renamed too, separately and later: 'Aphrodisia House' was the same borrowing and is now THE MOTHER OF PEARL.",
-    "game_system": "Classic Fantasy",
+    "game_system": "Classic Fantasy Imperative",
     "character_type": "Supporting Character (district authority)",
     "role": "The madame holding overall authority over the Pearl pleasure district; [[constantine]] and other proprietors operate under her.",
     "context": "A formidable social power broker -- reads people effortlessly (Insight 82), commands the trade (Commerce 82, Influence 85), and keeps the district's peace. The Baron's Dragon Knights and Santo's attack on Emmeralda threaten the order she profits from.",
     "magic_tradition": null,
     "source": "GM-authored from source lore (referenced as the authority over Constantine's house)",
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "career": "Madame (power broker, noncombatant)"
   },
   "fatigue": "Fresh",
   "luck_current": 2,

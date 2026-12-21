@@ -149,7 +149,16 @@
       "physical": "Comfortable in own house, composed without theatrical gestures",
       "secret": "Inherited compact terms and private remedies not disclosed by first meeting"
     },
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class": "Magic-User",
+    "rank": 2,
+    "rank_title": "Mage",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier"
+    ]
   },
   "actor_notes": "LOOKS:mature woman in a well-cut plum gown, dark hair dressed simply with a few silver strands, fine hands, no ostentatious wand. CORE:a household survives by knowing exactly what it gives and what it owes. NATURE:gracious, interested in capable people, practical hospitality before business. WOUND:inherited obligations make even her wealth feel conditional. WANTS:competent independent help and trustworthy judgement about difficult old obligations. PRESSURE:uses family contacts and bargaining before force; seeks a precise offer rather than issuing threats. KEY:easy cultivated host, unhurried questions, no ominous riddles or obsession with wording every sentence.",
   "fatigue": "Fresh",

@@ -4,7 +4,7 @@
   "type": "npc",
   "status": "active",
   "description": "Nimras: human Rank 2 Magic-User, a freelance mage hunter trained by an independent fellowship, who left on good terms and now runs a Mage for Hire business in Purewater.",
-  "narrative": "Nimras is a freelance mage hunter trained by an independent fellowship. He left on good terms to choose his own work and establish his independence. The fellowship has commissioned him to find his former teacher Rennic Vaur in Purewater and recover an entrusted manuscript. His introduction to Oren Vey is his first proposed lead. He holds no Crown warrant. Alignment and passions remain the player\u2019s choice. No arrival, target sighting or scene has been played.",
+  "narrative": "Nimras is a freelance mage hunter trained by an independent fellowship. He left on good terms to choose his own work and establish his independence. The fellowship has commissioned him to find his former teacher Rennic Vaur in Purewater and recover an entrusted manuscript. His introduction to Oren Vey is his first proposed lead. He holds no Crown warrant. Alignment and passions remain the player’s choice. No arrival, target sighting or scene has been played.",
   "characteristics": {
     "STR": 11,
     "CON": 15,
@@ -258,7 +258,7 @@
       "departure": "Left amicably to spread his wings and choose his own work; no bad blood.",
       "current_client": "His former fellowship.",
       "commission": "Find his former teacher Rennic Vaur in Purewater, bring him home alive, and recover the entrusted manuscript he took.",
-      "lead": "An introduction to Oren Vey, proposed as Vaur\u2019s last known correspondent.",
+      "lead": "An introduction to Oren Vey, proposed as Vaur’s last known correspondent.",
       "authority": "No Crown warrant; fellowship training does not make him an Assayer.",
       "style": "Direct battle magic, protection and pursuit; precise skills, spells and abilities unchosen."
     },
@@ -415,7 +415,13 @@
     },
     "appearance": "Compact, healthy human man around thirty, dark tousled hair, light stubble, amiable self-possessed expression; worn practical travelling coat over ordinary unarmoured clothes, boots, spellbook satchel and component pouch. Plain wooden quarterstaff and a small suggestion of lightning.",
     "score": {},
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Mental Strength -- once a day, Willpower against mind-affecting magic two grades easier",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier"
+    ]
   },
   "actor_notes": "Nimras -- Non-Player Character in this game (he was a player character in the s1 runs).\nLOOKS: A youngish human mage in travelling clothes, quarterstaff in hand, a spellbook and a component pouch at his belt.\nCORE: Free to choose his own work, and determined to keep it that way.\nNATURE: Pragmatic, businesslike, curious; prices a job before he takes it and states his terms plainly.\nWOUND: None he shows. He left his fellowship on good terms, and his old teacher Rennic Vaur matters to him.\nWANTS: Paying work that does not cost him his independence. His clients include Hesper and members of the nobility.\nPRESSURE: Refuses work that is plainly criminal, or violence against people who cannot defend themselves, and walks away from a client who lies to him.\nPLAY HIM: as a professional the characters can hire. His thread is the agenda 'Which clients cost more than they pay'.",
   "fatigue": "Fresh",

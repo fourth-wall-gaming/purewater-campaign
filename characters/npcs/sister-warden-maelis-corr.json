@@ -35,8 +35,8 @@
     "Endurance": 18,
     "Evade": 28,
     "First Aid": 27,
-    "Influence": 60,
-    "Insight": 58,
+    "Influence": 70,
+    "Insight": 70,
     "Locale": 26,
     "Perception": 20,
     "Ride": 21,
@@ -44,7 +44,7 @@
     "Stealth": 27,
     "Swim": 19,
     "Unarmed": 24,
-    "Willpower": 60,
+    "Willpower": 70,
     "Customs": 66,
     "Native Tongue": 67,
     "Lore (Order of the Lake Lady)": 75,
@@ -136,9 +136,18 @@
   "powers": null,
   "extras": {
     "pronouns": "she/her",
-    "class": "cleric",
+    "class": "Cleric",
     "rank": 2,
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class_note": "cleric",
+    "rank_title": "Cleric",
+    "abilities": [
+      "Spellcaster -- Divine spells of their Rank or below, cast with Channel; armour does not hinder",
+      "Starting Spells -- may pray for any cleric spell of their Rank or below when memorizing",
+      "Turn Undead -- drive undead away by faith",
+      "Greater Turning -- Turning Power may be re-rolled, the new roll standing",
+      "Defensive Reflexes I -- unburdened and in light armour or less, re-roll one failed Parry or Evade a combat without Luck"
+    ]
   },
   "actor_notes": "CORE: senior sister who countersigned the stand-down of the fouling alarm on Ivo Calder's reading. WANTS: the matter closed, quietly, before the Tourney; the Order seen to be sound. EDGE: Wenna's direct superior; Calder's reading has her name under it. FEARS: being the one who signed the alarm away while the water fouled. VOICE: measured, formal, 'child', 'the Order has ruled'.",
   "fatigue": "Fresh",

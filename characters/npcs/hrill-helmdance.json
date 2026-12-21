@@ -354,7 +354,15 @@
     },
     "rules_source": "Vendored CFI SRD: Characters (experienced creation, derived attributes), Civilized culture, Fighter class and starting equipment. Fixed CFI base 2 AP + Rank 2 bonus 1. Five class skills at 70 excluding specialization. Two pools of 100 plus 300 experienced points.",
     "age": 42,
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "specialization": "Longsword",
+    "abilities": [
+      "Combat Proficiency -- +5% Combat Skill and Unarmed",
+      "Weapon Specialization (Longsword) -- melee: +5% and a bonus Parry; ranged: fires first, faster aim and reload; shields: +10% and parry a size larger",
+      "Weapon Master (Longsword) -- Critical chance doubled; Damage Modifier one step better (ranged: within Close Range)",
+      "Mounted Combat -- combat skills not capped by Ride, no penalty to a mounted charge, ignore the first penalty grade on Ride in combat",
+      "Weapon Specialization (Shields) -- a further specialization"
+    ]
   },
   "actor_notes": "Hrill Helmdance -- Non-Player Character in this game (he was a player character in the s1 runs).\nLOOKS: A grey-templed human knight of forty-two in full chainmail, round shield, longsword and short bow; road-worn, kit kept well.\nCORE: Twenty years of Crown service taught him to fight. He is trying to find out whether he is any use for anything else.\nNATURE: Courteous, observant, a strategist who reads people and ground before he moves. Spares a beaten man when he can.\nWOUND: Too many killings done because he was told to.\nWANTS: To be a good man, and to stop the killing where he finds it.\nPRESSURE: Cannot walk past a wrong. Steps in, says who he is, and offers the other side a way to stand down; fights if they will not.\nPLAY HIM: passing through Purewater for the Tourney week. His thread is the agenda 'A wrong that goes up to the Crown'.",
   "fatigue": "Fresh",

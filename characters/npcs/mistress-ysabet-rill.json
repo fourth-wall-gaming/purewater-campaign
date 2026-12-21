@@ -15,7 +15,7 @@
     "CHA": 13
   },
   "attributes": {
-    "action_points": 3,
+    "action_points": 2,
     "damage_modifier": "+0",
     "experience_modifier": 2,
     "healing_rate": 3,
@@ -161,7 +161,15 @@
       "physical": "Uses tools without theatrical gestures",
       "secret": "Private long research not automatically disclosed to a visitor"
     },
-    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them"
+    "origin": "kept from the s1 runs (Halla, Hrill, Nimras), as they were before them",
+    "class": "Magic-User",
+    "rank": 1,
+    "rank_title": "Journeyman",
+    "abilities": [
+      "Spellcaster -- Arcane spells from a spell book, cast with Arcane Casting; hindered by armour",
+      "Starting Spells -- Read Magic, two cantrips per tenth of Arcane Knowledge, and at Rank 1 one Rank 1 spell per tenth",
+      "Powerful Concentration -- Willpower to keep Concentration on spells is one grade easier"
+    ]
   },
   "actor_notes": "LOOKS:broad-shouldered middle-aged woman, cropped dark hair threaded grey, work apron over plain blue wool, stained fingertips. CORE:knowledge earns its keep when other people can reproduce it. NATURE:energetic, candid, absorbed by a well-made tool or an unexpected result. WOUND:patrons have tried to buy ownership of useful discoveries. WANTS:capable independent colleagues and reliable observations without exclusive patron ownership. PRESSURE:becomes impatient with vague claims, cooperative with an honest limit. KEY:concrete practical language, questions about what happened rather than pedigree; no ritualised interrogation.",
   "fatigue": "Fresh",
